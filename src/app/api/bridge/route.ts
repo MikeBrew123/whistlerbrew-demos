@@ -115,7 +115,7 @@ const KINDS: Record<"bridge" | "tell", Kind> = {
       background: "#14122e",
       button: "#f5c86a",
       font: "lora",
-      suffix: "RAINBOW BRIDGE",
+      suffix: "SHADOW", // card statement BREWMEDIA* SHADOW (Brew 2026-11-28)
     },
     chat: CHAT_PROMPT,
     reading: READING_PROMPT,
@@ -147,7 +147,7 @@ const KINDS: Record<"bridge" | "tell", Kind> = {
       background: "#fff6dc",
       button: "#1c2140",
       font: "lora",
-      suffix: "LITTLE SHADOW",
+      suffix: "SHADOW", // card statement BREWMEDIA* SHADOW (Brew 2026-11-28)
     },
     chat: TELL_CHAT_PROMPT,
     reading: TELL_READING_PROMPT,

@@ -63,6 +63,8 @@ export async function createCheckout(key: string, origin: string, product: Produ
     cancel_url: `${page}?canceled=1`,
     "metadata[app]": product.app,
     "payment_intent_data[metadata][app]": product.app,
+    // Which site sold it; one Stripe account serves every site (Brew 2026-11-28).
+    "payment_intent_data[metadata][site]": "mylittleshadow",
     "payment_intent_data[description]": product.name,
     // Per-session branding so the shared account's own name and look stay untouched.
     "branding_settings[display_name]": product.displayName,
