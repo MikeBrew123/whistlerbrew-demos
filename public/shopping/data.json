@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-27T07:05-07:00",
+ "updated": "2026-11-29T07:05-07:00",
  "bubbly": {
   "item": "Bubly",
   "unit": "/can",
@@ -654,16 +654,6 @@
        "until": "",
        "reg": null,
        "img": "https://gmfgcdn.azureedge.net/gmfgcdn-41100db7-5d96-426e-a77b-dbba44febaba/0005739370012_00.jpg?width=500"
-      },
-      {
-       "store": "Shoppers",
-       "name": "HARVEST DOUBLE SMOKED FARMER'S (500g), PC SMOKIES (1kg) SAUSAGES or FULLY-COOKED",
-       "price": "$12.99 each",
-       "per": 11.78,
-       "sale": true,
-       "until": "Nov 28",
-       "reg": null,
-       "img": "https://f.wishabi.net/page_items/440251527/1794389281/extra_large.jpg"
       }
      ],
      "everyday": {
@@ -671,8 +661,6 @@
       "per": 9.97,
       "name": "Harvest - Garlic Coil Sausage 500g"
      },
-     "pct_cheaper": 15,
-     "next_store": "Shoppers",
      "south": {
       "town": "Vancouver",
       "store": "Real Canadian Superstore",
@@ -954,20 +942,20 @@
       },
       {
        "store": "FreshSt",
-       "name": "Mt Lehman Cheese Co - Dutchess of Cranberry Mild Goat Cheese 150g",
+       "name": "Mt Lehman Cheese Co - Duchess Goat Cheese with Garlic 150g",
        "price": "$12.99",
        "was": null,
        "per": 8.66,
        "sale": false,
        "until": "",
        "reg": null,
-       "img": "https://gmfgcdn.azureedge.net/gmfgcdn-41100db7-5d96-426e-a77b-dbba44febaba/0062805554802_00.jpg?width=500"
+       "img": "https://gmfgcdn.azureedge.net/gmfgcdn-41100db7-5d96-426e-a77b-dbba44febaba/0062805554803_00.jpg?width=500"
       }
      ],
      "everyday": {
       "store": "FreshSt",
       "per": 8.66,
-      "name": "Mt Lehman Cheese Co - Dutchess of Cranberry Mild Goat Cheese"
+      "name": "Mt Lehman Cheese Co - Duchess Goat Cheese with Garlic 150g"
      },
      "pct_cheaper": 40,
      "next_store": "Independent",
@@ -1067,16 +1055,6 @@
       },
       {
        "store": "Shoppers",
-       "name": "BOUNTY PAPER TOWELS",
-       "price": "$6.99 each",
-       "per": null,
-       "sale": true,
-       "until": "Nov 28",
-       "reg": null,
-       "img": "https://f.wishabi.net/page_items/440245779/1794389267/extra_large.jpg"
-      },
-      {
-       "store": "Shoppers",
        "name": "ROYALE ULTRA PAPER TOWELS",
        "price": "$6.99 each",
        "per": null,
@@ -1094,6 +1072,16 @@
        "until": "Dec 5",
        "reg": null,
        "img": "https://f.wishabi.net/page_items/440943839/1794989732/extra_large.jpg"
+      },
+      {
+       "store": "Shoppers",
+       "name": "SNUGGLE FABRIC SOFTENER (1.16L), DRYER SHEETS (120's) or PC MAX PAPER TOWELS (2 ",
+       "price": "$6.99 each",
+       "per": null,
+       "sale": true,
+       "until": "Dec 5",
+       "reg": null,
+       "img": "https://f.wishabi.net/page_items/440939158/1794989713/extra_large.jpg"
       },
       {
        "store": "Shoppers",
@@ -1130,16 +1118,6 @@
        "until": "Dec 3",
        "reg": null,
        "img": "https://f.wishabi.net/page_items/441321192/1795243619/extra_large.jpg"
-      },
-      {
-       "store": "Shoppers",
-       "name": "COTTONELLE PERSONAL WIPES (2 x 42's) or CHARMIN BATHROOM TISSUE (6 Roll)",
-       "price": "$7.99 each",
-       "per": null,
-       "sale": true,
-       "until": "Nov 28",
-       "reg": null,
-       "img": "https://f.wishabi.net/page_items/440249826/1794389285/extra_large.jpg"
       },
       {
        "store": "Shoppers",
@@ -1204,6 +1182,15 @@
     "avg_margin": 39
    },
    {
+    "store": "Shoppers",
+    "points": 27,
+    "wins": 4,
+    "big_wins": 4,
+    "real_sales": 7,
+    "fake_sales": 0,
+    "avg_margin": 33
+   },
+   {
     "store": "Independent",
     "points": 26,
     "wins": 5,
@@ -1213,22 +1200,13 @@
     "avg_margin": 28
    },
    {
-    "store": "Shoppers",
-    "points": 24,
-    "wins": 4,
-    "big_wins": 4,
-    "real_sales": 7,
-    "fake_sales": 1,
-    "avg_margin": 33
-   },
-   {
     "store": "FreshSt",
-    "points": 22,
-    "wins": 4,
+    "points": 19,
+    "wins": 3,
     "big_wins": 2,
     "real_sales": 6,
     "fake_sales": 0,
-    "avg_margin": 22
+    "avg_margin": 24
    },
    {
     "store": "Creekside",
@@ -1253,12 +1231,12 @@
    },
    {
     "store": "FreshSt",
-    "points": 113,
+    "points": 110,
     "weeks_won": 0
    },
    {
     "store": "Shoppers",
-    "points": 57,
+    "points": 60,
     "weeks_won": 0
    },
    {
@@ -1295,13 +1273,8 @@
    "whistler_tax": [
     {
      "store": "Nesters",
-     "pct": 25,
+     "pct": 23,
      "items": 11
-    },
-    {
-     "store": "Shoppers",
-     "pct": 24,
-     "items": 9
     },
     {
      "store": "FreshSt",
@@ -1309,8 +1282,13 @@
      "items": 4
     },
     {
+     "store": "Shoppers",
+     "pct": 4,
+     "items": 8
+    },
+    {
      "store": "Independent",
-     "pct": 1,
+     "pct": -1,
      "items": 7
     }
    ]
