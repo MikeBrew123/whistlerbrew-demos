@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T07:05-07:00",
+ "updated": "2026-11-30T07:05-07:00",
  "bubbly": {
   "item": "Bubly",
   "unit": "/can",
@@ -164,7 +164,7 @@
      },
      "pct_cheaper": 59,
      "next_store": "FreshSt",
-     "history": "Lowest in 8 weeks"
+     "history": "Lowest in 9 weeks"
     },
     {
      "item": "Striploin steak",
@@ -192,7 +192,7 @@
       "per": 24.49,
       "name": "AAA Certified Angus Beef Boneless Top Sirloin Steak"
      },
-     "history": "Lowest in 8 weeks"
+     "history": "Lowest in 9 weeks"
     },
     {
      "item": "Beef roast",
@@ -279,7 +279,7 @@
       "per": 12.99,
       "name": "Fresh AAA Certified Angus Beef Brisket (subject to availabil"
      },
-     "history": "Lowest in 8 weeks"
+     "history": "Lowest in 9 weeks"
     },
     {
      "item": "Chicken wings",
@@ -317,24 +317,24 @@
       },
       {
        "store": "FreshSt",
-       "name": "Vij\u2019s Cauliflower - Chilli Garlic Wings 460g",
-       "price": "$8.59",
+       "name": "Chicken Wings - Split Family Pack",
+       "price": "$17.84 avg/ea",
        "was": null,
-       "per": 8.47,
+       "per": 8.99,
        "sale": false,
        "until": "",
        "reg": null,
-       "img": "https://gmfgcdn.azureedge.net/gmfgcdn-41100db7-5d96-426e-a77b-dbba44febaba/0062801135391_00.jpg?width=500"
+       "img": "https://gmfgcdn.azureedge.net/gmfgcdn-41100db7-5d96-426e-a77b-dbba44febaba/0020083400000_00.jpg?width=500"
       }
      ],
      "everyday": {
       "store": "FreshSt",
-      "per": 8.47,
-      "name": "Vij\u2019s Cauliflower - Chilli Garlic Wings 460g"
+      "per": 8.99,
+      "name": "Chicken Wings - Split Family Pack"
      },
      "pct_cheaper": 29,
      "next_store": "Nesters",
-     "history": "Lowest in 8 weeks"
+     "history": "Lowest in 9 weeks"
     },
     {
      "item": "Chicken thighs",
@@ -450,7 +450,7 @@
      },
      "pct_cheaper": 54,
      "next_store": "FreshSt",
-     "history": "Lowest in 8 weeks",
+     "history": "Lowest in 9 weeks",
      "south": {
       "town": "Squamish",
       "store": "No Frills",
@@ -493,7 +493,7 @@
      },
      "pct_cheaper": 33,
      "next_store": "FreshSt",
-     "history": "Lowest in 8 weeks"
+     "history": "Lowest in 9 weeks"
     },
     {
      "item": "Pork chops",
@@ -616,16 +616,6 @@
      "unit": "/lb",
      "stores": [
       {
-       "store": "Shoppers",
-       "name": "PC BACON 375g",
-       "price": "$3.50 each, SATURDAY, NOVEMBER 28 & SUNDAY, NOVEMBER 29 ONLY!",
-       "per": 4.23,
-       "sale": true,
-       "until": "Nov 30",
-       "reg": null,
-       "img": "https://f.wishabi.net/page_items/440938685/1794989696/extra_large.jpg"
-      },
-      {
        "store": "Independent",
        "name": "PC\u00ae BACON, 375 G",
        "price": "2/ $12.00 or $6.50 ea.",
@@ -634,11 +624,26 @@
        "until": "Dec 3",
        "reg": null,
        "img": "https://f.wishabi.net/page_items/441321152/1795243624/extra_large.jpg"
+      },
+      {
+       "store": "FreshSt",
+       "name": "Harvest - Applewood Bacon 500g",
+       "price": "$19.49",
+       "was": null,
+       "per": 17.68,
+       "sale": false,
+       "until": "",
+       "reg": null,
+       "img": "https://gmfgcdn.azureedge.net/gmfgcdn-41100db7-5d96-426e-a77b-dbba44febaba/0005739380032_00.jpg?width=500"
       }
      ],
-     "pct_cheaper": 42,
-     "next_store": "Independent",
-     "history": "Lowest in 8 weeks"
+     "everyday": {
+      "store": "FreshSt",
+      "per": 17.68,
+      "name": "Harvest - Applewood Bacon 500g"
+     },
+     "pct_cheaper": 59,
+     "next_store": "FreshSt"
     },
     {
      "item": "Sausages",
@@ -815,7 +820,7 @@
       "per": 9.49,
       "name": "Dairyland Coffee Cream - 18% m.f. 473ml"
      },
-     "history": "Lowest in 8 weeks"
+     "history": "Lowest in 9 weeks"
     },
     {
      "item": "Coffee cream 18%, big (946 mL+)",
@@ -833,16 +838,6 @@
      "unit": "/dozen",
      "stores": [
       {
-       "store": "Shoppers",
-       "name": "GRADE \"A\" LARGE WHITE EGGS",
-       "price": "$3.99 each",
-       "per": 3.99,
-       "sale": true,
-       "until": "Nov 30",
-       "reg": null,
-       "img": "https://f.wishabi.net/page_items/440939638/1794989698/extra_large.jpg"
-      },
-      {
        "store": "FreshSt",
        "name": "Golden Valley - White Eggs - Large 12pk",
        "price": "$5.59",
@@ -852,6 +847,16 @@
        "until": "",
        "reg": null,
        "img": "https://gmfgcdn.azureedge.net/gmfgcdn-41100db7-5d96-426e-a77b-dbba44febaba/0005574205058_00.jpg?width=500"
+      },
+      {
+       "store": "Shoppers",
+       "name": "PC FREE-RUN EGGS (1 Dozen) or SILK DAIRY FREE CREAMER (890mL)",
+       "price": "$5.79 each",
+       "per": 5.79,
+       "sale": true,
+       "until": "Dec 5",
+       "reg": null,
+       "img": "https://f.wishabi.net/page_items/440939156/1794989712/extra_large.jpg"
       }
      ],
      "everyday": {
@@ -859,23 +864,21 @@
       "per": 5.59,
       "name": "Golden Valley - White Eggs - Large 12pk"
      },
-     "pct_cheaper": 29,
-     "next_store": "FreshSt"
+     "pct_cheaper": 3,
+     "next_store": "Shoppers",
+     "south": {
+      "town": "Squamish",
+      "store": "Walmart",
+      "name": "Great Value large white eggs",
+      "per": 4.14,
+      "price": "$10.34",
+      "pct": 26
+     }
     },
     {
      "item": "Butter",
      "unit": "/100g",
      "stores": [
-      {
-       "store": "Shoppers",
-       "name": "NO NAME BUTTER",
-       "price": "$5.49 each, SATURDAY, NOVEMBER 28 & SUNDAY, NOVEMBER 29 ONLY!",
-       "per": 1.21,
-       "sale": true,
-       "until": "Nov 30",
-       "reg": null,
-       "img": "https://f.wishabi.net/page_items/440939350/1794989694/extra_large.jpg"
-      },
       {
        "store": "FreshSt",
        "name": "Dairyland Creamery Butter - Salted 454g",
@@ -903,8 +906,16 @@
       "per": 2.05,
       "name": "Meadowvale - Creamery Butter - Salted 454g"
      },
-     "pct_cheaper": 21,
-     "next_store": "FreshSt"
+     "pct_cheaper": 12,
+     "next_store": "Nesters",
+     "south": {
+      "town": "Squamish",
+      "store": "Walmart",
+      "name": "Gay Lea butter",
+      "per": 1.09,
+      "price": "$4.97",
+      "pct": 29
+     }
     },
     {
      "item": "Cheese",
@@ -959,7 +970,7 @@
      },
      "pct_cheaper": 40,
      "next_store": "Independent",
-     "history": "Lowest in 8 weeks"
+     "history": "Lowest in 9 weeks"
     },
     {
      "item": "Yogurt",
@@ -1120,16 +1131,6 @@
        "img": "https://f.wishabi.net/page_items/441321192/1795243619/extra_large.jpg"
       },
       {
-       "store": "Shoppers",
-       "name": "ROYALE BATHROOM TISSUE",
-       "price": "$7.99 each SATURDAY, NOVEMBER 28 & SUNDAY, NOVEMBER 29 ONLY",
-       "per": null,
-       "sale": true,
-       "until": "Nov 30",
-       "reg": null,
-       "img": "https://f.wishabi.net/page_items/440938686/1794989697/extra_large.jpg"
-      },
-      {
        "store": "FreshSt",
        "name": "Sky Bathroom Tissue 12pk",
        "price": "$8.99",
@@ -1173,6 +1174,15 @@
   "week_of": "2026-11-26",
   "standings": [
    {
+    "store": "Independent",
+    "points": 32,
+    "wins": 6,
+    "big_wins": 5,
+    "real_sales": 7,
+    "fake_sales": 1,
+    "avg_margin": 34
+   },
+   {
     "store": "Nesters",
     "points": 31,
     "wins": 5,
@@ -1182,31 +1192,22 @@
     "avg_margin": 39
    },
    {
-    "store": "Shoppers",
-    "points": 27,
-    "wins": 4,
-    "big_wins": 4,
-    "real_sales": 7,
-    "fake_sales": 0,
-    "avg_margin": 33
-   },
-   {
-    "store": "Independent",
-    "points": 26,
-    "wins": 5,
-    "big_wins": 4,
-    "real_sales": 6,
-    "fake_sales": 1,
-    "avg_margin": 28
-   },
-   {
     "store": "FreshSt",
-    "points": 19,
-    "wins": 3,
+    "points": 25,
+    "wins": 5,
     "big_wins": 2,
     "real_sales": 6,
     "fake_sales": 0,
-    "avg_margin": 24
+    "avg_margin": 18
+   },
+   {
+    "store": "Shoppers",
+    "points": 7,
+    "wins": 1,
+    "big_wins": 1,
+    "real_sales": 5,
+    "fake_sales": 1,
+    "avg_margin": 40
    },
    {
     "store": "Creekside",
@@ -1221,7 +1222,7 @@
   "season": [
    {
     "store": "Independent",
-    "points": 352,
+    "points": 358,
     "weeks_won": 4
    },
    {
@@ -1231,12 +1232,12 @@
    },
    {
     "store": "FreshSt",
-    "points": 110,
+    "points": 116,
     "weeks_won": 0
    },
    {
     "store": "Shoppers",
-    "points": 60,
+    "points": 40,
     "weeks_won": 0
    },
    {
@@ -1277,14 +1278,14 @@
      "items": 11
     },
     {
+     "store": "Shoppers",
+     "pct": 21,
+     "items": 6
+    },
+    {
      "store": "FreshSt",
      "pct": 7,
      "items": 4
-    },
-    {
-     "store": "Shoppers",
-     "pct": 4,
-     "items": 8
     },
     {
      "store": "Independent",
