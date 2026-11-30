@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T11:01:26.126Z",
+  "updated_at": "2026-11-30T11:01:25.984Z",
   "fires": [
     {
       "country": "Belgium",
@@ -212,11 +212,11 @@
     "deduped": 0,
     "rerouted": 0,
     "notes": [
-      "No new Canada or world articles provided in input",
-      "All 27 existing fires retained with Active status",
-      "No fires eligible for removal (none contained >60 days ago)",
-      "All images preserved from existing dataset",
-      "No duplicates detected across sources"
+      "No new Canada or World news articles provided in input",
+      "All 27 existing fires retained as Active status",
+      "No fires merged - each entry represents distinct geographic/administrative area",
+      "All images preserved from existing_fires",
+      "No deduplication needed - no duplicate stories across sources"
     ]
   }
 }
