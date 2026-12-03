@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T17:01:28.039Z",
+  "updated_at": "2026-12-03T05:01:28.229Z",
   "fires": [
     {
       "country": "Belgium",
@@ -202,6 +202,6 @@
   ],
   "last_report": {
     "error": "Claude parse failed",
-    "raw": "```json\n{\n  \"canada_news\": [\n    {\n      \"title\": \"Summerland wildfire victims receive Christmas decorations through community drive\",\n      \"url\": \"https://globalnews.ca/news/12174524/summerland-wild"
+    "raw": "```json\n{\n  \"canada_news\": [\n    {\n      \"title\": \"Months after Bald Range wildfire, Faulder resident still rebuilding\",\n      \"url\": \"https://globalnews.ca/news/12172602/faulder-bald-range-wildfire/\""
   }
 }
