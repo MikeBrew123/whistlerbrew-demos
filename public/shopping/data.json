@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T07:05-07:00",
+ "updated": "2026-12-03T07:05-07:00",
  "bubbly": {
   "item": "Bubly",
   "unit": "/can",
@@ -13,16 +13,6 @@
     "until": "Dec 10",
     "reg": null,
     "img": "https://f.wishabi.net/page_items/442202502/1795844362/extra_large.jpg"
-   },
-   {
-    "store": "Nesters",
-    "name": "Bubly Sparkling Water",
-    "price": "$7.79 ea",
-    "per": 0.65,
-    "sale": true,
-    "until": "Dec 3",
-    "reg": null,
-    "img": "https://f.wishabi.net/page_items/441291213/1795206527/extra_large.jpg"
    },
    {
     "store": "Shoppers",
@@ -51,8 +41,8 @@
    "per": 0.79,
    "name": "Bubly Sparkling Water Beverage - Blackberry 12/355ml"
   },
-  "pct_cheaper": 11,
-  "next_store": "Nesters"
+  "pct_cheaper": 17,
+  "next_store": "Shoppers"
  },
  "stores": [
   {
@@ -115,16 +105,6 @@
        "until": "",
        "reg": null,
        "img": "https://gmfgcdn.azureedge.net/gmfgcdn-41100db7-5d96-426e-a77b-dbba44febaba/0020011500000_01.jpg?width=500"
-      },
-      {
-       "store": "Independent",
-       "name": "PC\u00ae FREE FROM\u2122 LEAN GROUND BEEF, 454 G",
-       "price": "$10.00",
-       "per": 9.99,
-       "sale": true,
-       "until": "Dec 3",
-       "reg": null,
-       "img": "https://f.wishabi.net/page_items/441321150/1795243622/extra_large.jpg"
       }
      ],
      "everyday": {
@@ -148,16 +128,6 @@
      "unit": "/lb",
      "stores": [
       {
-       "store": "Nesters",
-       "name": "Rib Eye Roast",
-       "price": "$15.99 lb",
-       "per": 15.99,
-       "sale": true,
-       "until": "Dec 3",
-       "reg": null,
-       "img": "https://f.wishabi.net/page_items/441417756/1795449638/extra_large.jpg"
-      },
-      {
        "store": "FreshSt",
        "name": "AAA Certified Angus Beef Rib Eye Steak",
        "price": "$29.23 avg/ea",
@@ -173,10 +143,7 @@
       "store": "FreshSt",
       "per": 38.99,
       "name": "AAA Certified Angus Beef Rib Eye Steak"
-     },
-     "pct_cheaper": 59,
-     "next_store": "FreshSt",
-     "history": "Lowest in 9 weeks"
+     }
     },
     {
      "item": "Striploin steak",
@@ -220,25 +187,13 @@
        "until": "",
        "reg": 15.49,
        "img": "https://gmfgcdn.azureedge.net/gmfgcdn-41100db7-5d96-426e-a77b-dbba44febaba/0020002400000_00.jpg?width=500"
-      },
-      {
-       "store": "Nesters",
-       "name": "Homestyle Roast Beef",
-       "price": "$4.29 100g",
-       "per": 19.46,
-       "sale": true,
-       "until": "Dec 3",
-       "reg": null,
-       "img": "https://f.wishabi.net/page_items/441291045/1795206528/extra_large.jpg"
       }
      ],
      "everyday": {
       "store": "FreshSt",
       "per": 13.99,
       "name": "AAA Certified Angus Beef Outside Round Roast"
-     },
-     "pct_cheaper": 46,
-     "next_store": "Nesters"
+     }
     },
     {
      "item": "Short ribs",
@@ -260,14 +215,6 @@
       "store": "FreshSt",
       "per": 20.99,
       "name": "Short Ribs - Thin Cut Boneless"
-     },
-     "south": {
-      "town": "Squamish",
-      "store": "Save-On-Foods",
-      "name": "Beef Short Rib Roast",
-      "per": 15.99,
-      "price": "$15.99 lb",
-      "pct": 24
      }
     },
     {
@@ -298,26 +245,6 @@
      "unit": "/lb",
      "stores": [
       {
-       "store": "Independent",
-       "name": "SPLIT CHICKEN WINGS",
-       "price": "$4.99 lb",
-       "per": 4.99,
-       "sale": true,
-       "until": "Dec 3",
-       "reg": 6.99,
-       "img": "https://f.wishabi.net/page_items/441321091/1795243645/extra_large.jpg"
-      },
-      {
-       "store": "Nesters",
-       "name": "Split Chicken Wings",
-       "price": "$6.99 lb",
-       "per": 6.99,
-       "sale": true,
-       "until": "Dec 3",
-       "reg": null,
-       "img": "https://f.wishabi.net/page_items/441291000/1795206523/extra_large.jpg"
-      },
-      {
        "store": "Shoppers",
        "name": "PC FULLY COOKED FROZEN CHICKEN BREAST CHUNKS (800g) or CHICKEN WINGS (907g)",
        "price": "$14.49 each",
@@ -344,24 +271,13 @@
       "per": 8.47,
       "name": "Vij\u2019s Cauliflower - Chilli Garlic Wings 460g"
      },
-     "pct_cheaper": 29,
-     "next_store": "Nesters",
-     "history": "Lowest in 9 weeks"
+     "pct_cheaper": 3,
+     "next_store": "FreshSt"
     },
     {
      "item": "Chicken thighs",
      "unit": "/lb",
      "stores": [
-      {
-       "store": "Nesters",
-       "name": "Chicken Thighs",
-       "price": "$6.99 lb",
-       "per": 6.99,
-       "sale": true,
-       "until": "Dec 3",
-       "reg": null,
-       "img": "https://f.wishabi.net/page_items/441417757/1795449639/extra_large.jpg"
-      },
       {
        "store": "FreshSt",
        "name": "Fresh Local Ground Chicken Thighs",
@@ -378,16 +294,6 @@
       "store": "FreshSt",
       "per": 12.49,
       "name": "Fresh Local Ground Chicken Thighs"
-     },
-     "pct_cheaper": 44,
-     "next_store": "FreshSt",
-     "south": {
-      "town": "Squamish",
-      "store": "No Frills",
-      "name": "CHICKEN THIGHS",
-      "per": 4.5,
-      "price": "$4.50 lb",
-      "pct": 36
      }
     },
     {
@@ -399,16 +305,6 @@
      "item": "Whole chicken",
      "unit": "/lb",
      "stores": [
-      {
-       "store": "Independent",
-       "name": "PC\u00ae WHOLE CHICKEN AIR CHILLED, UP TO 1.7 KG",
-       "price": "$15.00",
-       "per": 4.0,
-       "sale": true,
-       "until": "Dec 3",
-       "reg": null,
-       "img": "https://f.wishabi.net/page_items/441321153/1795243625/extra_large.jpg"
-      },
       {
        "store": "FreshSt",
        "name": "Fresh Local Whole Grade A Frying Chicken",
@@ -426,8 +322,14 @@
       "per": 6.49,
       "name": "Fresh Local Whole Grade A Frying Chicken"
      },
-     "pct_cheaper": 38,
-     "next_store": "FreshSt"
+     "south": {
+      "town": "Vancouver",
+      "store": "No Frills",
+      "name": "MARVID FROZEN WHOLE CHICKEN",
+      "per": 4.99,
+      "price": "$4.99 lb",
+      "pct": 23
+     }
     },
     {
      "item": "Chicken breast",
@@ -439,9 +341,9 @@
        "price": "$5.99 lb",
        "per": 5.99,
        "sale": true,
-       "until": "Dec 3",
+       "until": "Dec 10",
        "reg": null,
-       "img": "https://f.wishabi.net/page_items/441291007/1795206532/extra_large.jpg"
+       "img": "https://f.wishabi.net/page_items/442142718/1795827605/extra_large.jpg"
       },
       {
        "store": "Independent",
@@ -472,30 +374,12 @@
      },
      "pct_cheaper": 13,
      "next_store": "Independent",
-     "history": "Lowest in 9 weeks",
-     "south": {
-      "town": "Squamish",
-      "store": "No Frills",
-      "name": "SPLIT CHICKEN BREAST",
-      "per": 3.99,
-      "price": "$3.99 lb",
-      "pct": 33
-     }
+     "history": "Lowest in 9 weeks"
     },
     {
      "item": "Pork belly",
      "unit": "/lb",
      "stores": [
-      {
-       "store": "Nesters",
-       "name": "Pork Belly Quarter Cut",
-       "price": "$5.99 lb",
-       "per": 5.99,
-       "sale": true,
-       "until": "Dec 3",
-       "reg": null,
-       "img": "https://f.wishabi.net/page_items/441290999/1795206522/extra_large.jpg"
-      },
       {
        "store": "FreshSt",
        "name": "Canadian Fresh Side Pork Belly",
@@ -513,9 +397,14 @@
       "per": 8.99,
       "name": "Canadian Fresh Side Pork Belly"
      },
-     "pct_cheaper": 33,
-     "next_store": "FreshSt",
-     "history": "Lowest in 9 weeks"
+     "south": {
+      "town": "Squamish",
+      "store": "No Frills",
+      "name": "PORK BELLY PORTIONS",
+      "per": 5.48,
+      "price": "$5.48 lb",
+      "pct": 39
+     }
     },
     {
      "item": "Pork chops",
@@ -531,25 +420,13 @@
        "until": "",
        "reg": 7.99,
        "img": "https://gmfgcdn.azureedge.net/gmfgcdn-41100db7-5d96-426e-a77b-dbba44febaba/0020026200000_00.jpg?width=500"
-      },
-      {
-       "store": "Nesters",
-       "name": "Pork Chops",
-       "price": "$6.99 lb",
-       "per": 6.99,
-       "sale": true,
-       "until": "Dec 3",
-       "reg": null,
-       "img": "https://f.wishabi.net/page_items/441291008/1795206533/extra_large.jpg"
       }
      ],
      "everyday": {
       "store": "FreshSt",
-      "per": 7.49,
-      "name": "Canadian Fresh Boneless Pork Sirloin Chops"
-     },
-     "pct_cheaper": 21,
-     "next_store": "Nesters"
+      "per": 8.49,
+      "name": "Pork Loin Rib Chops"
+     }
     },
     {
      "item": "Pork shoulder",
@@ -629,12 +506,12 @@
       "name": "Canadian Fresh Lean Ground Pork"
      },
      "south": {
-      "town": "Squamish",
-      "store": "Save-On-Foods",
-      "name": "Ground Pork",
-      "per": 3.99,
-      "price": "$3.99 lb",
-      "pct": 39
+      "town": "Vancouver",
+      "store": "No Frills",
+      "name": "GROUND CHICKEN, 454 G OR LEAN GROUND PORK, 450 G",
+      "per": 4.0,
+      "price": "$4.00",
+      "pct": 38
      }
     },
     {
@@ -647,9 +524,9 @@
        "price": "2/ $12.00 or $6.50 ea.",
        "per": 7.26,
        "sale": true,
-       "until": "Dec 3",
+       "until": "Dec 10",
        "reg": null,
-       "img": "https://f.wishabi.net/page_items/441321152/1795243624/extra_large.jpg"
+       "img": "https://f.wishabi.net/page_items/442202663/1795844360/extra_large.jpg"
       },
       {
        "store": "FreshSt",
@@ -703,6 +580,16 @@
        "until": "",
        "reg": null,
        "img": "https://gmfgcdn.azureedge.net/gmfgcdn-41100db7-5d96-426e-a77b-dbba44febaba/0005739370012_00.jpg?width=500"
+      },
+      {
+       "store": "Shoppers",
+       "name": "HARVEST DOUBLE SMOKED FARMER'S (500g), PC SMOKIES (1kg) SAUSAGES or FULLY-COOKED",
+       "price": "$12.99 each",
+       "per": 11.78,
+       "sale": true,
+       "until": "Dec 11",
+       "reg": null,
+       "img": "https://f.wishabi.net/page_items/442313632/1796089388/extra_large.jpg"
       }
      ],
      "everyday": {
@@ -715,9 +602,9 @@
      "south": {
       "town": "Vancouver",
       "store": "Real Canadian Superstore",
-      "name": "BREAKFAST BEEF & PORK SAUSAGE",
-      "per": 4.5,
-      "price": "$4.50 lb",
+      "name": "NO NAME\u00ae SMOKED\u00a0SAUSAGES, 900 G",
+      "per": 4.53,
+      "price": "$8.99",
       "pct": 38
      }
     },
@@ -753,30 +640,12 @@
       "name": "Sockeye Salmon Fillets - Previously Frozen"
      },
      "pct_cheaper": 52,
-     "next_store": "FreshSt",
-     "south": {
-      "town": "Vancouver",
-      "store": "No Frills",
-      "name": "HIGH LINER WILD PACIFIC PINK SALMON FILLETS, 400 g",
-      "per": 11.33,
-      "price": "$9.99",
-      "pct": 29
-     }
+     "next_store": "FreshSt"
     },
     {
      "item": "Lamb",
      "unit": "/lb",
      "stores": [
-      {
-       "store": "Independent",
-       "name": "NEW ZEALAND LAMB SHANK",
-       "price": "$12.00 lb",
-       "per": 12.0,
-       "sale": true,
-       "until": "Dec 3",
-       "reg": null,
-       "img": "https://f.wishabi.net/page_items/441321144/1795243617/extra_large.jpg"
-      },
       {
        "store": "FreshSt",
        "name": "Canadian Ground Lamb",
@@ -794,8 +663,14 @@
       "per": 17.99,
       "name": "Canadian Ground Lamb"
      },
-     "pct_cheaper": 33,
-     "next_store": "FreshSt"
+     "south": {
+      "town": "Vancouver",
+      "store": "Real Canadian Superstore",
+      "name": "NEW ZEALAND STEWING LAMB, 1.25 KG",
+      "per": 11.25,
+      "price": "$31.00",
+      "pct": 37
+     }
     }
    ]
   },
@@ -808,16 +683,6 @@
      "unit": "/100g",
      "stores": [
       {
-       "store": "Independent",
-       "name": "LAVAZZA WHOLE BEAN COFFEE, 1 KG",
-       "price": "$24.00",
-       "per": 2.4,
-       "sale": true,
-       "until": "Dec 3",
-       "reg": null,
-       "img": "https://f.wishabi.net/page_items/441321238/1795243650/extra_large.jpg"
-      },
-      {
        "store": "FreshSt",
        "name": "Republica Coffee Roasters - Organic The Lion\u2019s Den Blend - Light Roast 454g",
        "price": "$15.99",
@@ -827,16 +692,6 @@
        "until": "",
        "reg": 4.62,
        "img": "https://gmfgcdn.azureedge.net/gmfgcdn-41100db7-5d96-426e-a77b-dbba44febaba/0062784332874_00.jpg?width=500"
-      },
-      {
-       "store": "Nesters",
-       "name": "Kicking Horse Organic Coffee",
-       "price": "$17.99 ea",
-       "per": 3.96,
-       "sale": true,
-       "until": "Dec 3",
-       "reg": null,
-       "img": "https://f.wishabi.net/page_items/441291154/1795206528/extra_large.jpg"
       },
       {
        "store": "Shoppers",
@@ -854,8 +709,16 @@
       "per": 5.0,
       "name": "Lavazza - Qualita Rossa Roasted Ground Coffee 250g"
      },
-     "pct_cheaper": 32,
-     "next_store": "FreshSt"
+     "pct_cheaper": 26,
+     "next_store": "Shoppers",
+     "south": {
+      "town": "Squamish",
+      "store": "Walmart",
+      "name": "Lavazza Crema e Gusto ground coffee",
+      "per": 2.79,
+      "price": "$6.97",
+      "pct": 21
+     }
     },
     {
      "item": "Coffee cream 18%, small (473 mL)",
@@ -896,6 +759,16 @@
      "unit": "/dozen",
      "stores": [
       {
+       "store": "Shoppers",
+       "name": "GRADE \"A\" LARGE WHITE EGGS",
+       "price": "$3.99 each",
+       "per": 3.99,
+       "sale": true,
+       "until": "Dec 7",
+       "reg": null,
+       "img": "https://f.wishabi.net/page_items/442314189/1796089364/extra_large.jpg"
+      },
+      {
        "store": "FreshSt",
        "name": "Golden Valley - White Eggs - Large 12pk",
        "price": "$5.59",
@@ -905,16 +778,6 @@
        "until": "",
        "reg": null,
        "img": "https://gmfgcdn.azureedge.net/gmfgcdn-41100db7-5d96-426e-a77b-dbba44febaba/0005574205058_00.jpg?width=500"
-      },
-      {
-       "store": "Shoppers",
-       "name": "PC FREE-RUN EGGS (1 Dozen) or SILK DAIRY FREE CREAMER (890mL)",
-       "price": "$5.79 each",
-       "per": 5.79,
-       "sale": true,
-       "until": "Dec 5",
-       "reg": null,
-       "img": "https://f.wishabi.net/page_items/440939156/1794989712/extra_large.jpg"
       }
      ],
      "everyday": {
@@ -922,21 +785,23 @@
       "per": 5.59,
       "name": "Golden Valley - White Eggs - Large 12pk"
      },
-     "pct_cheaper": 3,
-     "next_store": "Shoppers",
-     "south": {
-      "town": "Squamish",
-      "store": "Walmart",
-      "name": "Great Value large white eggs",
-      "per": 4.14,
-      "price": "$10.34",
-      "pct": 26
-     }
+     "pct_cheaper": 29,
+     "next_store": "FreshSt"
     },
     {
      "item": "Butter",
      "unit": "/100g",
      "stores": [
+      {
+       "store": "Shoppers",
+       "name": "NO NAME BUTTER",
+       "price": "$5.49 each",
+       "per": 1.21,
+       "sale": true,
+       "until": "Dec 11",
+       "reg": null,
+       "img": "https://f.wishabi.net/page_items/442311364/1796089359/extra_large.jpg"
+      },
       {
        "store": "FreshSt",
        "name": "Dairyland Creamery Butter - Salted 454g",
@@ -947,16 +812,6 @@
        "until": "",
        "reg": 1.97,
        "img": "https://gmfgcdn.azureedge.net/gmfgcdn-41100db7-5d96-426e-a77b-dbba44febaba/0006870004505_00.jpg?width=500"
-      },
-      {
-       "store": "Nesters",
-       "name": "Lactantia Butter Sticks",
-       "price": "$7.99 ea",
-       "per": 1.76,
-       "sale": true,
-       "until": "Dec 3",
-       "reg": null,
-       "img": "https://f.wishabi.net/page_items/441291090/1795206530/extra_large.jpg"
       }
      ],
      "everyday": {
@@ -964,16 +819,8 @@
       "per": 2.05,
       "name": "Meadowvale - Creamery Butter - Salted 454g"
      },
-     "pct_cheaper": 12,
-     "next_store": "Nesters",
-     "south": {
-      "town": "Squamish",
-      "store": "Walmart",
-      "name": "Gay Lea butter",
-      "per": 1.09,
-      "price": "$4.97",
-      "pct": 29
-     }
+     "pct_cheaper": 21,
+     "next_store": "FreshSt"
     },
     {
      "item": "Cheese",
@@ -1028,7 +875,15 @@
      },
      "pct_cheaper": 21,
      "next_store": "Independent",
-     "history": "Lowest in 9 weeks"
+     "history": "Lowest in 9 weeks",
+     "south": {
+      "town": "Vancouver",
+      "store": "Real Canadian Superstore",
+      "name": "DAIYA DAIRY FREE CHEESE ALTERNATIVE SLICES, SHREDS, BLOCKS, ",
+      "per": 0.66,
+      "price": "$1.50",
+      "pct": 31
+     }
     },
     {
      "item": "Yogurt",
@@ -1106,26 +961,6 @@
       },
       {
        "store": "Independent",
-       "name": "CHARMIN BATHROOM TISSUE 12=48 ROLLS OR BOUNTY PAPER TOWELS 6-12 ROLLS",
-       "price": "$15.00",
-       "per": null,
-       "sale": true,
-       "until": "Dec 3",
-       "reg": null,
-       "img": "https://f.wishabi.net/page_items/441321192/1795243619/extra_large.jpg"
-      },
-      {
-       "store": "Nesters",
-       "name": "Western Family Ultra Paper Towels",
-       "price": "$7.99 ea",
-       "per": null,
-       "sale": true,
-       "until": "Dec 3",
-       "reg": null,
-       "img": "https://f.wishabi.net/page_items/441291336/1795206527/extra_large.jpg"
-      },
-      {
-       "store": "Independent",
        "name": "PC\u00ae MAX\u2122 PAPER TOWEL, 8=24 ROLLS",
        "price": "$22.00",
        "per": null,
@@ -1133,6 +968,16 @@
        "until": "Dec 10",
        "reg": null,
        "img": "https://f.wishabi.net/page_items/442202468/1795844352/extra_large.jpg"
+      },
+      {
+       "store": "Shoppers",
+       "name": "CHARMIN BATHROOM TISSUE (6 Roll) or BOUNTY PAPER TOWELS (2 Roll - 3 Roll)",
+       "price": "$6.99 each",
+       "per": null,
+       "sale": true,
+       "until": "Dec 7",
+       "reg": null,
+       "img": "https://f.wishabi.net/page_items/442314188/1796089363/extra_large.jpg"
       },
       {
        "store": "Shoppers",
@@ -1153,6 +998,16 @@
        "until": "Dec 5",
        "reg": null,
        "img": "https://f.wishabi.net/page_items/440942080/1794989739/extra_large.jpg"
+      },
+      {
+       "store": "Shoppers",
+       "name": "NO NAME PAPER TOWELS (2 Roll), ALUMINUM FOIL (25') or GLAD CLING WRAP (30m)",
+       "price": "$1.49 each",
+       "per": null,
+       "sale": true,
+       "until": "Dec 5",
+       "reg": null,
+       "img": "https://f.wishabi.net/page_items/440943839/1794989732/extra_large.jpg"
       }
      ]
     },
@@ -1160,16 +1015,6 @@
      "item": "Toilet paper",
      "unit": null,
      "deals": [
-      {
-       "store": "Independent",
-       "name": "PUREX BATHROOM TISSUE, 8=16 ROLLS OR SCOTTIES FACIAL TISSUE, 6'S",
-       "price": "PC Optimum Members Price** $3.99",
-       "per": null,
-       "sale": true,
-       "until": "Dec 3",
-       "reg": null,
-       "img": "https://f.wishabi.net/page_items/441321074/1795243619/extra_large.jpg"
-      },
       {
        "store": "Independent",
        "name": "ROYALE BATHROOM TISSUE, 8=16 ROLLS",
@@ -1201,14 +1046,24 @@
        "img": "https://f.wishabi.net/page_items/442202386/1795844360/extra_large.jpg"
       },
       {
-       "store": "Independent",
-       "name": "CHARMIN BATHROOM TISSUE 12=48 ROLLS OR BOUNTY PAPER TOWELS 6-12 ROLLS",
-       "price": "$15.00",
+       "store": "Shoppers",
+       "name": "PC BATHROOM TISSUE",
+       "price": "$7.99 each",
        "per": null,
        "sale": true,
-       "until": "Dec 3",
+       "until": "Dec 11",
        "reg": null,
-       "img": "https://f.wishabi.net/page_items/441321192/1795243619/extra_large.jpg"
+       "img": "https://f.wishabi.net/page_items/442311365/1796089360/extra_large.jpg"
+      },
+      {
+       "store": "Shoppers",
+       "name": "CHARMIN BATHROOM TISSUE (6 Roll) or BOUNTY PAPER TOWELS (2 Roll - 3 Roll)",
+       "price": "$6.99 each",
+       "per": null,
+       "sale": true,
+       "until": "Dec 7",
+       "reg": null,
+       "img": "https://f.wishabi.net/page_items/442314188/1796089363/extra_large.jpg"
       },
       {
        "store": "FreshSt",
@@ -1251,43 +1106,43 @@
  ],
  "nesters_locals_day": "2026-12-31",
  "scoreboard": {
-  "week_of": "2026-11-26",
+  "week_of": "2026-12-03",
   "standings": [
    {
     "store": "Independent",
-    "points": 51,
-    "wins": 9,
-    "big_wins": 8,
-    "real_sales": 11,
-    "fake_sales": 1,
-    "avg_margin": 34
-   },
-   {
-    "store": "Nesters",
-    "points": 36,
-    "wins": 6,
+    "points": 30,
+    "wins": 5,
     "big_wins": 4,
-    "real_sales": 13,
-    "fake_sales": 1,
+    "real_sales": 7,
+    "fake_sales": 0,
     "avg_margin": 36
    },
    {
-    "store": "FreshSt",
+    "store": "Shoppers",
     "points": 22,
     "wins": 4,
-    "big_wins": 2,
-    "real_sales": 6,
-    "fake_sales": 0,
-    "avg_margin": 21
+    "big_wins": 3,
+    "real_sales": 7,
+    "fake_sales": 1,
+    "avg_margin": 18
    },
    {
-    "store": "Shoppers",
-    "points": 7,
-    "wins": 1,
+    "store": "Nesters",
+    "points": 16,
+    "wins": 3,
     "big_wins": 1,
     "real_sales": 5,
-    "fake_sales": 1,
-    "avg_margin": 21
+    "fake_sales": 0,
+    "avg_margin": 27
+   },
+   {
+    "store": "FreshSt",
+    "points": 11,
+    "wins": 1,
+    "big_wins": 1,
+    "real_sales": 6,
+    "fake_sales": 0,
+    "avg_margin": 26
    },
    {
     "store": "Creekside",
@@ -1302,22 +1157,22 @@
   "season": [
    {
     "store": "Independent",
-    "points": 377,
-    "weeks_won": 4
+    "points": 407,
+    "weeks_won": 5
    },
    {
     "store": "Nesters",
-    "points": 319,
+    "points": 335,
     "weeks_won": 5
    },
    {
     "store": "FreshSt",
-    "points": 113,
+    "points": 124,
     "weeks_won": 0
    },
    {
     "store": "Shoppers",
-    "points": 40,
+    "points": 62,
     "weeks_won": 0
    },
    {
@@ -1326,21 +1181,21 @@
     "weeks_won": 0
    }
   ],
-  "weeks_scored": 10,
+  "weeks_scored": 11,
   "awards": {
    "worth_the_drive": {
-    "store": "Nesters",
+    "store": "Independent",
     "avg_margin": 36,
-    "wins": 6
+    "wins": 5
    },
    "fake_sale": {
-    "store": "Nesters",
-    "item": "Beef roast",
-    "name": "Homestyle Roast Beef",
-    "per": 19.46,
-    "everyday": 13.99,
+    "store": "Shoppers",
+    "item": "Sausages",
+    "name": "HARVEST DOUBLE SMOKED FARMER'S (500g), PC SMOKIES (1kg) SAUS",
+    "per": 11.78,
+    "everyday": 9.97,
     "unit": "/lb",
-    "pct_over": 39
+    "pct_over": 18
    },
    "deepest": {
     "store": "FreshSt",
@@ -1354,23 +1209,23 @@
    "whistler_tax": [
     {
      "store": "Nesters",
-     "pct": 26,
-     "items": 12
+     "pct": 51,
+     "items": 4
     },
     {
      "store": "Shoppers",
-     "pct": 21,
-     "items": 6
+     "pct": 34,
+     "items": 8
     },
     {
      "store": "Independent",
-     "pct": 19,
-     "items": 12
+     "pct": 29,
+     "items": 6
     },
     {
      "store": "FreshSt",
-     "pct": 14,
-     "items": 5
+     "pct": 24,
+     "items": 4
     }
    ]
   }
