@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T05:01:28.070Z",
+  "updated_at": "2026-12-04T17:01:28.069Z",
   "fires": [
     {
       "country": "Belgium",
@@ -202,6 +202,6 @@
   ],
   "last_report": {
     "error": "Claude parse failed",
-    "raw": "```json\n{\n  \"canada_news\": [\n    {\n      \"title\": \"Months after Bald Range wildfire, Faulder resident still rebuilding\",\n      \"url\": \"https://globalnews.ca/news/12172602/faulder-bald-range-wildfire/\""
+    "raw": "```json\n{\n  \"canada_news\": [\n    {\n      \"title\": \"Firefighters respond to 3-alarm fire at semi-detached Toronto home\",\n      \"url\": \"https://globalnews.ca/news/12178956/pinemore-crescent-toronto-fire"
   }
 }
