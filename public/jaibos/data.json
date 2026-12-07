@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-03T07:01-07:00",
+ "updated": "2026-12-07T06:57-07:00",
  "season": {
   "label": "2026-27 season",
   "status": "Season on 🔥",
-  "note": "Jaibos are 2-4 and in 8th place after Series 3; no public source found for their Series 2 games or one Series 3 game."
+  "note": "Series 1 opened Nov 14-15, 2026 with 9 teams; I found no public Jaibos results for Series 2 or 3, and no posted 2026-27 roster or season stats."
  },
  "manager": "César López Andrade",
  "games": [
@@ -24,32 +24,32 @@
    "opponent": "Delfines de Puerto Vallarta",
    "home": false,
    "venue": "Unidad Deportiva Agustín Flores Contreras, Puerto Vallarta",
-   "round": "Regular season, Serie 1 game 1",
+   "round": "Serie 1, Juego 1",
    "result": "L 3-6",
-   "note": "Opening game of the season; the result is from the Tribuna recap",
-   "url": "https://tribunadelabahia.com.mx/delfines-puerto-vallarta-jaibos-sayulita-serie/"
+   "note": "The NTV recap also gives 6-3, but one line in the Tribuna article says 5-3. The 18:00 start time comes from Tribuna's preview: https://tribunadelabahia.com.mx/delfines-puerto-vallarta-jaibos-sayulita-serie/",
+   "url": "https://ntv.com.mx/2026/11/17/puerto-vallarta-y-compostela-arrancan-con-dos-triunfos-en-la-liga-nayarita-de-beisbol/"
   },
   {
    "date": "2026-11-15",
    "time": null,
    "opponent": "Delfines de Puerto Vallarta",
    "home": true,
-   "venue": "Sayulita",
-   "round": "Regular season, Serie 1 game 2",
+   "venue": "Estadio Manuel Rodríguez Sánchez, Sayulita",
+   "round": "Serie 1, Juego 2",
    "result": "L 4-10",
-   "note": "Delfines swept the series 2-0",
+   "note": "Tribuna's Nov 18 story and the municipal release place this game in Sayulita. An earlier Tribuna preview had listed it in Vallarta. Delfines swept the series.",
    "url": "https://tribunadelabahia.com.mx/puerto-vallarta-delfines-victoria-serie-linabe/"
   },
   {
-   "date": "2026-11-29",
+   "date": "2026-12-05",
    "time": null,
-   "opponent": "Tabaqueros de Santiago",
-   "home": true,
-   "venue": "Sayulita (team home park: Estadio Manuel Rodríguez Sánchez)",
-   "round": "Regular season, Serie 3",
-   "result": "W 10-3",
-   "note": "Date is the day the team posted it; the team says it was a home win",
-   "url": "https://www.instagram.com/jaibosdesayulita/reel/DgWQVYOOfZQ/"
+   "opponent": "Cachorros de Acaponeta",
+   "home": false,
+   "venue": "Acaponeta (ballpark not named)",
+   "round": "Serie 4, Juego 1",
+   "result": "W 7-4",
+   "note": "Andy Vásquez and Samuel Hernández each hit a home run. Uziel Flores got the win and Emilio Ramos the save.",
+   "url": "https://www.instagram.com/jaibosdesayulita/p/DgmM9kmRrcq/"
   },
   {
    "date": "2026-12-06",
@@ -57,61 +57,40 @@
    "opponent": "Cachorros de Acaponeta",
    "home": true,
    "venue": "Estadio Manuel Rodríguez Sánchez, Sayulita",
-   "round": "Regular season, Serie 4",
-   "result": null,
-   "note": "Scheduled, per the team's game poster",
-   "url": "https://www.instagram.com/jaibosdesayulita/p/DgeGc8dB0i_/"
+   "round": "Serie 4, Juego 2",
+   "result": "L 8-9",
+   "note": "Jaibos led 8-4 after 7 innings. The series ended with one win each.",
+   "url": "https://www.instagram.com/jaibosdesayulita/p/DgoT5PYOkqR/"
   }
  ],
  "roster": [
   {
-   "name": "Donnet Zamudio",
-   "pos": "P",
-   "from": "",
-   "number": "",
-   "url": "https://www.instagram.com/jaibosdesayulita/reel/DgbRicaBl7H/"
-  },
-  {
-   "name": "Andrés Ramos \"Molca\"",
+   "name": "Andy Vásquez",
    "pos": "",
    "from": "",
    "number": "",
-   "url": "https://www.instagram.com/jaibosdesayulita/reel/DgV1efEhwER/"
-  },
-  {
-   "name": "Erick Guerrero \"Borre\"",
-   "pos": "",
-   "from": "",
-   "number": "",
-   "url": "https://www.instagram.com/jaibosdesayulita/reel/DgV1efEhwER/"
-  },
-  {
-   "name": "Henoc Alaniz",
-   "pos": "",
-   "from": "",
-   "number": "",
-   "url": "https://www.instagram.com/jaibosdesayulita/reel/DgV1efEhwER/"
-  },
-  {
-   "name": "Fermín López",
-   "pos": "",
-   "from": "",
-   "number": "",
-   "url": "https://www.instagram.com/jaibosdesayulita/reel/DgVzfm4hhkD/"
+   "url": "https://www.instagram.com/jaibosdesayulita/p/DgmM9kmRrcq/"
   },
   {
    "name": "Samuel Hernández",
    "pos": "",
    "from": "",
    "number": "",
-   "url": "https://www.instagram.com/jaibosdesayulita/reel/DgVzfm4hhkD/"
+   "url": "https://www.instagram.com/jaibosdesayulita/p/DgmM9kmRrcq/"
   },
   {
-   "name": "Víctor Saldívar",
-   "pos": "",
+   "name": "Uziel Flores",
+   "pos": "P",
    "from": "",
    "number": "",
-   "url": "https://www.instagram.com/jaibosdesayulita/reel/DgVzfm4hhkD/"
+   "url": "https://www.instagram.com/jaibosdesayulita/p/DgmM9kmRrcq/"
+  },
+  {
+   "name": "Emilio Ramos",
+   "pos": "P",
+   "from": "",
+   "number": "",
+   "url": "https://www.instagram.com/jaibosdesayulita/p/DgmM9kmRrcq/"
   }
  ],
  "standouts": [
@@ -167,22 +146,28 @@
  ],
  "stats": [
   {
-   "name": "Donnet Zamudio",
+   "name": "Andy Vásquez",
+   "pos": "",
+   "line": "1 HR in the 7-4 win at Acaponeta, (single-game only; no season stats published)",
+   "url": "https://www.instagram.com/jaibosdesayulita/p/DgmM9kmRrcq/"
+  },
+  {
+   "name": "Samuel Hernández",
+   "pos": "",
+   "line": "1 HR in the 7-4 win at Acaponeta, (single-game only)",
+   "url": "https://www.instagram.com/jaibosdesayulita/p/DgmM9kmRrcq/"
+  },
+  {
+   "name": "Uziel Flores",
    "pos": "P",
-   "line": "Won a regular-season LINABE game (his first since missing last season injured), left with the Jaibos ahead",
-   "url": "https://www.instagram.com/jaibosdesayulita/reel/DgbRicaBl7H/"
+   "line": "Winning pitcher, 7-4 vs Acaponeta",
+   "url": "https://www.instagram.com/jaibosdesayulita/p/DgmM9kmRrcq/"
   },
   {
-   "name": "Fermín López",
-   "pos": "",
-   "line": "RBI hit vs Tabaqueros (win 10-3)",
-   "url": "https://www.instagram.com/jaibosdesayulita/reel/DgVzfm4hhkD/"
-  },
-  {
-   "name": "Andrés Ramos \"Molca\"",
-   "pos": "",
-   "line": "RBI hit, 2 runs driven in vs Tabaqueros (win 10-3)",
-   "url": "https://www.instagram.com/jaibosdesayulita/reel/DgV1efEhwER/"
+   "name": "Emilio Ramos",
+   "pos": "P",
+   "line": "Save, 7-4 vs Acaponeta",
+   "url": "https://www.instagram.com/jaibosdesayulita/p/DgmM9kmRrcq/"
   }
  ],
  "facts": [
@@ -247,39 +232,33 @@
  "season_from": "2026-09-01",
  "news": [
   {
-   "date": "2026-12-02",
+   "date": "2026-12-06",
    "team": "Jaibos de Sayulita",
-   "headline": "Jaibos host Cachorros de Acaponeta on Sunday, December 6 at 1:00 PM at Estadio Manuel Rodríguez Sánchez.",
-   "url": "https://www.instagram.com/jaibosdesayulita/p/DgeGc8dB0i_/"
-  },
-  {
-   "date": "2026-12-01",
-   "team": "Jaibos de Sayulita",
-   "headline": "Jaibos are 8th at 2-4 after Serie 3, one game behind sixth place.",
-   "url": "https://www.instagram.com/jaibosdesayulita/p/Dgbf300h8wR/"
-  },
-  {
-   "date": "2026-12-01",
-   "team": "Jaibos de Sayulita",
-   "headline": "Pitcher Donnet Zamudio returned from the injury that cost him last season and won a regular-season game.",
-   "url": "https://www.instagram.com/jaibosdesayulita/reel/DgbRicaBl7H/"
+   "headline": "The Jaibos split Series 4 with Cachorros de Acaponeta, winning 7-4 on the road and losing 9-8 at home.",
+   "url": "https://www.instagram.com/jaibosdesayulita/p/DgoT5PYOkqR/"
   },
   {
    "date": "2026-11-18",
-   "team": "Jaibos de Sayulita",
-   "headline": "Delfines de Puerto Vallarta swept the defending champion Jaibos 6-3 and 10-4 in a rematch of last season's final.",
+   "team": "Delfines de Puerto Vallarta",
+   "headline": "Delfines swept the defending champion Jaibos in the opening series, a rematch of last season's final.",
    "url": "https://tribunadelabahia.com.mx/puerto-vallarta-delfines-victoria-serie-linabe/"
   },
   {
    "date": "2026-11-17",
    "team": "LINABE",
-   "headline": "In Serie 1, Puerto Vallarta and Compostela started 2-0, Sayulita and Santiago started 0-2, and Ocelotes had the bye.",
+   "headline": "After Series 1, Compostela and Puerto Vallarta led at 2-0, and Sayulita and Santiago sat at 0-2.",
    "url": "https://ntv.com.mx/2026/11/17/puerto-vallarta-y-compostela-arrancan-con-dos-triunfos-en-la-liga-nayarita-de-beisbol/"
+  },
+  {
+   "date": "2026-11-16",
+   "team": "Jaibos de Sayulita",
+   "headline": "Bahía de Banderas mayor Héctor Santana attended the season start at Estadio Manuel Rodríguez Sánchez and wished the Jaibos luck going for a second straight title.",
+   "url": "https://www.bahiadebanderas.gob.mx/hector-santana-acompana-el-arranque-de-la-liga-de-beisbol-2026-2027/"
   },
   {
    "date": "2026-11-13",
    "team": "LINABE",
-   "headline": "The league presented its season in Tepic with nine teams, and each team received its uniforms.",
+   "headline": "The league presented its 2026-27 season with nine teams, including the defending champion Jaibos de Sayulita, and every team received uniforms.",
    "url": "https://ntv.com.mx/2026/11/13/presentan-nueva-temporadade-la-liga-nayarita-de-beisbol-german-jimenez-camarena-para-la-temporada-2026-2027/"
   },
   {
@@ -293,6 +272,12 @@
    "team": "Delfines de Puerto Vallarta",
    "headline": "Delfines manager Osiris García blamed last season's lost final on baseball fights, after his club split two preseason games with LMP side Charros de Jalisco.",
    "url": "https://noticiasal.com.mx/index.php/2026/10/08/delfines-de-vallarta-muestran-nivel-de-liga-mexicana-y-serie-del-pacifico/"
+  },
+  {
+   "date": "2026-04-12",
+   "team": "Jaibos de Sayulita",
+   "headline": "Sayulita kept celebrating its first championship with fans in the streets.",
+   "url": "https://tribunadelabahia.com.mx/jaibos-sayulita-campeonato-liga-nayarita-celebracion/"
   }
  ],
  "opponents": {
