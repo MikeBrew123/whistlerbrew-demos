@@ -1,43 +1,43 @@
 {
- "headline_en": "Slow Monday in Sayulita: pancakes to waves to a fiesta DJ under the stars",
- "headline_es": "Lunes tranquilo en Sayulita: desayuno, olas y DJ de fiesta bajo las estrellas",
- "weather_en": "Sunny and dry, 28C, waves 0.9 m (beginner friendly), UV 6 so seek shade midday, sunset at 6:20 PM.",
- "weather_es": "Soleado y seco, 28C, olas de 0.9 m (aptas para principiantes), UV 6 así que busca sombra al mediodía, atardecer a las 18:20.",
+ "headline_en": "Gentle waves, street tacos, a sunset, and a torchlit Guadalupe night",
+ "headline_es": "Olas suaves, tacos de la calle, atardecer y noche guadalupana con antorchas",
+ "weather_en": "Sunny and dry, waves about 0.9 m (beginner friendly), UV high at midday, sunset at 6:20 PM.",
+ "weather_es": "Soleado y sin lluvia, olas de unos 0.9 m (buenas para principiantes), UV alto al mediodía, atardecer a las 6:20 PM.",
  "stops": [
   {
    "time": "08:30",
    "kind": "breakfast",
-   "place": "Café Papu",
-   "title_en": "Organic coffee and a slow breakfast",
-   "title_es": "Café orgánico y desayuno sin prisa",
-   "why_en": "Café Papu is serving breakfast from 8 AM today with 100% organic Nayarit coffee and smoothies.",
-   "why_es": "Café Papu sirve desayuno desde las 8 AM hoy, con café 100% orgánico de Nayarit y smoothies.",
-   "order_en": "Omelettes, crepes or a bowl, plus the Nayarit coffee or a smoothie.",
-   "order_es": "Omelettes, crepas o un bowl, con el café de Nayarit o un smoothie.",
+   "place": "Hotelito Los Sueños",
+   "title_en": "Breakfast buffet at the quiet hotel",
+   "title_es": "Buffet de desayuno en el hotel tranquilo",
+   "why_en": "Eight people recommend the breakfast buffet, and it runs until 11:30, so you can start the day slowly.",
+   "why_es": "Ocho personas recomiendan el buffet de desayuno, que sirve hasta las 11:30, así que puedes empezar el día con calma.",
+   "order_en": "The breakfast buffet",
+   "order_es": "El buffet de desayuno",
    "swap": {
-    "place": "Hotelito Los Sueños",
-    "title_en": "Quiet breakfast buffet",
-    "title_es": "Buffet de desayuno tranquilo",
-    "why_en": "A calm north-side option if you want a quieter morning; the buffet runs until 11:30.",
-    "why_es": "Una opción tranquila del lado norte si quieres una mañana más calmada; el buffet es hasta las 11:30."
+    "place": "El Espresso",
+    "title_en": "Plaza cafe chilaquiles",
+    "title_es": "Chilaquiles en el café de la plaza",
+    "why_en": "A lively plaza cafe for breakfast if you want to be in the middle of town. It fills up fast, so go early.",
+    "why_es": "Un café animado en la plaza si quieres desayunar en el centro del pueblo. Se llena rápido, así que ve temprano."
    }
   },
   {
-   "time": "09:45",
+   "time": "10:00",
    "kind": "surf",
    "place": "La Lancha Beach",
    "title_en": "Learn to surf at La Lancha",
    "title_es": "Aprende a surfear en La Lancha",
-   "why_en": "Waves are 0.9 m with a long 12 second period, gentle enough for beginners at an uncrowded spot.",
-   "why_es": "Las olas miden 0.9 m con periodo largo de 12 segundos, suaves para principiantes en un lugar sin multitudes.",
+   "why_en": "Waves are around 0.9 m with a long 12 second period, which is gentle and beginner friendly at an uncrowded beach.",
+   "why_es": "Las olas están en unos 0.9 m con periodo largo de 12 segundos, suaves y buenas para principiantes en una playa tranquila.",
    "order_en": "",
    "order_es": "",
    "swap": {
     "place": "Playa Los Muertos",
-    "title_en": "Calm swim and beach chairs",
-    "title_es": "Nado tranquilo y camastros",
-    "why_en": "If surfing isn't your mood, enjoy calm water and shady spots instead.",
-    "why_es": "Si hoy no se te antoja surfear, disfruta aguas calmas y sombra."
+    "title_en": "Calm swim in the shade",
+    "title_es": "Nado tranquilo a la sombra",
+    "why_en": "If you would rather skip the board, this beach has calm swimming, shady spots and beach chairs.",
+    "why_es": "Si prefieres no usar tabla, esta playa tiene aguas calmadas, sombra y camastros."
    }
   },
   {
@@ -46,110 +46,110 @@
    "place": "Tacos Al Pastor Tal Ivan",
    "title_en": "Plaza taco stand lunch",
    "title_es": "Comida en el puesto de tacos de la plaza",
-   "why_en": "A cheap, classic plaza stand with long hours, so it's open for a midday bite out of the sun.",
-   "why_es": "Un puesto clásico y económico en la plaza con horario largo, ideal para comer algo al mediodía.",
-   "order_en": "Al pastor tacos.",
-   "order_es": "Tacos al pastor.",
+   "why_en": "A cheap plaza taco stand with long hours, a good stop to get out of the strongest midday sun.",
+   "why_es": "Un puesto económico de tacos en la plaza con horario largo, buena parada para evitar el sol más fuerte del mediodía.",
+   "order_en": "Al pastor tacos",
+   "order_es": "Tacos al pastor",
    "swap": {
     "place": "Matiz Mariscos",
-    "title_en": "Seafood lunch sit-down",
-    "title_es": "Comida de mariscos sentado",
-    "why_en": "For a seated, shaded lunch, this seafood spot is a lunch favorite.",
-    "why_es": "Para una comida sentado y a la sombra, este lugar de mariscos es favorito a la hora de comer."
+    "title_en": "Seafood lunch",
+    "title_es": "Comida de mariscos",
+    "why_en": "A lunch favorite if you are in a seafood mood and want to sit down.",
+    "why_es": "Un favorito para la comida si se te antoja marisco y quieres sentarte."
    }
   },
   {
-   "time": "14:30",
-   "kind": "afternoon",
-   "place": "Sayulinda Hotel",
-   "title_en": "Rooftop pool afternoon",
-   "title_es": "Tarde en la alberca de la azotea",
-   "why_en": "Skip the strongest sun at a rooftop pool with a great vibe, with day passes available.",
-   "why_es": "Evita el sol más fuerte en una alberca en azotea con muy buen ambiente y pases de día.",
-   "order_en": "",
-   "order_es": "",
-   "swap": {
-    "place": "Playa Los Muertos",
-    "title_en": "Shady beach time, budget friendly",
-    "title_es": "Playa con sombra, económico",
-    "why_en": "A cheaper option with calm swimming, shady spots and beach chairs.",
-    "why_es": "Una opción más económica con nado tranquilo, sombra y camastros."
-   }
-  },
-  {
-   "time": "16:00",
+   "time": "15:30",
    "kind": "happy hour",
-   "place": "Sayulita Cafe Restuarant",
-   "title_en": "Large margarita happy hour",
-   "title_es": "Happy hour de margaritas grandes",
-   "why_en": "Happy hour specials on large margaritas run 4 to 5 PM, a perfect warm-up before sunset.",
-   "why_es": "Las promociones de margaritas grandes van de 4 a 5 PM, ideal antes del atardecer.",
-   "order_en": "Large margaritas.",
-   "order_es": "Margaritas grandes.",
+   "place": "At The Dock",
+   "title_en": "Early happy hour drinks",
+   "title_es": "Happy hour temprano",
+   "why_en": "Happy hour drinks run from 3 to 5 PM, a relaxed way to spend the hot afternoon.",
+   "why_es": "El happy hour de bebidas va de 3 a 5 PM, una forma relajada de pasar la tarde calurosa.",
+   "order_en": "Happy hour drinks",
+   "order_es": "Bebidas del happy hour",
    "swap": {
-    "place": "At The Dock",
-    "title_en": "Happy hour drinks at the Dock",
-    "title_es": "Happy hour en The Dock",
-    "why_en": "Another happy hour, running 3 to 5 PM, if you want a longer window.",
-    "why_es": "Otro happy hour, de 3 a 5 PM, si quieres más tiempo."
+    "place": "Palú Gallery",
+    "title_en": "Ceramics workshop, no alcohol",
+    "title_es": "Taller de cerámica, sin alcohol",
+    "why_en": "Make your own Christmas ornament from 4:30 to 7:00 PM, a creative and quiet alternative.",
+    "why_es": "Haz tu propio adorno navideño de 4:30 a 7:00 PM, una opción creativa y tranquila."
    }
   },
   {
    "time": "17:45",
    "kind": "sunset",
    "place": "Playa Carricitos",
-   "title_en": "Secluded sunset",
-   "title_es": "Atardecer apartado",
-   "why_en": "Sunset is at 6:20 PM and this beach is known for pristine sunsets with virtually no crowds.",
-   "why_es": "El atardecer es a las 18:20 y esta playa es famosa por sus atardeceres con casi nada de gente.",
+   "title_en": "Sunset on a secluded beach",
+   "title_es": "Atardecer en una playa escondida",
+   "why_en": "Eleven people love it for pristine sunsets and almost no crowds. The sun sets at 6:20 PM.",
+   "why_es": "Once personas la recomiendan por sus atardeceres y casi nada de gente. El sol se oculta a las 6:20 PM.",
    "order_en": "",
    "order_es": "",
    "swap": {
     "place": "Playa Sayulita",
-    "title_en": "Sunset by the boats",
-    "title_es": "Atardecer junto a las pangas",
-    "why_en": "For a livelier scene, the main beach is busy at sunset with boat-side calm.",
-    "why_es": "Para algo con más ambiente, la playa principal se llena al atardecer, con calma junto a los botes."
+    "title_en": "Sunset at the main beach",
+    "title_es": "Atardecer en la playa principal",
+    "why_en": "Boat-side calm and a lively crowd if you want company for the sunset.",
+    "why_es": "Calma junto a las lanchas y buen ambiente si quieres compañía para el atardecer."
    }
   },
   {
-   "time": "19:15",
+   "time": "19:00",
+   "kind": "event",
+   "place": "Parroquia de Nuestra Señora de Guadalupe",
+   "title_en": "Living torches procession for Guadalupe",
+   "title_es": "Peregrinación de Antorchas Vivas a la Virgen de Guadalupe",
+   "why_en": "The Peregrinación Antorchas Vivas with reception and Santa Misa at the plaza church is the heart of the Guadalupe fiestas today.",
+   "why_es": "La Peregrinación Antorchas Vivas con recepción y Santa Misa en la parroquia de la plaza es el corazón de las fiestas guadalupanas de hoy.",
+   "order_en": "",
+   "order_es": "",
+   "swap": {
+    "place": "Pineapple Paradise",
+    "title_en": "Beachside happy hour",
+    "title_es": "Happy hour frente a la playa",
+    "why_en": "Happy hour runs 6 to 9 PM with beachside people-watching, for a more casual evening.",
+    "why_es": "El happy hour va de 6 a 9 PM con ambiente frente a la playa, para una noche más relajada."
+   }
+  },
+  {
+   "time": "20:00",
    "kind": "dinner",
    "place": "Sur 38",
    "title_en": "Dinner at a local favorite",
    "title_es": "Cena en un favorito local",
-   "why_en": "A favorite dinner spot known for great poblano rajas.",
-   "why_es": "Un lugar favorito para cenar, famoso por sus rajas poblanas.",
-   "order_en": "Poblano rajas.",
-   "order_es": "Rajas poblanas.",
+   "why_en": "A favorite dinner spot, and a calm sit-down after the procession.",
+   "why_es": "Un lugar favorito para cenar, y una pausa tranquila después de la peregrinación.",
+   "order_en": "Poblano rajas",
+   "order_es": "Rajas poblanas",
    "swap": {
     "place": "Bichos Tacos",
     "title_en": "Casual birria tacos",
     "title_es": "Tacos de birria sin complicaciones",
-    "why_en": "A cheaper, more casual dinner of fresh tacos, a traveler favorite.",
-    "why_es": "Una cena más económica e informal de tacos frescos, favorito de viajeros."
+    "why_en": "Fresh tacos and a traveler favorite if you want something quick and casual.",
+    "why_es": "Tacos frescos y favorito de viajeros si quieres algo rápido e informal."
    }
   },
   {
-   "time": "21:00",
+   "time": "21:45",
    "kind": "night",
-   "place": "Fiestas Patronales Sayulita",
-   "title_en": "Fiesta DJ night",
-   "title_es": "Noche de DJ en la fiesta",
-   "why_en": "The Fiestas Patronales DJ starts at 9 PM to close the day with the whole town.",
-   "why_es": "El DJ de las Fiestas Patronales empieza a las 9 PM para cerrar el día con todo el pueblo.",
-   "order_en": "",
-   "order_es": "",
+   "place": "Yambak",
+   "title_en": "Two for one at the local brewery",
+   "title_es": "2x1 en la cervecería local",
+   "why_en": "Tuesdays are two for one here, with DJs and a dance crowd.",
+   "why_es": "Los martes aquí hay 2x1, con DJs y ambiente de baile.",
+   "order_en": "Craft beer",
+   "order_es": "Cerveza artesanal",
    "swap": {
     "place": "Atico Hookah Bar",
-    "title_en": "Open-air bar with live music",
-    "title_es": "Bar al aire libre con música en vivo",
-    "why_en": "A more relaxed night on the swings, with live music most nights.",
-    "why_es": "Una noche más relajada en los columpios, con música en vivo casi todas las noches."
+    "title_en": "Quieter open-air night",
+    "title_es": "Noche más tranquila al aire libre",
+    "why_en": "An open-air bar with swings and live music most nights, with vegan options on the menu.",
+    "why_es": "Un bar al aire libre con columpios y música en vivo casi todas las noches, con opciones veganas."
    }
   }
  ],
- "date": "2026-12-07",
+ "date": "2026-12-08",
  "sunset": "18:20",
- "updated": "2026-12-07T07:05-07:00"
+ "updated": "2026-12-08T07:05-07:00"
 }
