@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-08T07:00-07:00",
+ "updated": "2026-12-09T07:01-07:00",
  "season": {
   "label": "2026-27 season",
   "status": "Season on 🔥",
-  "note": "The 2026-27 LINABE season opened with Series 1 on Nov 14-15 with nine teams, and Jaibos are the defending 2025-26 champions. No public results were found for Jaibos in Series 2 or 3, and no future schedule has been published."
+  "note": "The 2026-27 LINABE season opened on Nov 14 with 9 teams, and the Jaibos (defending 2025-26 champions) were 3-5 and in 6th place after Series 4; no published source was found for their Series 2 and 3 results (4 games, 2-2 combined)."
  },
  "manager": "César López Andrade",
  "games": [
@@ -20,24 +20,24 @@
   },
   {
    "date": "2026-11-14",
-   "time": null,
+   "time": "18:00",
    "opponent": "Delfines de Puerto Vallarta",
    "home": false,
-   "venue": "Puerto Vallarta",
+   "venue": "Unidad Deportiva Agustín Flores Contreras, Puerto Vallarta",
    "round": "Serie 1, Juego 1",
    "result": "L 3-6",
-   "note": "Delfines were at home. The article does not name the ballpark.",
-   "url": "https://tribunadelabahia.com.mx/puerto-vallarta-delfines-victoria-serie-linabe/"
+   "note": "The article's headline and text say 6-3, but one line in it says 5-3.",
+   "url": "https://tribunadelabahia.com.mx/delfines-puerto-vallarta-vence-jaibos-sayulita/"
   },
   {
    "date": "2026-11-15",
    "time": null,
    "opponent": "Delfines de Puerto Vallarta",
    "home": true,
-   "venue": "Sayulita",
+   "venue": "Sayulita (per Tribuna 11-18)",
    "round": "Serie 1, Juego 2",
    "result": "L 4-10",
-   "note": "Delfines swept the series. NTV reports the same scores at https://ntv.com.mx/2026/11/17/puerto-vallarta-y-compostela-arrancan-con-dos-triunfos-en-la-liga-nayarita-de-beisbol/",
+   "note": "Sources disagree on venue: the 11-15 Tribuna preview said the same park in Puerto Vallarta, the 11-18 recap says it was played in Sayulita. NTV confirms 10-4.",
    "url": "https://tribunadelabahia.com.mx/puerto-vallarta-delfines-victoria-serie-linabe/"
   },
   {
@@ -48,25 +48,25 @@
    "venue": "Acaponeta",
    "round": "Serie 4, Juego 1",
    "result": null,
-   "note": "The team reported a road win in Acaponeta but gave no score. The date is inferred from 'anoche' in the Dec 6 post.",
+   "note": "Jaibos won; score not published. Date inferred from the team's Dec 6 post saying the win came 'anoche en Acaponeta'.",
    "url": "https://www.instagram.com/jaibosdesayulita/p/DgoT5PYOkqR/"
   },
   {
    "date": "2026-12-06",
-   "time": "13:00",
+   "time": null,
    "opponent": "Cachorros de Acaponeta",
    "home": true,
    "venue": "Estadio Manuel Rodríguez Sánchez, Sayulita",
    "round": "Serie 4, Juego 2",
    "result": "L 8-9",
-   "note": "Series split 1-1. Jaibos led 8-4 after the 6th. A local fan account says the game went to extra innings, but the team post does not say so. Start time is from https://www.instagram.com/jaibosdesayulita/p/DgnNPavJRG8/",
+   "note": "Jaibos led 8-4 after 7 innings and lost in extra innings (per post); series split 1-1.",
    "url": "https://www.instagram.com/jaibosdesayulita/p/DgoT5PYOkqR/"
   }
  ],
  "roster": [
   {
    "name": "Samuel Zamudio",
-   "pos": "",
+   "pos": "C",
    "from": "",
    "number": "",
    "url": "https://www.instagram.com/jaibosdesayulita/reel/Dgn2YI7MSbQ/"
@@ -77,20 +77,6 @@
    "from": "",
    "number": "",
    "url": "https://www.instagram.com/jaibosdesayulita/reel/Dgn0aG5vtH6/"
-  },
-  {
-   "name": "Fermín López",
-   "pos": "",
-   "from": "",
-   "number": "",
-   "url": "https://www.instagram.com/jaibosdesayulita/reel/DgntVvOtTxv/"
-  },
-  {
-   "name": "Samuel Hernández",
-   "pos": "",
-   "from": "",
-   "number": "",
-   "url": "https://www.instagram.com/jaibosdesayulita/reel/DgntVvOtTxv/"
   },
   {
    "name": "Andy Vásquez",
@@ -154,21 +140,21 @@
  "stats": [
   {
    "name": "Samuel Zamudio",
-   "pos": "",
-   "line": "Dec 6 vs Acaponeta: 2-run HR (6th), RBI hit (1st). Game highlights only; no season stats published.",
+   "pos": "C",
+   "line": "Dec 6 vs Acaponeta: RBI hit in 1st, 2-run HR in 6th (3 RBI). Position 'receptor' from 2025-26 coverage: https://elvallartense.com.mx/puerto-vallarta-y-sayulita-por-el-banderin-de-la-liga-nayarita/",
    "url": "https://www.instagram.com/jaibosdesayulita/reel/Dgn2YI7MSbQ/"
   },
   {
    "name": "Francisco Colmenares \"Junior\"",
    "pos": "",
-   "line": "Dec 6 vs Acaponeta: 3-run HR (5th) that put Jaibos ahead 6-4. Game highlight only.",
+   "line": "Dec 6 vs Acaponeta: 3-run HR in 5th to take a 6-4 lead (3 RBI)",
    "url": "https://www.instagram.com/jaibosdesayulita/reel/Dgn0aG5vtH6/"
   },
   {
-   "name": "Fermín López",
+   "name": "Andy Vásquez",
    "pos": "",
-   "line": "Dec 6 vs Acaponeta: RBI hit (1st). Game highlight only.",
-   "url": "https://www.instagram.com/jaibosdesayulita/reel/DgntVvOtTxv/"
+   "line": "Dec 6 vs Acaponeta: scored a run in 1st",
+   "url": "https://www.instagram.com/jaibosdesayulita/reel/DgntrNjs727/"
   }
  ],
  "facts": [
@@ -233,27 +219,27 @@
  "season_from": "2026-09-01",
  "news": [
   {
-   "date": "2026-12-06",
-   "team": "Pureros de Compostela",
-   "headline": "Compostela swept Delfines de Puerto Vallarta 9-6 and 4-3 in Series 4.",
-   "url": "https://tribunadelabahia.com.mx/beisbol-linabe-serie4-pureros-delfines/"
-  },
-  {
-   "date": "2026-12-06",
+   "date": "2026-12-08",
    "team": "Jaibos de Sayulita",
-   "headline": "Jaibos split Series 4 with Cachorros de Acaponeta after a 9-8 home loss.",
-   "url": "https://www.instagram.com/jaibosdesayulita/p/DgoT5PYOkqR/"
+   "headline": "After Series 4 the Jaibos are 3-5 and in sixth place, still in the playoff race.",
+   "url": "https://www.instagram.com/jaibosdesayulita/p/DgtCFSxBnZ9/"
   },
   {
    "date": "2026-11-18",
    "team": "Jaibos de Sayulita",
-   "headline": "Delfines de Puerto Vallarta swept the defending champion Jaibos in the opening series, a rematch of last season's final.",
+   "headline": "Delfines de Puerto Vallarta swept the defending champion Jaibos in the season's opening series, renewing last season's final rivalry.",
    "url": "https://tribunadelabahia.com.mx/puerto-vallarta-delfines-victoria-serie-linabe/"
+  },
+  {
+   "date": "2026-11-17",
+   "team": "LINABE",
+   "headline": "Puerto Vallarta and Compostela opened 2-0, while Sayulita and Santiago started 0-2.",
+   "url": "https://ntv.com.mx/2026/11/17/puerto-vallarta-y-compostela-arrancan-con-dos-triunfos-en-la-liga-nayarita-de-beisbol/"
   },
   {
    "date": "2026-11-13",
    "team": "LINABE",
-   "headline": "The league presented the 2026-27 season in Tepic and handed uniforms to all nine teams. Conrado Lizárraga continues as league president and Grupo Alica is the main sponsor.",
+   "headline": "The league presented the 2026-27 season in Tepic with 9 teams, including the Jaibos, and handed out uniforms.",
    "url": "https://ntv.com.mx/2026/11/13/presentan-nueva-temporadade-la-liga-nayarita-de-beisbol-german-jimenez-camarena-para-la-temporada-2026-2027/"
   },
   {
