@@ -1,154 +1,11 @@
 {
- "updated": "2026-12-11T12:50-07:00",
- "cash_tip": "Grab pesos today before the weekend rush: use a bank ATM in town such as Kapital Bank rather than a standalone machine, always choose 'decline conversion', take out a larger amount once, and keep small bills for tacos, taxis and the market. Small aside: the hospital ATM in San Pancho was reported out of cash this week.",
+ "updated": "2026-12-12T06:57-07:00",
+ "cash_tip": "In Sayulita, use a bank ATM rather than a standalone machine, always choose 'decline conversion' so you're charged in pesos, take out a larger amount in one go, and keep small bills for tacos, taxis and the market. One heads-up: the ATM at the San Pancho hospital was reported out of cash, so don't count on it if you're heading that way.",
  "feeds": {
-  "whatsapp": "2026-12-11T18:14:15+00:00",
-  "whatsapp_checked": "2026-12-11T18:30:00.630442+00:00"
+  "whatsapp": "2026-12-12T05:50:47+00:00",
+  "whatsapp_checked": "2026-12-12T13:30:05.358159+00:00"
  },
  "events": [
-  {
-   "date": "2026-12-11",
-   "start": "07:30",
-   "end": "08:30",
-   "title": "Sayulita Run Club",
-   "venue": "Plaza Cocula",
-   "source": "Sayulita Life",
-   "url": "https://www.sayulitalife.com/sayulero/calendar/social-run-club/2026-12-11/",
-   "category": "fit",
-   "recurring": true
-  },
-  {
-   "date": "2026-12-11",
-   "start": "08:00",
-   "end": null,
-   "title": "HIIT & Pilates Mat (Luchi)",
-   "venue": "Sayulita Yoga Center",
-   "source": "Town chat",
-   "url": "https://www.sayulitalife.com/sayulitayogacenter",
-   "category": "fit",
-   "recurring": null
-  },
-  {
-   "date": "2026-12-11",
-   "start": "09:00",
-   "end": null,
-   "title": "Hatha Yoga",
-   "venue": "My Sister's House",
-   "source": "Town chat",
-   "url": "",
-   "category": "fit",
-   "recurring": null
-  },
-  {
-   "date": "2026-12-11",
-   "start": "10:00",
-   "end": "14:00",
-   "title": "Mercado del Pueblo",
-   "venue": "Mercado del Pueblo",
-   "source": "Sayulita Life",
-   "url": "https://www.sayulitalife.com/sayulero/calendar/mercado-del-pueblo-3/2026-12-11/",
-   "category": "other",
-   "recurring": true
-  },
-  {
-   "date": "2026-12-11",
-   "start": "17:00",
-   "end": "18:30",
-   "title": "Pickleball Nights For a Good Cause",
-   "venue": "Escuela Primaria Damián Carmona",
-   "source": "Sayulita Life",
-   "url": "https://www.sayulitalife.com/sayulero/calendar/pickleball-nights-for-a-good-cause/2026-12-11/",
-   "category": "fit",
-   "recurring": true
-  },
-  {
-   "date": "2026-12-11",
-   "start": "18:00",
-   "end": "19:00",
-   "title": "Baby turtle release (only if hatchlings are ready; confirmed day of, around 2 to 3 PM)",
-   "venue": "Turtle Sanctuary",
-   "source": "Sayulita Life",
-   "url": "https://www.sayulitalife.com/sayulero/calendar/baby-turtle-release-2/2026-12-11/",
-   "category": "other",
-   "recurring": true
-  },
-  {
-   "date": "2026-12-11",
-   "start": "18:00",
-   "end": "20:00",
-   "title": "Friday Bonfire & Live Band at The Dock",
-   "venue": "At The Dock Sayulita",
-   "source": "Sayulita Life",
-   "url": "https://www.sayulitalife.com/sayulero/calendar/fogata-bonfire-friday-viernes-live-band/2026-12-11/",
-   "category": "night",
-   "recurring": true
-  },
-  {
-   "date": "2026-12-11",
-   "start": "18:00",
-   "end": null,
-   "title": "Voice & Rhythm Workshop (Lexi)",
-   "venue": "Anima",
-   "source": "Town chat",
-   "url": "https://www.sayulitalife.com/lexibeal-vocal-liberation",
-   "category": "other",
-   "recurring": null
-  },
-  {
-   "date": "2026-12-11",
-   "start": "18:00",
-   "end": "19:00",
-   "title": "Death Talk",
-   "venue": "Sayulita Yoga Center",
-   "source": "Town chat",
-   "url": "https://www.sayulitalife.com/sayulitayogacenter",
-   "category": "other",
-   "recurring": null
-  },
-  {
-   "date": "2026-12-11",
-   "start": "19:00",
-   "end": null,
-   "title": "Joshua vs Fury boxing fight screening",
-   "venue": "Libertad Bar Sayulita",
-   "source": "Town chat",
-   "url": "",
-   "category": "night",
-   "recurring": null
-  },
-  {
-   "date": "2026-12-11",
-   "start": "21:00",
-   "end": "23:59",
-   "title": "Ping pong tournament then Karaoke at Sayulita Sandbar",
-   "venue": "Sandbar",
-   "source": "Sayulita Life",
-   "url": "https://www.sayulitalife.com/sayulero/calendar/ping-pong-tournament-then-karaoke-at-sayulita-sandbar/2026-12-11/",
-   "category": "night",
-   "recurring": true
-  },
-  {
-   "date": "2026-12-11",
-   "start": "21:30",
-   "end": "23:30",
-   "title": "Hip Hop Friday featuring DJ Azul Dario",
-   "venue": "Hidden Cove Tiki Hut",
-   "source": "Town chat",
-   "url": "",
-   "category": "night",
-   "recurring": null
-  },
-  {
-   "date": "2026-12-11",
-   "start": "22:00",
-   "end": null,
-   "title": "Banda La Robleña",
-   "venue": "Fiestas Patronales Sayulita",
-   "source": "Town chat",
-   "url": "https://www.sayulitalife.com/sayulero/calendar/patron-saint-festival-2/",
-   "category": "night",
-   "recurring": null
-  },
   {
    "date": "2026-12-12",
    "start": "01:00",
@@ -158,6 +15,17 @@
    "source": "Town chat",
    "url": "https://www.sayulitalife.com/sayulero/calendar/patron-saint-festival-2/",
    "category": "night",
+   "recurring": null
+  },
+  {
+   "date": "2026-12-12",
+   "start": "09:00",
+   "end": null,
+   "title": "Hatha Yoga",
+   "venue": "Viajero Hostel",
+   "source": "Town chat",
+   "url": "https://www.viajerohostels.com/es/destinos/mexico/viajero-sayulita-hostel",
+   "category": "fit",
    "recurring": null
   },
   {
@@ -229,23 +97,23 @@
   {
    "date": "2026-12-12",
    "start": "18:00",
-   "end": "19:00",
-   "title": "Baby turtle release (only if hatchlings are ready; confirmed day of, around 2 to 3 PM)",
-   "venue": "Turtle Sanctuary",
-   "source": "Sayulita Life",
-   "url": "https://www.sayulitalife.com/sayulero/calendar/baby-turtle-release-2/2026-12-12/",
-   "category": "other",
-   "recurring": true
-  },
-  {
-   "date": "2026-12-12",
-   "start": "18:00",
    "end": "21:00",
    "title": "Mexican Wine Tasting & Live Jazz",
    "venue": "Sayulita Wine Shop",
    "source": "Sayulita Life",
    "url": "https://www.sayulitalife.com/sayulero/calendar/mexican-wine-tasting-live-jazz/2026-12-12/",
    "category": "night",
+   "recurring": true
+  },
+  {
+   "date": "2026-12-12",
+   "start": "18:00",
+   "end": "19:00",
+   "title": "Baby turtle release (only if hatchlings are ready; confirmed day of, around 2 to 3 PM)",
+   "venue": "Turtle Sanctuary",
+   "source": "Sayulita Life",
+   "url": "https://www.sayulitalife.com/sayulero/calendar/baby-turtle-release-2/2026-12-12/",
+   "category": "other",
    "recurring": true
   },
   {
@@ -312,6 +180,17 @@
    "source": "Town chat",
    "url": "https://www.sayulitalife.com/sayulero/calendar/patron-saint-festival-2/",
    "category": "night",
+   "recurring": null
+  },
+  {
+   "date": "2026-12-13",
+   "start": "09:15",
+   "end": null,
+   "title": "Yoga Sculpt with Jesi",
+   "venue": "The HotBox Sayulita, Av. Revolucion 55, Above Brisa",
+   "source": "Town chat",
+   "url": "https://www.sayulitalife.com/hot-box",
+   "category": "fit",
    "recurring": null
   },
   {
@@ -387,7 +266,7 @@
    "title": "Spanish conversation club",
    "venue": "Alchemize House",
    "source": "Town chat",
-   "url": "",
+   "url": "https://sayulitalife.com/alchemize-house",
    "category": "other",
    "recurring": null
   },
@@ -537,23 +416,23 @@
   {
    "date": "2026-12-16",
    "start": "18:00",
-   "end": "19:00",
-   "title": "Baby turtle release (only if hatchlings are ready; confirmed day of, around 2 to 3 PM)",
-   "venue": "Turtle Sanctuary",
-   "source": "Sayulita Life",
-   "url": "https://www.sayulitalife.com/sayulero/calendar/baby-turtle-release-2/2026-12-16/",
-   "category": "other",
-   "recurring": true
-  },
-  {
-   "date": "2026-12-16",
-   "start": "18:00",
    "end": "21:00",
    "title": "Mexican Wine Tasting & Live Jazz",
    "venue": "Sayulita Wine Shop",
    "source": "Sayulita Life",
    "url": "https://www.sayulitalife.com/sayulero/calendar/mexican-wine-tasting-live-jazz/2026-12-16/",
    "category": "night",
+   "recurring": true
+  },
+  {
+   "date": "2026-12-16",
+   "start": "18:00",
+   "end": "19:00",
+   "title": "Baby turtle release (only if hatchlings are ready; confirmed day of, around 2 to 3 PM)",
+   "venue": "Turtle Sanctuary",
+   "source": "Sayulita Life",
+   "url": "https://www.sayulitalife.com/sayulero/calendar/baby-turtle-release-2/2026-12-16/",
+   "category": "other",
    "recurring": true
   },
   {
@@ -575,6 +454,17 @@
    "venue": "Anima",
    "source": "Town chat",
    "url": "",
+   "category": "fit",
+   "recurring": null
+  },
+  {
+   "date": "2026-12-17",
+   "start": "08:00",
+   "end": null,
+   "title": "Power Yoga Flow with Jesi",
+   "venue": "The HotBox Sayulita, Av. Revolucion 55, Above Brisa",
+   "source": "Town chat",
+   "url": "https://www.sayulitalife.com/hot-box",
    "category": "fit",
    "recurring": null
   },
@@ -629,7 +519,7 @@
    "title": "Breathwork Journey (Unity Breathwork)",
    "venue": "Hotelito Los Suenos",
    "source": "Town chat",
-   "url": "",
+   "url": "https://www.sayulitalife.com/unity-breathwork",
    "category": "fit",
    "recurring": null
   },
@@ -706,7 +596,7 @@
    "title": "Proyecto Sayu Child Christmas – party for all the kids of Sayulita",
    "venue": "",
    "source": "Town chat",
-   "url": "",
+   "url": "https://www.sayulitalife.com/sayulero/calendar/proyecto-sayu-child-christmas/",
    "category": "other",
    "recurring": true
   },
@@ -735,23 +625,23 @@
   {
    "date": "2026-12-19",
    "start": "18:00",
-   "end": "19:00",
-   "title": "Baby turtle release (only if hatchlings are ready; confirmed day of, around 2 to 3 PM)",
-   "venue": "Turtle Sanctuary",
-   "source": "Sayulita Life",
-   "url": "https://www.sayulitalife.com/sayulero/calendar/baby-turtle-release-2/2026-12-19/",
-   "category": "other",
-   "recurring": true
-  },
-  {
-   "date": "2026-12-19",
-   "start": "18:00",
    "end": "21:00",
    "title": "Mexican Wine Tasting & Live Jazz",
    "venue": "Sayulita Wine Shop",
    "source": "Sayulita Life",
    "url": "https://www.sayulitalife.com/sayulero/calendar/mexican-wine-tasting-live-jazz/2026-12-19/",
    "category": "night",
+   "recurring": true
+  },
+  {
+   "date": "2026-12-19",
+   "start": "18:00",
+   "end": "19:00",
+   "title": "Baby turtle release (only if hatchlings are ready; confirmed day of, around 2 to 3 PM)",
+   "venue": "Turtle Sanctuary",
+   "source": "Sayulita Life",
+   "url": "https://www.sayulitalife.com/sayulero/calendar/baby-turtle-release-2/2026-12-19/",
+   "category": "other",
    "recurring": true
   },
   {
@@ -852,6 +742,17 @@
    "url": "",
    "category": "other",
    "recurring": true
+  },
+  {
+   "date": "2026-12-21",
+   "start": "09:30",
+   "end": "14:30",
+   "title": "Christmas Kids Camp (Dec 21-24)",
+   "venue": "Casa Alebrije",
+   "source": "Web",
+   "url": "https://www.sayulitalife.com/sayulero/calendar/christmas-kids-camp/",
+   "category": "other",
+   "recurring": null
   },
   {
    "date": "2026-12-21",
@@ -1043,23 +944,23 @@
   {
    "date": "2026-12-23",
    "start": "18:00",
-   "end": "19:00",
-   "title": "Baby turtle release (only if hatchlings are ready; confirmed day of, around 2 to 3 PM)",
-   "venue": "Turtle Sanctuary",
-   "source": "Sayulita Life",
-   "url": "https://www.sayulitalife.com/sayulero/calendar/baby-turtle-release-2/2026-12-23/",
-   "category": "other",
-   "recurring": true
-  },
-  {
-   "date": "2026-12-23",
-   "start": "18:00",
    "end": "21:00",
    "title": "Mexican Wine Tasting & Live Jazz",
    "venue": "Sayulita Wine Shop",
    "source": "Sayulita Life",
    "url": "https://www.sayulitalife.com/sayulero/calendar/mexican-wine-tasting-live-jazz/2026-12-23/",
    "category": "night",
+   "recurring": true
+  },
+  {
+   "date": "2026-12-23",
+   "start": "18:00",
+   "end": "19:00",
+   "title": "Baby turtle release (only if hatchlings are ready; confirmed day of, around 2 to 3 PM)",
+   "venue": "Turtle Sanctuary",
+   "source": "Sayulita Life",
+   "url": "https://www.sayulitalife.com/sayulero/calendar/baby-turtle-release-2/2026-12-23/",
+   "category": "other",
    "recurring": true
   },
   {
@@ -1126,7 +1027,7 @@
    "source": "Sayulita Life",
    "url": "https://www.sayulitalife.com/sayulero/calendar/sayulita-christmas-menus-2/",
    "category": "other",
-   "recurring": null
+   "recurring": true
   },
   {
    "date": "2026-12-25",
@@ -1203,7 +1104,7 @@
    "source": "Web",
    "url": "https://www.sayulitalife.com/sayulero/calendar/sayulita-christmas-menus-2/",
    "category": "other",
-   "recurring": null
+   "recurring": true
   },
   {
    "date": "2026-12-26",
@@ -1219,23 +1120,23 @@
   {
    "date": "2026-12-26",
    "start": "18:00",
-   "end": "19:00",
-   "title": "Baby turtle release (only if hatchlings are ready; confirmed day of, around 2 to 3 PM)",
-   "venue": "Turtle Sanctuary",
-   "source": "Sayulita Life",
-   "url": "https://www.sayulitalife.com/sayulero/calendar/baby-turtle-release-2/2026-12-26/",
-   "category": "other",
-   "recurring": true
-  },
-  {
-   "date": "2026-12-26",
-   "start": "18:00",
    "end": "21:00",
    "title": "Mexican Wine Tasting & Live Jazz",
    "venue": "Sayulita Wine Shop",
    "source": "Sayulita Life",
    "url": "https://www.sayulitalife.com/sayulero/calendar/mexican-wine-tasting-live-jazz/2026-12-26/",
    "category": "night",
+   "recurring": true
+  },
+  {
+   "date": "2026-12-26",
+   "start": "18:00",
+   "end": "19:00",
+   "title": "Baby turtle release (only if hatchlings are ready; confirmed day of, around 2 to 3 PM)",
+   "venue": "Turtle Sanctuary",
+   "source": "Sayulita Life",
+   "url": "https://www.sayulitalife.com/sayulero/calendar/baby-turtle-release-2/2026-12-26/",
+   "category": "other",
    "recurring": true
   },
   {
@@ -1264,11 +1165,33 @@
    "date": "2026-12-26",
    "start": null,
    "end": null,
-   "title": "SLEIGHED | A Christmas Themed Pole & Dance Show on the Beach",
-   "venue": "GOAT BEACH CLUB SAYULITA",
-   "source": "Eventbrite",
-   "url": "https://www.eventbrite.ca/e/sleighed-a-christmas-themed-pole-dance-show-on-the-beach-tickets-2005206826597",
+   "title": "Pole Show at Goat: Christmas",
+   "venue": "Goat Beach Club Sayulita",
+   "source": "Web",
+   "url": "https://www.hostelworld.com/events/e/6ae40a2aff761a6f1f45a622/pole-show-at-goat-christmas/",
    "category": "night",
+   "recurring": null
+  },
+  {
+   "date": "2026-12-27",
+   "start": "18:00",
+   "end": "19:00",
+   "title": "Baby turtle release (only if hatchlings are ready; confirmed day of, around 2 to 3 PM)",
+   "venue": "Turtle Sanctuary",
+   "source": "Sayulita Life",
+   "url": "https://www.sayulitalife.com/sayulero/calendar/baby-turtle-release-2/2026-12-27/",
+   "category": "other",
+   "recurring": true
+  },
+  {
+   "date": "2026-12-28",
+   "start": "09:30",
+   "end": "14:30",
+   "title": "Christmas Kids Camp (Dec 28-31)",
+   "venue": "Casa Alebrije",
+   "source": "Web",
+   "url": "https://www.sayulitalife.com/sayulero/calendar/christmas-kids-camp-2/",
+   "category": "other",
    "recurring": null
   },
   {
@@ -1328,12 +1251,12 @@
   },
   {
    "date": "2026-12-31",
-   "start": null,
+   "start": "21:00",
    "end": null,
-   "title": "NYE · LA PLAYA",
-   "venue": "SERES",
-   "source": "Allevents",
-   "url": "https://allevents.in/sayulita/nye-·-la-playa/100002005111953830",
+   "title": "New Year's Eve 2027",
+   "venue": "Goat Beach Club Sayulita",
+   "source": "Web",
+   "url": "https://allevents.in/sayulita/all",
    "category": "night",
    "recurring": null
   },
@@ -1341,10 +1264,10 @@
    "date": "2026-12-31",
    "start": null,
    "end": null,
-   "title": "MMVVMMTT & Goat Beach Club present: NEW YEAR'S EVE 2027",
-   "venue": "GOAT BEACH CLUB SAYULITA",
+   "title": "NYE · LA PLAYA",
+   "venue": "SERES",
    "source": "Allevents",
-   "url": "https://allevents.in/sayulita/mmvvmmtt-and-goat-beach-club-present-new-years-eve-2027/100002002855055386",
+   "url": "https://allevents.in/sayulita/nye-·-la-playa/100002005111953830",
    "category": "night",
    "recurring": null
   },
@@ -1363,12 +1286,12 @@
    "date": "2027-01-01",
    "start": "10:00",
    "end": "14:00",
-   "title": "Mercado del Pueblo (Friday Market)",
-   "venue": "Av. Revolución, Sayulita",
+   "title": "Mercado del Pueblo",
+   "venue": "Mercado del Pueblo, Av. Revolución",
    "source": "Web",
    "url": "https://www.sayulitalife.com/sayulero/calendar/mercado-del-pueblo-3/2027-01-01/",
    "category": "other",
-   "recurring": null
+   "recurring": true
   },
   {
    "date": "2027-01-01",
@@ -1378,17 +1301,6 @@
    "venue": "At The Dock, Pescadores 5",
    "source": "Web",
    "url": "https://www.sayulitalife.com/sayulero/calendar/fogata-bonfire-friday-viernes-live-band/2027-01-01/",
-   "category": "night",
-   "recurring": true
-  },
-  {
-   "date": "2027-01-02",
-   "start": "12:30",
-   "end": "18:00",
-   "title": "¡Sábado al Muelle! (DJ)",
-   "venue": "At The Dock, Pescadores 5",
-   "source": "Web",
-   "url": "https://www.sayulitalife.com/sayulero/calendar/sabado-al-muelle-saturday-at-the-dock/2027-01-02/",
    "category": "night",
    "recurring": true
   },
@@ -1408,7 +1320,7 @@
    "start": "20:30",
    "end": "23:30",
    "title": "Live Music at Sayulita Sandbar",
-   "venue": "Sandbar, Av. Revolución 27",
+   "venue": "Sayulita Sandbar, Av. Revolución 27",
    "source": "Web",
    "url": "https://www.sayulitalife.com/sayulero/calendar/live-music-at-sayulita-sandbar-2/2027-01-02/",
    "category": "night",
@@ -1440,12 +1352,12 @@
    "date": "2027-01-08",
    "start": "10:00",
    "end": "14:00",
-   "title": "Mercado del Pueblo (Friday Market)",
-   "venue": "Av. Revolución, Sayulita",
+   "title": "Mercado del Pueblo",
+   "venue": "Mercado del Pueblo, Av. Revolución",
    "source": "Web",
    "url": "https://www.sayulitalife.com/sayulero/calendar/mercado-del-pueblo-3/2027-01-08/",
    "category": "other",
-   "recurring": null
+   "recurring": true
   },
   {
    "date": "2027-01-08",
@@ -1455,17 +1367,6 @@
    "venue": "At The Dock, Pescadores 5",
    "source": "Web",
    "url": "https://www.sayulitalife.com/sayulero/calendar/fogata-bonfire-friday-viernes-live-band/2027-01-08/",
-   "category": "night",
-   "recurring": true
-  },
-  {
-   "date": "2027-01-09",
-   "start": "12:30",
-   "end": "18:00",
-   "title": "¡Sábado al Muelle! (DJ)",
-   "venue": "At The Dock, Pescadores 5",
-   "source": "Web",
-   "url": "https://www.sayulitalife.com/sayulero/calendar/sabado-al-muelle-saturday-at-the-dock/2027-01-09/",
    "category": "night",
    "recurring": true
   },
@@ -1485,7 +1386,7 @@
    "start": "20:30",
    "end": "23:30",
    "title": "Live Music at Sayulita Sandbar",
-   "venue": "Sandbar, Av. Revolución 27",
+   "venue": "Sayulita Sandbar, Av. Revolución 27",
    "source": "Web",
    "url": "https://www.sayulitalife.com/sayulero/calendar/live-music-at-sayulita-sandbar-2/2027-01-09/",
    "category": "night",
@@ -1536,6 +1437,17 @@
    "recurring": null
   },
   {
+   "date": "2027-03-04",
+   "start": null,
+   "end": null,
+   "title": "LEMURIAN FREQUEN-SEA | 5-Day Retreat in Mexico",
+   "venue": "",
+   "source": "Allevents",
+   "url": "https://allevents.in/sayulita/lemurian-frequen-sea-5-day-retreat-in-mexico/200031219280825",
+   "category": "fit",
+   "recurring": null
+  },
+  {
    "date": "2027-06-12",
    "start": null,
    "end": null,
@@ -1562,22 +1474,9 @@
     5,
     6
    ],
-   "next": "2026-12-11",
+   "next": "2026-12-12",
    "category": "other",
-   "url": "https://www.sayulitalife.com/sayulero/calendar/baby-turtle-release-2/2026-12-11/",
-   "source": "Sayulita Life"
-  },
-  {
-   "title": "Sayulita Run Club",
-   "venue": "Plaza Cocula",
-   "start": "07:30",
-   "end": "08:30",
-   "dows": [
-    4
-   ],
-   "next": "2026-12-11",
-   "category": "fit",
-   "url": "https://www.sayulitalife.com/sayulero/calendar/social-run-club/2026-12-11/",
+   "url": "https://www.sayulitalife.com/sayulero/calendar/baby-turtle-release-2/2026-12-12/",
    "source": "Sayulita Life"
   },
   {
@@ -1591,6 +1490,19 @@
    "next": "2026-12-15",
    "category": "fit",
    "url": "https://www.sayulitalife.com/sayulero/calendar/solecito-run-club/2026-12-15/",
+   "source": "Sayulita Life"
+  },
+  {
+   "title": "Sayulita Run Club",
+   "venue": "Plaza Cocula",
+   "start": "07:30",
+   "end": "08:30",
+   "dows": [
+    4
+   ],
+   "next": "2026-12-18",
+   "category": "fit",
+   "url": "https://www.sayulitalife.com/sayulero/calendar/social-run-club/2026-12-18/",
    "source": "Sayulita Life"
   },
   {
@@ -1626,19 +1538,6 @@
    "source": "Town chat"
   },
   {
-   "title": "Mercado del Pueblo",
-   "venue": "Mercado del Pueblo",
-   "start": "10:00",
-   "end": "14:00",
-   "dows": [
-    4
-   ],
-   "next": "2026-12-11",
-   "category": "other",
-   "url": "https://www.sayulitalife.com/sayulero/calendar/mercado-del-pueblo-3/2026-12-11/",
-   "source": "Sayulita Life"
-  },
-  {
    "title": "Restorative Iyengar Yoga (Graziella)",
    "venue": "Sayulita Yoga Center",
    "start": "10:00",
@@ -1651,6 +1550,19 @@
    "category": "fit",
    "url": "https://www.sayulitalife.com/sayulitayogacenter",
    "source": "Town chat"
+  },
+  {
+   "title": "Mercado del Pueblo",
+   "venue": "Mercado del Pueblo",
+   "start": "10:00",
+   "end": "14:00",
+   "dows": [
+    4
+   ],
+   "next": "2026-12-18",
+   "category": "other",
+   "url": "https://www.sayulitalife.com/sayulero/calendar/mercado-del-pueblo-3/2026-12-18/",
+   "source": "Sayulita Life"
   },
   {
    "title": "Theater Lab: Character Construction workshop (Alicia Flor Mayor)",
@@ -1716,9 +1628,9 @@
     2,
     4
    ],
-   "next": "2026-12-11",
+   "next": "2026-12-14",
    "category": "fit",
-   "url": "https://www.sayulitalife.com/sayulero/calendar/pickleball-nights-for-a-good-cause/2026-12-11/",
+   "url": "https://www.sayulitalife.com/sayulero/calendar/pickleball-nights-for-a-good-cause/2026-12-14/",
    "source": "Sayulita Life"
   },
   {
@@ -1732,19 +1644,6 @@
    "next": "2026-12-15",
    "category": "other",
    "url": "https://www.sayulitalife.com/sayulero/calendar/christmas-market-at-plaza-nawalli-2/2026-12-15/",
-   "source": "Sayulita Life"
-  },
-  {
-   "title": "Friday Bonfire & Live Band at The Dock",
-   "venue": "At The Dock Sayulita",
-   "start": "18:00",
-   "end": "20:00",
-   "dows": [
-    4
-   ],
-   "next": "2026-12-11",
-   "category": "night",
-   "url": "https://www.sayulitalife.com/sayulero/calendar/fogata-bonfire-friday-viernes-live-band/2026-12-11/",
    "source": "Sayulita Life"
   },
   {
@@ -1772,6 +1671,19 @@
    "next": "2026-12-16",
    "category": "night",
    "url": "https://www.sayulitalife.com/sayulero/calendar/sunset-brindis-live-music-sabrage/2026-12-16/",
+   "source": "Sayulita Life"
+  },
+  {
+   "title": "Friday Bonfire & Live Band at The Dock",
+   "venue": "At The Dock Sayulita",
+   "start": "18:00",
+   "end": "20:00",
+   "dows": [
+    4
+   ],
+   "next": "2026-12-18",
+   "category": "night",
+   "url": "https://www.sayulitalife.com/sayulero/calendar/fogata-bonfire-friday-viernes-live-band/2026-12-18/",
    "source": "Sayulita Life"
   },
   {
@@ -1834,9 +1746,9 @@
    "dows": [
     4
    ],
-   "next": "2026-12-11",
+   "next": "2026-12-18",
    "category": "night",
-   "url": "https://www.sayulitalife.com/sayulero/calendar/ping-pong-tournament-then-karaoke-at-sayulita-sandbar/2026-12-11/",
+   "url": "https://www.sayulitalife.com/sayulero/calendar/ping-pong-tournament-then-karaoke-at-sayulita-sandbar/2026-12-18/",
    "source": "Sayulita Life"
   },
   {
@@ -1864,8 +1776,22 @@
    ],
    "next": "2026-12-18",
    "category": "other",
-   "url": "",
+   "url": "https://www.sayulitalife.com/sayulero/calendar/proyecto-sayu-child-christmas/",
    "source": "Town chat"
+  },
+  {
+   "title": "Sayulita Christmas Menus",
+   "venue": "",
+   "start": null,
+   "end": null,
+   "dows": [
+    3,
+    4
+   ],
+   "next": "2026-12-24",
+   "category": "other",
+   "url": "https://www.sayulitalife.com/sayulero/calendar/sayulita-christmas-menus-2/",
+   "source": "Sayulita Life"
   }
  ],
  "happy_hours": [
@@ -1880,27 +1806,27 @@
   },
   {
    "type": "drink",
-   "venue": "Hidden Cove Tiki Hut",
-   "deal": "$100 Mai Tais and Rum Runners all night",
-   "days": "Fri Dec 11",
-   "start": null,
-   "end": null,
+   "venue": "La Katrina",
+   "deal": "All Day Happy Day: 2 margaritas, 2 piña coladas or 2 mojitos for $180 MXN",
+   "days": "Daily",
+   "start": "08:00",
+   "end": "00:00",
    "usual": null
   },
   {
-   "type": "food",
-   "venue": "Hidden Cove Tiki Hut",
-   "deal": "Taco Tuesday: tacos $65 each (Gringo, Coconut Shrimp, Kalua Pork), or any 3 tacos + 1 drink for $260 MXN",
-   "days": "Tuesday",
+   "type": "drink",
+   "venue": "La Katrina",
+   "deal": "Six-beer bucket (Corona, Pacifico, Victoria) for $300 MXN",
+   "days": "Daily",
    "start": null,
    "end": null,
    "usual": null
   },
   {
    "type": "drink",
-   "venue": "Reef Sayulita's Kombucha",
-   "deal": "Monthly special: buy 10 kombuchas, get 2 free, any flavor",
-   "days": "All month",
+   "venue": "Hidden Cove Tiki Hut",
+   "deal": "$100 MXN Mai Tais and Rum Runners all night",
+   "days": "Friday",
    "start": null,
    "end": null,
    "usual": null
@@ -1909,15 +1835,51 @@
    "type": "drink",
    "venue": "GOAT",
    "deal": "Free tequila shot with the Sleighed pole show",
-   "days": "Fri Dec 11",
+   "days": "Friday",
    "start": null,
    "end": null,
    "usual": null
   },
   {
-   "type": "food",
-   "venue": "Café Papu",
-   "deal": "Specialty coffee, healthy breakfasts, sweet and savory crêpes, bowls, smoothies, vegetarian options at Av. Revolución 473",
+   "type": "drink",
+   "venue": "Pineapple Paradise",
+   "deal": "Happy hour during Thursday Night Football",
+   "days": "Thursday",
+   "start": "18:00",
+   "end": "21:00",
+   "usual": null
+  },
+  {
+   "type": "drink",
+   "venue": "Pineapple Paradise",
+   "deal": "Happy hour all night during karaoke",
+   "days": "Wednesday",
+   "start": null,
+   "end": null,
+   "usual": null
+  },
+  {
+   "type": "drink",
+   "venue": "Libertad Bar Sayulita",
+   "deal": "2x1 beer",
+   "days": "Wednesday",
+   "start": "15:00",
+   "end": null,
+   "usual": null
+  },
+  {
+   "type": "drink",
+   "venue": "Reef Sayulita's Kombucha",
+   "deal": "Buy 10 kombuchas, get 2 free, any flavor",
+   "days": "December (monthly special)",
+   "start": null,
+   "end": null,
+   "usual": null
+  },
+  {
+   "type": "drink",
+   "venue": "Del Jardín de Mayahuel",
+   "deal": "Pure Pulque de Hidalgo, no additives, $120 MXN per liter",
    "days": "Daily",
    "start": null,
    "end": null,
@@ -1926,10 +1888,28 @@
   {
    "type": "food",
    "venue": "Papá Omar",
-   "deal": "Lebanese street food (shawarma) in the plaza, #13 Jose Mariscal",
+   "deal": "Lebanese street food and shawarma in the plaza at #13 Jose Mariscal, cards accepted",
    "days": "Nightly",
    "start": null,
    "end": "02:00",
+   "usual": null
+  },
+  {
+   "type": "food",
+   "venue": "Antojitos El Papitas",
+   "deal": "Charcoal-grilled chicken plate with rice, salsa, cabbage salad and tortillas for 90 pesos, on calle Pelícanos",
+   "days": "Daily",
+   "start": null,
+   "end": null,
+   "usual": null
+  },
+  {
+   "type": "food",
+   "venue": "Elixir Temple",
+   "deal": "Thai Dinner Special: 1 appetizer plus 1 main for $300 MXN",
+   "days": "Dinner",
+   "start": null,
+   "end": null,
    "usual": null
   },
   {
@@ -1942,64 +1922,10 @@
    "usual": null
   },
   {
-   "type": "drink",
-   "venue": "Del Jardín de Mayahuel",
-   "deal": "Pure pulque from Hidalgo, no additives or preservatives, $120 per liter",
-   "days": "Daily",
-   "start": null,
-   "end": null,
-   "usual": null
-  },
-  {
    "type": "food",
-   "venue": "Elixir Temple",
-   "deal": "Thai Dinner Special: 1 appetizer + 1 main course for $300 MXN (spring rolls, papaya or cucumber salad; coconut milk soup, red curry, tamarind pad thai)",
-   "days": "Dinner",
-   "start": null,
-   "end": null,
-   "usual": null
-  },
-  {
-   "type": "drink",
-   "venue": "Pineapple Paradise",
-   "deal": "Happy hour all night during Wednesday karaoke; happy hour 6 to 9pm during Thursday Night Football",
-   "days": "Wed, Thu",
-   "start": "18:00",
-   "end": "21:00",
-   "usual": null
-  },
-  {
-   "type": "drink",
-   "venue": "La Katrina",
-   "deal": "All Day Happy Day: 2 margaritas, 2 piña coladas or 2 mojitos for $180; six-beer bucket $300 (Corona, Pacifico, Victoria)",
+   "venue": "Café Papu",
+   "deal": "Specialty coffee, healthy breakfasts, sweet and savory crêpes, bowls and smoothies at Av. Revolución 473",
    "days": "Daily",
-   "start": "08:00",
-   "end": "00:00",
-   "usual": null
-  },
-  {
-   "type": "drink",
-   "venue": "Libertad Bar Sayulita",
-   "deal": "2-for-1 beer",
-   "days": "Wednesday",
-   "start": "15:00",
-   "end": null,
-   "usual": null
-  },
-  {
-   "type": "food",
-   "venue": "Antojitos El Papitas",
-   "deal": "Charcoal-grilled chicken plate with rice, salsa, cabbage salad and tortillas for 90 pesos",
-   "days": "Daily",
-   "start": null,
-   "end": null,
-   "usual": null
-  },
-  {
-   "type": "drink",
-   "venue": "Latitude 20",
-   "deal": "Drink specials during the Las Chachas show, kitchen open, free entry",
-   "days": "Tue Dec 08",
    "start": null,
    "end": null,
    "usual": null
@@ -2051,136 +1977,130 @@
    "url": "https://mercadodelpueblo.org/",
    "schedule": [
     {
-     "date": "2026-12-11",
-     "time": "10:00",
-     "title": "Mercado del Pueblo",
-     "where": "Av. Revolución, across from Escondido Bar"
-    },
-    {
      "date": "2026-12-18",
      "time": "10:00",
      "title": "Mercado del Pueblo",
-     "where": "Av. Revolución, across from Escondido Bar"
+     "where": "Mercado del Pueblo, Av. Revolución, Sayulita"
     },
     {
      "date": "2026-12-25",
      "time": "10:00",
      "title": "Mercado del Pueblo",
-     "where": "Av. Revolución, across from Escondido Bar"
+     "where": "Mercado del Pueblo, Av. Revolución, Sayulita"
     },
     {
      "date": "2027-01-01",
      "time": "10:00",
      "title": "Mercado del Pueblo",
-     "where": "Av. Revolución, across from Escondido Bar"
+     "where": "Mercado del Pueblo, Av. Revolución, Sayulita"
     },
     {
      "date": "2027-01-08",
      "time": "10:00",
      "title": "Mercado del Pueblo",
-     "where": "Av. Revolución, across from Escondido Bar"
+     "where": "Mercado del Pueblo, Av. Revolución, Sayulita"
     },
     {
      "date": "2027-01-15",
      "time": "10:00",
      "title": "Mercado del Pueblo",
-     "where": "Av. Revolución, across from Escondido Bar"
+     "where": "Mercado del Pueblo, Av. Revolución, Sayulita"
     },
     {
      "date": "2027-01-22",
      "time": "10:00",
      "title": "Mercado del Pueblo",
-     "where": "Av. Revolución, across from Escondido Bar"
+     "where": "Mercado del Pueblo, Av. Revolución, Sayulita"
     },
     {
      "date": "2027-01-29",
      "time": "10:00",
      "title": "Mercado del Pueblo",
-     "where": "Av. Revolución, across from Escondido Bar"
+     "where": "Mercado del Pueblo, Av. Revolución, Sayulita"
     },
     {
      "date": "2027-02-05",
      "time": "10:00",
      "title": "Mercado del Pueblo",
-     "where": "Av. Revolución, across from Escondido Bar"
+     "where": "Mercado del Pueblo, Av. Revolución, Sayulita"
     },
     {
      "date": "2027-02-12",
      "time": "10:00",
      "title": "Mercado del Pueblo",
-     "where": "Av. Revolución, across from Escondido Bar"
+     "where": "Mercado del Pueblo, Av. Revolución, Sayulita"
     },
     {
      "date": "2027-02-19",
      "time": "10:00",
      "title": "Mercado del Pueblo",
-     "where": "Av. Revolución, across from Escondido Bar"
+     "where": "Mercado del Pueblo, Av. Revolución, Sayulita"
     },
     {
      "date": "2027-02-26",
      "time": "10:00",
      "title": "Mercado del Pueblo",
-     "where": "Av. Revolución, across from Escondido Bar"
+     "where": "Mercado del Pueblo, Av. Revolución, Sayulita"
     },
     {
      "date": "2027-03-05",
      "time": "10:00",
      "title": "Mercado del Pueblo",
-     "where": "Av. Revolución, across from Escondido Bar"
+     "where": "Mercado del Pueblo, Av. Revolución, Sayulita"
     },
     {
      "date": "2027-03-12",
      "time": "10:00",
      "title": "Mercado del Pueblo",
-     "where": "Av. Revolución, across from Escondido Bar"
+     "where": "Mercado del Pueblo, Av. Revolución, Sayulita"
     },
     {
      "date": "2027-03-19",
      "time": "10:00",
      "title": "Mercado del Pueblo",
-     "where": "Av. Revolución, across from Escondido Bar"
+     "where": "Mercado del Pueblo, Av. Revolución, Sayulita"
     },
     {
      "date": "2027-03-26",
      "time": "10:00",
      "title": "Mercado del Pueblo",
-     "where": "Av. Revolución, across from Escondido Bar"
+     "where": "Mercado del Pueblo, Av. Revolución, Sayulita"
     },
     {
      "date": "2027-04-02",
      "time": "10:00",
      "title": "Mercado del Pueblo",
-     "where": "Av. Revolución, across from Escondido Bar"
+     "where": "Mercado del Pueblo, Av. Revolución, Sayulita"
     },
     {
      "date": "2027-04-09",
      "time": "10:00",
      "title": "Mercado del Pueblo",
-     "where": "Av. Revolución, across from Escondido Bar"
+     "where": "Mercado del Pueblo, Av. Revolución, Sayulita"
     },
     {
      "date": "2027-04-16",
      "time": "10:00",
      "title": "Mercado del Pueblo",
-     "where": "Av. Revolución, across from Escondido Bar"
+     "where": "Mercado del Pueblo, Av. Revolución, Sayulita"
     },
     {
      "date": "2027-04-23",
      "time": "10:00",
      "title": "Mercado del Pueblo",
-     "where": "Av. Revolución, across from Escondido Bar"
+     "where": "Mercado del Pueblo, Av. Revolución, Sayulita"
     },
     {
      "date": "2027-04-30",
      "time": "10:00",
      "title": "Mercado del Pueblo",
-     "where": "Av. Revolución, across from Escondido Bar"
+     "where": "Mercado del Pueblo, Av. Revolución, Sayulita"
     },
     {
      "date": "2027-05-07",
      "time": "10:00",
      "title": "Mercado del Pueblo",
-     "where": "Av. Revolución, across from Escondido Bar"
+     "where": "Mercado del Pueblo, Av. Revolución, Sayulita"
     }
    ]
   },
@@ -2191,7 +2111,98 @@
    "where": "Town church and plaza",
    "note": "Nightly processions, building to fireworks and music on Dec 12.",
    "url": "",
-   "schedule": []
+   "schedule": [
+    {
+     "date": "2026-12-04",
+     "time": "21:00",
+     "title": "Danza Polinesia Kuilima",
+     "where": "Plaza principal, Sayulita"
+    },
+    {
+     "date": "2026-12-04",
+     "time": "22:00",
+     "title": "La Más Guapa Banda La Taberna",
+     "where": "Plaza principal, Sayulita"
+    },
+    {
+     "date": "2026-12-05",
+     "time": "22:00",
+     "title": "Banda Ráfaga",
+     "where": "Plaza principal, Sayulita"
+    },
+    {
+     "date": "2026-12-06",
+     "time": "22:00",
+     "title": "Mary La Nayarita",
+     "where": "Plaza principal, Sayulita"
+    },
+    {
+     "date": "2026-12-07",
+     "time": "21:00",
+     "title": "DJ",
+     "where": "Plaza principal, Sayulita"
+    },
+    {
+     "date": "2026-12-08",
+     "time": "21:00",
+     "title": "El Joserra de Durango",
+     "where": "Plaza principal, Sayulita"
+    },
+    {
+     "date": "2026-12-08",
+     "time": "23:00",
+     "title": "DJ",
+     "where": "Plaza principal, Sayulita"
+    },
+    {
+     "date": "2026-12-09",
+     "time": "22:00",
+     "title": "DJ",
+     "where": "Plaza principal, Sayulita"
+    },
+    {
+     "date": "2026-12-10",
+     "time": "21:00",
+     "title": "Ballet Folklórico Teotlalli",
+     "where": "Plaza principal, Sayulita"
+    },
+    {
+     "date": "2026-12-10",
+     "time": "22:00",
+     "title": "Liz Colin",
+     "where": "Plaza principal, Sayulita"
+    },
+    {
+     "date": "2026-12-11",
+     "time": "22:00",
+     "title": "Banda La Robleña",
+     "where": "Plaza principal, Sayulita"
+    },
+    {
+     "date": "2026-12-12",
+     "time": "01:00",
+     "title": "Ciclón del Pacífico (night of Dec 11)",
+     "where": "Plaza principal, Sayulita"
+    },
+    {
+     "date": "2026-12-12",
+     "time": "21:00",
+     "title": "Ballet Folklórico Tzallantli",
+     "where": "Plaza principal, Sayulita"
+    },
+    {
+     "date": "2026-12-12",
+     "time": "22:00",
+     "title": "Ulises y su Norteño Banda",
+     "where": "Plaza principal, Sayulita"
+    },
+    {
+     "date": "2026-12-13",
+     "time": "01:00",
+     "title": "Max Peraza, headliner (night of Dec 12)",
+     "where": "Plaza principal, Sayulita"
+    }
+   ]
   },
   {
    "title": "Fiestas Patronales (Patron Saint Festival)",
@@ -2200,98 +2211,7 @@
    "where": "Sayulita Plaza, Av. Revolución 41",
    "note": "Virgen de Guadalupe fiestas with nightly performances, see poster for lineup",
    "url": "https://www.sayulitalife.com/sayulero/calendar/patron-saint-festival-2/",
-   "schedule": [
-    {
-     "date": "2026-12-04",
-     "time": "21:00",
-     "title": "Danza Polinesia Kuolima",
-     "where": "Sayulita (venue not on poster)"
-    },
-    {
-     "date": "2026-12-04",
-     "time": "22:00",
-     "title": "La Más Guapa Banda La Taberna",
-     "where": "Sayulita (venue not on poster)"
-    },
-    {
-     "date": "2026-12-05",
-     "time": "22:00",
-     "title": "Banda Ráfaga",
-     "where": "Sayulita (venue not on poster)"
-    },
-    {
-     "date": "2026-12-06",
-     "time": "22:00",
-     "title": "Mary La Nayarita",
-     "where": "Sayulita (venue not on poster)"
-    },
-    {
-     "date": "2026-12-07",
-     "time": "21:00",
-     "title": "DJ",
-     "where": "Sayulita (venue not on poster)"
-    },
-    {
-     "date": "2026-12-08",
-     "time": "21:00",
-     "title": "El Josefra de Durango",
-     "where": "Sayulita (venue not on poster)"
-    },
-    {
-     "date": "2026-12-08",
-     "time": "23:00",
-     "title": "DJ",
-     "where": "Sayulita (venue not on poster)"
-    },
-    {
-     "date": "2026-12-09",
-     "time": "22:00",
-     "title": "DJ",
-     "where": "Sayulita (venue not on poster)"
-    },
-    {
-     "date": "2026-12-10",
-     "time": "21:00",
-     "title": "Ballet Folklórico Teotlalli",
-     "where": "Sayulita (venue not on poster)"
-    },
-    {
-     "date": "2026-12-10",
-     "time": "22:00",
-     "title": "Liz Colín",
-     "where": "Sayulita (venue not on poster)"
-    },
-    {
-     "date": "2026-12-11",
-     "time": "22:00",
-     "title": "Banda La Robleña",
-     "where": "Sayulita (venue not on poster)"
-    },
-    {
-     "date": "2026-12-12",
-     "time": "01:00",
-     "title": "Ciclón del Pacífico (part of the Dec 11 program)",
-     "where": "Sayulita (venue not on poster)"
-    },
-    {
-     "date": "2026-12-12",
-     "time": "21:00",
-     "title": "Ballet Folklórico Tzallantli",
-     "where": "Sayulita (venue not on poster)"
-    },
-    {
-     "date": "2026-12-12",
-     "time": "22:00",
-     "title": "Ulises y su Norteño Banda",
-     "where": "Sayulita (venue not on poster)"
-    },
-    {
-     "date": "2026-12-13",
-     "time": "01:00",
-     "title": "Max Peraza (part of the Dec 12 program)",
-     "where": "Sayulita (venue not on poster)"
-    }
-   ]
+   "schedule": []
   },
   {
    "title": "Sayunity & Otra Ola 2026",
@@ -2331,106 +2251,103 @@
   }
  ],
  "es": {
-  "All Day Happy Day: 2 margaritas, 2 piña coladas or 2 mojitos for $180; six-beer bucket $300 (Corona, Pacifico, Victoria)": "All Day Happy Day: 2 margaritas, 2 piñas coladas o 2 mojitos por $180; cubeta de seis cervezas a $300 (Corona, Pacifico, Victoria)",
-  "Fri Dec 11": "Vie 11 dic",
-  "All month": "Todo el mes",
-  "Breathwork Journey (Unity Breathwork)": "Viaje de respiración consciente (Unity Breathwork)",
-  "Voice & Rhythm Workshop (Lexi)": "Taller de voz y ritmo (Lexi)",
-  "Sayulita Christmas Menus": "Menús navideños en Sayulita",
-  "Evening processions leading up to Christmas.": "Procesiones nocturnas en los días previos a la Navidad.",
-  "Beginner Spanish Lessons": "Clases de español para principiantes",
-  "RENEW Perinatal CE Retreat - Sayulita Mexico": "RENEW: Retiro de educación continua perinatal en Sayulita, México",
-  "Fiestas Patronales (Patron Saint Festival)": "Fiestas Patronales",
-  "Paid wellness and surf week (USD 1,600), retreat rather than public festival": "Semana de bienestar y surf con costo (USD 1,600), es un retiro y no un festival público",
-  "SLEIGHED | A Christmas Themed Pole & Dance Show on the Beach": "SLEIGHED | Show navideño de pole y baile en la playa",
-  "MMVVMMTT & Goat Beach Club present: NEW YEAR'S EVE 2027": "MMVVMMTT y Goat Beach Club presentan: NOCHE DE AÑO NUEVO 2027",
-  "Baby turtle release (only if hatchlings are ready; confirmed day of, around 2 to 3 PM)": "Liberación de tortuguitas (solo si las crías están listas; se confirma el mismo día, alrededor de las 2 a 3 PM)",
-  "Virgen de Guadalupe fiestas with nightly performances, see poster for lineup": "Fiestas de la Virgen de Guadalupe con presentaciones cada noche, consulta el cartel para ver el programa",
-  "Be Happy Christmas Camp (ages 3-6)": "Campamento navideño Be Happy (de 3 a 6 años)",
-  "Thai Dinner Special: 1 appetizer + 1 main course for $300 MXN (spring rolls, papaya or cucumber salad; coconut milk soup, red curry, tamarind pad thai)": "Especial de cena tailandesa: 1 entrada + 1 plato fuerte por $300 MXN (rollos primavera, ensalada de papaya o de pepino; sopa de leche de coco, curry rojo, pad thai de tamarindo)",
-  "Mexican Wine Tasting & Live Jazz": "Cata de vinos mexicanos y jazz en vivo",
-  "HIIT & Pilates Mat (Luchi)": "HIIT y Pilates Mat (Luchi)",
-  "Proyecto Sayu Child Christmas": "Navidad infantil de Proyecto Sayu",
-  "Hip Hop Friday featuring DJ Azul Dario": "Viernes de Hip Hop con DJ Azul Dario",
-  "Nightly": "Todas las noches",
-  "Theater Lab: Character Construction workshop (Alicia Flor Mayor)": "Laboratorio de Teatro: taller de construcción de personajes (Alicia Flor Mayor)",
-  "Ping pong tournament then Karaoke at Sayulita Sandbar": "Torneo de ping pong y después karaoke en Sayulita Sandbar",
-  "Transformational Breathwork (Gal)": "Respiración transformacional (Gal)",
-  "Happy Hour specials Large Margaritas": "Promociones de Happy Hour: margaritas grandes",
-  "Sunset Brindis, Live Music & Sabrage": "Brindis al atardecer, música en vivo y sabrage",
-  "Paint Your Own Hat & Sip": "Pinta tu propio sombrero y brinda",
-  "Sound Journey (Lexi)": "Viaje sonoro (Lexi)",
-  "Live Music at Sayulita Sandbar": "Música en vivo en Sayulita Sandbar",
-  "Begin Again: New Years at Haramara": "Volver a empezar: Año Nuevo en Haramara",
-  "Wed": "Mié",
-  "200hr Yoga Teacher Training Sayulita Mexico 2027": "Formación de Maestros de Yoga de 200 horas, Sayulita, México 2027",
-  "Multi-day New Year retreat": "Retiro de Año Nuevo de varios días",
-  "Proyecto Sayu Child Christmas – party for all the kids of Sayulita": "Navidad Infantil de Proyecto Sayu: fiesta para todos los niños de Sayulita",
-  "Free tequila shot with the Sleighed pole show": "Shot de tequila gratis con el show de pole Sleighed",
-  "Atracadero: Documentary Dance Theatre (Viqui Latini)": "Atracadero: Teatro Danza Documental (Viqui Latini)",
-  "Specialty coffee, healthy breakfasts, sweet and savory crêpes, bowls, smoothies, vegetarian options at Av. Revolución 473": "Café de especialidad, desayunos saludables, crepas dulces y saladas, bowls, smoothies y opciones vegetarianas en Av. Revolución 473",
-  "¡Sábado al Muelle! (Saturday at The Dock)": "¡Sábado al Muelle!",
-  "Iyengar Yoga Level 1 (Graziella)": "Yoga Iyengar Nivel 1 (Graziella)",
-  "Gong Bath (Andrea)": "Baño de gong (Andrea)",
-  "Drink specials during the Las Chachas show, kitchen open, free entry": "Promociones en bebidas durante el show de Las Chachas, cocina abierta, entrada libre",
-  "Mercado del Pueblo (Friday Market)": "Mercado del Pueblo (tianguis de los viernes)",
-  "Daily": "Diario",
-  "Asian menu: dumplings, bowls, tempura, rice noodles, Asian burgers": "Menú asiático: dumplings, bowls, tempura, fideos de arroz y hamburguesas asiáticas",
-  "RENEWAL 2027": "RENOVACIÓN 2027",
-  "Dr. King Week Wellness Retreat": "Retiro de bienestar de la Semana del Dr. King",
-  "$100 Mai Tais and Rum Runners all night": "Mai Tais y Rum Runners a $100 toda la noche",
-  "Pickleball Nights For a Good Cause": "Noches de pickleball con causa",
-  "Joshua vs Fury boxing fight screening": "Transmisión de la pelea de box Joshua vs Fury",
-  "Mercado del Pueblo 18th season": "Mercado del Pueblo, 18.ª temporada",
-  "Max Peraza (part of the Dec 12 program)": "Max Peraza (parte del programa del 12 de diciembre)",
-  "Happy Hour Drinks": "Bebidas de Happy Hour",
-  "Restorative Iyengar Yoga (Graziella)": "Yoga Iyengar restaurativo (Graziella)",
-  "Patz Session: Flamenco Night": "Patz Session: Noche de flamenco",
-  "Make Your Own Luminary (Ceramic Workshop) by Terracota Solar": "Haz tu propia luminaria (taller de cerámica) con Terracota Solar",
-  "Lebanese street food (shawarma) in the plaza, #13 Jose Mariscal": "Comida callejera libanesa (shawarma) en la plaza, Jose Mariscal #13",
-  "200 Hour Yoga Teacher Training in Sayulita, Mexico": "Formación de maestros de yoga de 200 horas en Sayulita, México",
-  "Women's Cacao Circle (Andrea)": "Círculo de cacao para mujeres (Andrea)",
-  "New Year wellness gathering": "Encuentro de bienestar de Año Nuevo",
-  "Full Moon Crystal Sound Healing (Leah)": "Sanación con sonido de cuencos de cristal en luna llena (Leah)",
-  "Spanish conversation club": "Club de conversación en español",
-  "Every Friday, 10am to 2pm.": "Todos los viernes, de 10 am a 2 pm.",
-  "Arm Cuff Workshop - Sol Sirena Jewelry Workshop": "Taller de brazaletes - Taller de joyería Sol Sirena",
-  "Charcoal-grilled chicken plate with rice, salsa, cabbage salad and tortillas for 90 pesos": "Orden de pollo al carbón con arroz, salsa, ensalada de col y tortillas por 90 pesos",
-  "2-for-1 beer": "Cerveza al 2x1",
-  "Wednesday": "Miércoles",
-  "Karaoke & Ping Pong Tournament at La Redonda": "Karaoke y torneo de ping pong en La Redonda",
-  "Grab pesos today before the weekend rush: use a bank ATM in town such as Kapital Bank rather than a standalone machine, always choose 'decline conversion', take out a larger amount once, and keep small bills for tacos, taxis and the market. Small aside: the hospital ATM in San Pancho was reported out of cash this week.": "Saca pesos hoy antes de que se llene todo el fin de semana: usa un cajero de banco en el pueblo, como Kapital Bank, en lugar de un cajero independiente, siempre elige 'rechazar conversión', saca una cantidad más grande de una sola vez y guarda billetes chicos para tacos, taxis y el mercado. Un detalle: esta semana reportaron que el cajero del hospital en San Pancho se quedó sin efectivo.",
-  "Free pickleball, cornhole tourney, and happy hour": "Pickleball gratis, torneo de cornhole y happy hour",
-  "Maria Wabe – House Music & Indie Dance (Warm up: Aczael)": "Maria Wabe – House Music e Indie Dance (Warm up: Aczael)",
-  "Free Pickleball, Cornhole Tourney & Happy Hour": "Pickleball gratis, torneo de cornhole y happy hour",
-  "Sayulita New Year Menus": "Menús de Año Nuevo en Sayulita",
-  "Reiki sessions with Mark Pearse": "Sesiones de reiki con Mark Pearse",
-  "FULL MOON CACAO & Drawing Circle": "CACAO DE LUNA LLENA y círculo de dibujo",
-  "Sol Collective Yoga Retreat in Sayulita, Mexico — January 2027": "Retiro de yoga Sol Collective en Sayulita, México: enero 2027",
-  "Friday Bonfire & Live Band": "Fogata de viernes y banda en vivo",
-  "Death Talk": "Charla sobre la muerte",
-  "Wed, Thu": "Mié, Jue",
-  "RENEWAL 2027: Sayulita, Mexico": "RENOVACIÓN 2027: Sayulita, México",
-  "Tue Dec 08": "Mar 08 dic",
-  "NYE · LA PLAYA": "Año Nuevo · LA PLAYA",
-  "Happy hour all night during Wednesday karaoke; happy hour 6 to 9pm during Thursday Night Football": "Happy hour toda la noche durante el karaoke de los miércoles; happy hour de 6 a 9 pm durante el Thursday Night Football",
-  "Community Potluck at ITH Amazing Surf Hostel": "Comida compartida comunitaria en ITH Amazing Surf Hostel",
-  "Dinner": "Cena",
-  "Tea Circle (Círculo del Té)": "Círculo del Té",
   "Christmas Market at Plaza Nawalli!": "¡Mercado Navideño en Plaza Nawalli!",
-  "Pure pulque from Hidalgo, no additives or preservatives, $120 per liter": "Pulque puro de Hidalgo, sin aditivos ni conservadores, $120 el litro",
-  "Friday Bonfire & Live Band at The Dock": "Viernes de fogata y banda en vivo en The Dock",
-  "Nightly processions, building to fireworks and music on Dec 12.": "Procesiones cada noche que culminan con fuegos artificiales y música el 12 de diciembre.",
-  "Taco Tuesday: tacos $65 each (Gringo, Coconut Shrimp, Kalua Pork), or any 3 tacos + 1 drink for $260 MXN": "Martes de tacos: tacos a $65 cada uno (Gringo, Camarón al coco, Cerdo Kalua), o 3 tacos a elegir + 1 bebida por $260 MXN",
-  "Hatha Yoga": "Hatha yoga",
-  "Monthly special: buy 10 kombuchas, get 2 free, any flavor": "Especial del mes: compra 10 kombuchas y llévate 2 gratis, del sabor que quieras",
-  "Sunset Brindis – Live Music Sabrage": "Brindis al atardecer – Sabrage con música en vivo",
-  "Yin Yoga & Sound (Shanna)": "Yin Yoga y sonido (Shanna)",
-  "Camp Navideño (Christmas Camp, ages 3-7) by Ola Nana": "Camp Navideño (campamento de Navidad, de 3 a 7 años) de Ola Nana",
-  "TENDER: A Winter Solstice Ceremony (Lexi)": "TENDER: Ceremonia de solsticio de invierno (Lexi)",
-  "Atracadero – Documentary dance-theatre performance (Archivo escénico de un pueblo nayarita)": "Atracadero – Espectáculo documental de danza-teatro (Archivo escénico de un pueblo nayarita)",
+  "Six-beer bucket (Corona, Pacifico, Victoria) for $300 MXN": "Cubeta de seis cervezas (Corona, Pacifico, Victoria) por $300 MXN",
+  "Asian menu: dumplings, bowls, tempura, rice noodles, Asian burgers": "Menú asiático: dumplings, bowls, tempura, fideos de arroz y hamburguesas asiáticas",
+  "Mercado del Pueblo 18th season": "Mercado del Pueblo, 18.ª temporada",
+  "Community Potluck at ITH Amazing Surf Hostel": "Comida compartida comunitaria en ITH Amazing Surf Hostel",
   "All day happy hour!": "¡Happy hour todo el día!",
-  "Tuesday": "Martes",
-  "Ciclón del Pacífico (part of the Dec 11 program)": "Ciclón del Pacífico (parte del programa del 11 de diciembre)"
+  "Be Happy Christmas Camp (ages 3-6)": "Campamento navideño Be Happy (de 3 a 6 años)",
+  "Women's Cacao Circle (Andrea)": "Círculo de cacao para mujeres (Andrea)",
+  "Free tequila shot with the Sleighed pole show": "Shot de tequila gratis con el show de pole Sleighed",
+  "Multi-day New Year retreat": "Retiro de Año Nuevo de varios días",
+  "Iyengar Yoga Level 1 (Graziella)": "Yoga Iyengar Nivel 1 (Graziella)",
+  "Fiestas Patronales (Patron Saint Festival)": "Fiestas Patronales",
+  "Yoga Sculpt with Jesi": "Yoga Sculpt con Jesi",
+  "Proyecto Sayu Child Christmas": "Navidad infantil de Proyecto Sayu",
+  "2x1 beer": "Cerveza 2x1",
+  "Evening processions leading up to Christmas.": "Procesiones nocturnas en los días previos a la Navidad.",
+  "Friday": "Viernes",
+  "Free Pickleball, Cornhole Tourney & Happy Hour": "Pickleball gratis, torneo de cornhole y happy hour",
+  "Free pickleball, cornhole tourney, and happy hour": "Pickleball gratis, torneo de cornhole y happy hour",
+  "Patz Session: Flamenco Night": "Patz Session: Noche de flamenco",
+  "200 Hour Yoga Teacher Training in Sayulita, Mexico": "Formación de maestros de yoga de 200 horas en Sayulita, México",
+  "Sound Journey (Lexi)": "Viaje sonoro (Lexi)",
+  "Mexican Wine Tasting & Live Jazz": "Cata de vinos mexicanos y jazz en vivo",
+  "Dinner": "Cena",
+  "Virgen de Guadalupe fiestas with nightly performances, see poster for lineup": "Fiestas de la Virgen de Guadalupe con presentaciones cada noche, consulta el cartel para ver el programa",
+  "Friday Bonfire & Live Band at The Dock": "Viernes de fogata y banda en vivo en The Dock",
+  "Proyecto Sayu Child Christmas – party for all the kids of Sayulita": "Navidad Infantil de Proyecto Sayu: fiesta para todos los niños de Sayulita",
+  "200hr Yoga Teacher Training Sayulita Mexico 2027": "Formación de Maestros de Yoga de 200 horas, Sayulita, México 2027",
+  "Sayulita Christmas Menus": "Menús navideños en Sayulita",
+  "Happy Hour specials Large Margaritas": "Promociones de Happy Hour: margaritas grandes",
+  "Daily": "Diario",
+  "Sol Collective Yoga Retreat in Sayulita, Mexico — January 2027": "Retiro de yoga Sol Collective en Sayulita, México: enero 2027",
+  "Karaoke & Ping Pong Tournament at La Redonda": "Karaoke y torneo de ping pong en La Redonda",
+  "Begin Again: New Years at Haramara": "Volver a empezar: Año Nuevo en Haramara",
+  "Atracadero: Documentary Dance Theatre (Viqui Latini)": "Atracadero: Teatro Danza Documental (Viqui Latini)",
+  "Sayulita New Year Menus": "Menús de Año Nuevo en Sayulita",
+  "NYE · LA PLAYA": "Año Nuevo · LA PLAYA",
+  "Paint Your Own Hat & Sip": "Pinta tu propio sombrero y brinda",
+  "Thai Dinner Special: 1 appetizer plus 1 main for $300 MXN": "Cena tailandesa especial: 1 entrada más 1 plato fuerte por $300 MXN",
+  "Yin Yoga & Sound (Shanna)": "Yin Yoga y sonido (Shanna)",
+  "Charcoal-grilled chicken plate with rice, salsa, cabbage salad and tortillas for 90 pesos, on calle Pelícanos": "Plato de pollo al carbón con arroz, salsa, ensalada de col y tortillas por 90 pesos, en la calle Pelícanos",
+  "Specialty coffee, healthy breakfasts, sweet and savory crêpes, bowls and smoothies at Av. Revolución 473": "Café de especialidad, desayunos saludables, crepas dulces y saladas, bowls y smoothies en Av. Revolución 473",
+  "Gong Bath (Andrea)": "Baño de gong (Andrea)",
+  "LEMURIAN FREQUEN-SEA | 5-Day Retreat in Mexico": "LEMURIAN FREQUEN-SEA | Retiro de 5 días en México",
+  "Christmas Kids Camp (Dec 28-31)": "Campamento navideño para niños (28 al 31 de diciembre)",
+  "Christmas Kids Camp (Dec 21-24)": "Campamento navideño para niños (21 al 24 de dic.)",
+  "Pole Show at Goat: Christmas": "Pole Show en Goat: Navidad",
+  "December (monthly special)": "Diciembre (promoción del mes)",
+  "In Sayulita, use a bank ATM rather than a standalone machine, always choose 'decline conversion' so you're charged in pesos, take out a larger amount in one go, and keep small bills for tacos, taxis and the market. One heads-up: the ATM at the San Pancho hospital was reported out of cash, so don't count on it if you're heading that way.": "En Sayulita, usa un cajero de banco en lugar de uno independiente, elige siempre 'rechazar conversión' para que te cobren en pesos, saca una cantidad mayor de una sola vez y guarda billetes chicos para los tacos, los taxis y el mercado. Un aviso: reportaron que el cajero del hospital de San Pancho se quedó sin efectivo, así que no cuentes con él si vas para allá.",
+  "Tea Circle (Círculo del Té)": "Círculo del Té",
+  "Thursday": "Jueves",
+  "Paid wellness and surf week (USD 1,600), retreat rather than public festival": "Semana de bienestar y surf con costo (USD 1,600), es un retiro y no un festival público",
+  "Nightly": "Todas las noches",
+  "Arm Cuff Workshop - Sol Sirena Jewelry Workshop": "Taller de brazaletes - Taller de joyería Sol Sirena",
+  "Wednesday": "Miércoles",
+  "Transformational Breathwork (Gal)": "Respiración transformacional (Gal)",
+  "New Year's Eve 2027": "Fiesta de Año Nuevo 2027",
+  "Camp Navideño (Christmas Camp, ages 3-7) by Ola Nana": "Camp Navideño (campamento de Navidad, de 3 a 7 años) de Ola Nana",
+  "Nightly processions, building to fireworks and music on Dec 12.": "Procesiones cada noche que culminan con fuegos artificiales y música el 12 de diciembre.",
+  "Buy 10 kombuchas, get 2 free, any flavor": "Compra 10 kombuchas y llévate 2 gratis, del sabor que quieras",
+  "Ciclón del Pacífico (night of Dec 11)": "Ciclón del Pacífico (noche del 11 de dic.)",
+  "Breathwork Journey (Unity Breathwork)": "Viaje de respiración consciente (Unity Breathwork)",
+  "Sunset Brindis, Live Music & Sabrage": "Brindis al atardecer, música en vivo y sabrage",
+  "Maria Wabe – House Music & Indie Dance (Warm up: Aczael)": "Maria Wabe – House Music e Indie Dance (Warm up: Aczael)",
+  "$100 MXN Mai Tais and Rum Runners all night": "Mai Tais y Rum Runners a $100 MXN toda la noche",
+  "RENEWAL 2027: Sayulita, Mexico": "RENOVACIÓN 2027: Sayulita, México",
+  "Hatha Yoga": "Hatha yoga",
+  "Wed": "Mié",
+  "¡Sábado al Muelle! (Saturday at The Dock)": "¡Sábado al Muelle!",
+  "Baby turtle release (only if hatchlings are ready; confirmed day of, around 2 to 3 PM)": "Liberación de tortuguitas (solo si las crías están listas; se confirma el mismo día, alrededor de las 2 a 3 PM)",
+  "Happy hour all night during karaoke": "Happy hour toda la noche durante el karaoke",
+  "Dr. King Week Wellness Retreat": "Retiro de bienestar de la Semana del Dr. King",
+  "Theater Lab: Character Construction workshop (Alicia Flor Mayor)": "Laboratorio de Teatro: taller de construcción de personajes (Alicia Flor Mayor)",
+  "All Day Happy Day: 2 margaritas, 2 piña coladas or 2 mojitos for $180 MXN": "All Day Happy Day: 2 margaritas, 2 piñas coladas o 2 mojitos por $180 MXN",
+  "Max Peraza, headliner (night of Dec 12)": "Max Peraza, artista principal (noche del 12 de dic.)",
+  "Happy Hour Drinks": "Bebidas de Happy Hour",
+  "Sunset Brindis – Live Music Sabrage": "Brindis al atardecer – Sabrage con música en vivo",
+  "Power Yoga Flow with Jesi": "Power Yoga Flow con Jesi",
+  "New Year wellness gathering": "Encuentro de bienestar de Año Nuevo",
+  "Beginner Spanish Lessons": "Clases de español para principiantes",
+  "Restorative Iyengar Yoga (Graziella)": "Yoga Iyengar restaurativo (Graziella)",
+  "TENDER: A Winter Solstice Ceremony (Lexi)": "TENDER: Ceremonia de solsticio de invierno (Lexi)",
+  "Lebanese street food and shawarma in the plaza at #13 Jose Mariscal, cards accepted": "Comida callejera libanesa y shawarma en la plaza, en Jose Mariscal #13, se aceptan tarjetas",
+  "Pure Pulque de Hidalgo, no additives, $120 MXN per liter": "Pulque puro de Hidalgo, sin aditivos, $120 MXN el litro",
+  "Make Your Own Luminary (Ceramic Workshop) by Terracota Solar": "Haz tu propia luminaria (taller de cerámica) con Terracota Solar",
+  "Reiki sessions with Mark Pearse": "Sesiones de reiki con Mark Pearse",
+  "Friday Bonfire & Live Band": "Fogata de viernes y banda en vivo",
+  "RENEW Perinatal CE Retreat - Sayulita Mexico": "RENEW: Retiro de educación continua perinatal en Sayulita, México",
+  "Full Moon Crystal Sound Healing (Leah)": "Sanación con sonido de cuencos de cristal en luna llena (Leah)",
+  "RENEWAL 2027": "RENOVACIÓN 2027",
+  "Atracadero – Documentary dance-theatre performance (Archivo escénico de un pueblo nayarita)": "Atracadero – Espectáculo documental de danza-teatro (Archivo escénico de un pueblo nayarita)",
+  "Happy hour during Thursday Night Football": "Happy hour durante el Thursday Night Football",
+  "Ping pong tournament then Karaoke at Sayulita Sandbar": "Torneo de ping pong y después karaoke en Sayulita Sandbar",
+  "Spanish conversation club": "Club de conversación en español",
+  "Pickleball Nights For a Good Cause": "Noches de pickleball con causa",
+  "Live Music at Sayulita Sandbar": "Música en vivo en Sayulita Sandbar",
+  "FULL MOON CACAO & Drawing Circle": "CACAO DE LUNA LLENA y círculo de dibujo",
+  "Every Friday, 10am to 2pm.": "Todos los viernes, de 10 am a 2 pm."
  }
 }
