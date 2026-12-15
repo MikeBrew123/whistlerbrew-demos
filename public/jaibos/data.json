@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-14T06:59-07:00",
+ "updated": "2026-12-15T07:00-07:00",
  "season": {
   "label": "2026-27 season",
   "status": "Season on 🔥",
-  "note": "9-team season presented Nov 13, 2026. No public page I could find had games for Series 2-4 (Nov 21 to Dec 6) or the Dec 12 game vs Tecuala."
+  "note": "LINABE 2026-27 was presented in Tepic on Nov 13 with nine teams, and Series 1 was played Nov 14-15. Press coverage of Jaibos Series 2 to 4 was not found, so those games are missing."
  },
  "manager": "César López Andrade",
  "games": [
@@ -23,21 +23,21 @@
    "time": "18:00",
    "opponent": "Delfines de Puerto Vallarta",
    "home": false,
-   "venue": "Unidad Deportiva Agustín Flores Contreras",
-   "round": "Serie 1",
+   "venue": "Unidad Deportiva Agustín Flores Contreras, Puerto Vallarta",
+   "round": "Serie 1, Juego 1",
    "result": "L 3-6",
-   "note": "Article body says 5-3, headline and later recap say 6-3",
-   "url": "https://tribunadelabahia.com.mx/delfines-puerto-vallarta-vence-jaibos-sayulita/"
+   "note": "Game time and ballpark come from the Tribuna de la Bahía preview (https://tribunadelabahia.com.mx/delfines-puerto-vallarta-jaibos-sayulita-serie/). The score comes from the cited NTV page.",
+   "url": "https://ntv.com.mx/2026/11/17/puerto-vallarta-y-compostela-arrancan-con-dos-triunfos-en-la-liga-nayarita-de-beisbol/"
   },
   {
    "date": "2026-11-15",
    "time": null,
    "opponent": "Delfines de Puerto Vallarta",
    "home": true,
-   "venue": "",
-   "round": "Serie 1",
+   "venue": "Sayulita",
+   "round": "Serie 1, Juego 2",
    "result": "L 4-10",
-   "note": "Recap says played in Sayulita, but the Nov 15 preview listed Agustín Flores Contreras. Delfines swept the series",
+   "note": "Delfines swept the defending champions. The article says only 'en Sayulita'. The team's home park is Estadio Manuel Rodríguez Sánchez, per its Instagram bio.",
    "url": "https://tribunadelabahia.com.mx/puerto-vallarta-delfines-victoria-serie-linabe/"
   },
   {
@@ -46,9 +46,9 @@
    "opponent": "Camaroneros de Tecuala",
    "home": true,
    "venue": "Estadio Manuel Rodríguez Sánchez, Sayulita",
-   "round": "",
+   "round": "Serie 5 (inferred from league dates)",
    "result": "W 11-3",
-   "note": "Afternoon game. Win evened the series with Tecuala. The earlier game of that series was not found",
+   "note": "The date is taken from the Dec 13 team posts (one says the lineup is 'para esta tarde en Sayulita'). The win tied the series, so Tecuala presumably won the first game, but no score was found for it.",
    "url": "https://www.instagram.com/jaibosdesayulita/p/Dg6ce65ObpE/"
   }
  ],
@@ -68,11 +68,18 @@
    "url": "https://www.instagram.com/jaibosdesayulita/p/Dg6ce65ObpE/"
   },
   {
-   "name": "Samuel a Hernández",
+   "name": "Samuel A. Hernández (spelled 'Samuel a Hernández' in the post)",
    "pos": "",
    "from": "",
    "number": "",
    "url": "https://www.instagram.com/jaibosdesayulita/p/Dg6ce65ObpE/"
+  },
+  {
+   "name": "Aram Samuel Castellón",
+   "pos": "",
+   "from": "Sayulita",
+   "number": "",
+   "url": "https://consentidocomun.mx/jairo-de-sayulita-representara-a-mexico-en-el-panamericano-de-beisbol-sub-18r/"
   }
  ],
  "standouts": [
@@ -130,20 +137,26 @@
   {
    "name": "Donnet Zamudio",
    "pos": "P",
-   "line": "Winning pitcher, Dec 13 vs Tecuala (W 11-3)",
+   "line": "W vs Tecuala, Dec 13 (11-3)",
    "url": "https://www.instagram.com/jaibosdesayulita/p/Dg6ce65ObpE/"
   },
   {
    "name": "Andy Vásquez",
    "pos": "",
-   "line": "2 HR, Dec 13 vs Tecuala",
+   "line": "2 HR vs Tecuala, Dec 13",
    "url": "https://www.instagram.com/jaibosdesayulita/p/Dg6ce65ObpE/"
   },
   {
-   "name": "Samuel a Hernández",
+   "name": "Samuel A. Hernández",
    "pos": "",
-   "line": "1 HR, Dec 13 vs Tecuala (name as written in the post)",
+   "line": "1 HR vs Tecuala, Dec 13",
    "url": "https://www.instagram.com/jaibosdesayulita/p/Dg6ce65ObpE/"
+  },
+  {
+   "name": "Jaibos de Sayulita (team)",
+   "pos": "",
+   "line": "0-2 after Series 1, tied for last with Santiago",
+   "url": "https://ntv.com.mx/2026/11/17/puerto-vallarta-y-compostela-arrancan-con-dos-triunfos-en-la-liga-nayarita-de-beisbol/"
   }
  ],
  "facts": [
@@ -210,37 +223,25 @@
   {
    "date": "2026-12-13",
    "team": "Jaibos de Sayulita",
-   "headline": "Jaibos beat Camaroneros de Tecuala 11-3 at home to even their series.",
+   "headline": "Jaibos beat Camaroneros de Tecuala 11-3 at home to tie their series, behind two home runs from Andy Vásquez.",
    "url": "https://www.instagram.com/jaibosdesayulita/p/Dg6ce65ObpE/"
-  },
-  {
-   "date": "2026-12-06",
-   "team": "LINABE",
-   "headline": "Pureros de Compostela swept Delfines de Puerto Vallarta in Serie 4.",
-   "url": "https://tribunadelabahia.com.mx/beisbol-linabe-serie4-pureros-delfines/"
   },
   {
    "date": "2026-11-18",
    "team": "Jaibos de Sayulita",
-   "headline": "Delfines de Puerto Vallarta swept the defending champion Jaibos in the season-opening series, renewing last season's final rivalry.",
+   "headline": "Delfines de Puerto Vallarta swept the defending champion Jaibos in the opening series, renewing the rivalry from last season's final.",
    "url": "https://tribunadelabahia.com.mx/puerto-vallarta-delfines-victoria-serie-linabe/"
-  },
-  {
-   "date": "2026-11-17",
-   "team": "LINABE",
-   "headline": "After the opening weekend, Sayulita and Santiago were both 0-2, while Compostela and Puerto Vallarta were both 2-0.",
-   "url": "https://ntv.com.mx/2026/11/17/puerto-vallarta-y-compostela-arrancan-con-dos-triunfos-en-la-liga-nayarita-de-beisbol/"
   },
   {
    "date": "2026-11-13",
    "team": "LINABE",
-   "headline": "The league presented its 2026-27 season with 9 teams, including the defending champion Jaibos, and handed out uniforms to all clubs.",
+   "headline": "The league presented its 2026-27 season in Tepic with nine teams, and president Conrado Lizárraga reported 111 games and more than 96,000 fans last season.",
    "url": "https://ntv.com.mx/2026/11/13/presentan-nueva-temporadade-la-liga-nayarita-de-beisbol-german-jimenez-camarena-para-la-temporada-2026-2027/"
   },
   {
-   "date": "2026-10-22",
+   "date": "2026-10-20",
    "team": "Jaibos de Sayulita",
-   "headline": "Jaibos player Aram Samuel Castellón was named to Mexico's Under-18 team for the Pan American Championship in Santo Domingo, Oct 22 to 29.",
+   "headline": "Jaibos player Aram Samuel Castellón was picked for Mexico's Under-18 team at the XVI Pan American Championship in Santo Domingo, Oct 22-29.",
    "url": "https://consentidocomun.mx/jairo-de-sayulita-representara-a-mexico-en-el-panamericano-de-beisbol-sub-18r/"
   },
   {
@@ -254,6 +255,18 @@
    "team": "Jaibos de Sayulita",
    "headline": "Sayulita kept celebrating its first championship with fans in the streets.",
    "url": "https://tribunadelabahia.com.mx/jaibos-sayulita-campeonato-liga-nayarita-celebracion/"
+  },
+  {
+   "date": "2026-04-05",
+   "team": "Jaibos de Sayulita",
+   "headline": "The Jaibos won their first LINABE title, 10-7 in 11 innings at Puerto Vallarta, in a game that lasted more than five hours.",
+   "url": "https://tribunadelabahia.com.mx/jaibos-sayulita-campeones-liga-nayarita-beisbol/"
+  },
+  {
+   "date": "2026-03-30",
+   "team": "Jaibos de Sayulita",
+   "headline": "The final against Puerto Vallarta turned ugly: a bench-clearing scuffle in Game 1, a brawl with 10 ejections in Game 2, and police stepping in after Game 3.",
+   "url": "https://tribunadelabahia.com.mx/jaibos-sayulita-toman-ventaja-delfines-vallarta/"
   }
  ],
  "opponents": {
