@@ -1,18 +1,28 @@
 {
- "updated": "2026-12-15T07:05-07:00",
+ "updated": "2026-12-16T07:05-07:00",
  "bubbly": {
   "item": "Bubly",
   "unit": "/can",
   "stores": [
    {
+    "store": "Nesters",
+    "name": "Bubly Sparkling Water",
+    "price": "$6.99 ea",
+    "per": 0.58,
+    "sale": true,
+    "until": "Dec 25",
+    "reg": null,
+    "img": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0Njc3MzE0Lzg4MmMxMTNjLWY2YWYtMTFmMS1hZDU4LTZhZGJlZWU2ODJmZi94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTmpjM016RTBMemc0TW1NeE1UTmpMV1kyWVdZdE1URm1NUzFoWkRVNExUWmhaR0psWldVMk9ESm1aaTk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODAyODk2OX19fV19&Signature=N2T1sy3UZm5BT8UdjblihIrnumFFhrIDBPeAxMcbVsUDFFMXOh55qLXfZyWfCTKM7XunFOUd4lychcyG~EZJMOANqiHIq7J9TDfsjEMTFUHZvQClKxjbVJWhhYif0M3xshrRKKYEy041LLQ1Uj4Iquk-711QimVpzfYWEoc11ZynTdrDkXBt1rbPukF~71TvpBH3qezsV~UAIQiSdbInag3WFlVU-gzkitVso6-m1vio0BmYtpROhfg4h7bOfXKpEkndY4O6AW12-sIRHqQmkssWE6ID3Jh2Tw7nAQBG7wlQSBEyLuzRnVLTh9TO~kTMxyDQ79N6TUHdujLwx3il9Q__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+   },
+   {
     "store": "Independent",
-    "name": "BUBLY SPARKLING WATER BEVERAGE, 12 X 355 ML",
+    "name": "BUBLY\u2122 SPARKLING WATER BEVERAGE, 12X355 ML",
     "price": "2/ $14.00 or $8.49 ea.",
     "per": 0.58,
     "sale": true,
-    "until": "Dec 17",
+    "until": "Dec 25",
     "reg": null,
-    "img": "https://f.wishabi.net/page_items/442747918/1796434262/extra_large.jpg"
+    "img": "https://f.wishabi.net/page_items/443599208/1797038917/extra_large.jpg"
    },
    {
     "store": "FreshSt",
@@ -30,9 +40,7 @@
    "store": "FreshSt",
    "per": 0.79,
    "name": "Bubly Sparkling Water Beverage - Blackberry 12/355ml"
-  },
-  "pct_cheaper": 27,
-  "next_store": "FreshSt"
+  }
  },
  "stores": [
   {
@@ -94,7 +102,7 @@
        "sale": true,
        "until": "Dec 17",
        "reg": null,
-       "img": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NjMzNjY0LzkxNDcyY2JlLWYwMjEtMTFmMS04MGJmLTRhMmFlNzc3ZWU0OC94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTmpNek5qWTBMemt4TkRjeVkySmxMV1l3TWpFdE1URm1NUzA0TUdKbUxUUmhNbUZsTnpjM1pXVTBPQzk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5Nzk0MTc2Nn19fV19&Signature=lSDofbYrx8z0zhEmMeT1nHWhVTo6DJNTGjgSOzDfZhqTQdpEavhdQuulQMXM5Oc7A3dI2DKb-0WXDUDS1ZlfTyiaNH5De4I9eSFJDY7OZV1801Rk2RIfy1mEcZcBUbm3Q1ksSfkvDTIH30ydLxsuQcqVPrK9Kc-Vsw-z2137lpu1E70bj8aTyECrermpnLqkEudhHTrin49v~hTJuYyoEnKf38jwksL04OEX1-MDo3SxO3FONi5h9eLB3ODkrLQsLhmh~JKPfbg-Zr1-u3ztyq69p3CKhF2Zq2MpHFJy4EYjoNjusHI4YSjfFgQ9izjs-uFnO-fmJlkZiWJ~cxC3uA__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+       "img": "https://f.wishabi.net/page_items/442748119/1796434279/extra_large.jpg"
       }
      ],
      "everyday": {
@@ -105,11 +113,11 @@
      "pct_cheaper": 20,
      "next_store": "Independent",
      "south": {
-      "town": "Vancouver",
-      "store": "Real Canadian Superstore",
-      "name": "EXTRA LEAN GROUND BEEF, CLUB SIZE",
-      "per": 4.31,
-      "price": "$9.50 lb $20.94/kg",
+      "town": "Squamish",
+      "store": "No Frills",
+      "name": "EXTRA LEAN GROUND BEEF",
+      "per": 4.3,
+      "price": "$9.49 lb $20.90/kg",
       "pct": 46
      }
     },
@@ -167,6 +175,16 @@
      "unit": "/lb",
      "stores": [
       {
+       "store": "Independent",
+       "name": "BEEF RIB ROAST",
+       "price": "$13.88 lb $30.60/kg",
+       "per": 6.3,
+       "sale": true,
+       "until": "Dec 25",
+       "reg": 13.99,
+       "img": "https://f.wishabi.net/page_items/443599026/1797038932/extra_large.jpg"
+      },
+      {
        "store": "FreshSt",
        "name": "AAA Certified Angus Beef Sirloin Tip Roast",
        "price": "$23.13 avg/ea",
@@ -178,14 +196,14 @@
        "img": "https://gmfgcdn.azureedge.net/gmfgcdn-41100db7-5d96-426e-a77b-dbba44febaba/0020001100000_00.jpg?width=500"
       },
       {
-       "store": "Independent",
-       "name": "LOU'S ENTR\u00c9ES BEEF POT ROAST AU JUS, 375 g",
-       "price": "$10.00 each",
-       "per": 12.1,
+       "store": "Nesters",
+       "name": "NORTHERN GOLD AAA Prime Rib Roast",
+       "price": "$19.99 lb",
+       "per": 19.99,
        "sale": true,
-       "until": "Dec 17",
+       "until": "Dec 25",
        "reg": null,
-       "img": "https://f.wishabi.net/page_items/442747875/1796434266/extra_large.jpg"
+       "img": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0Njc3MzE0Lzg2M2YwMzJhLWY2YWYtMTFmMS1hZDU4LTZhZGJlZWU2ODJmZi94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTmpjM016RTBMemcyTTJZd016SmhMV1kyWVdZdE1URm1NUzFoWkRVNExUWmhaR0psWldVMk9ESm1aaTk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODAzNDM3N319fV19&Signature=DER85gSlODw7ihVCY39fcQSkc2rOwhYRjfph1phR~wCQ3OhT9CPK23J8nbcrsh~M9Bakn8p7MXbsEOkWrva6Ptc8F0v69bK72vz02yqA-BHxUITHmCfRiSr38rzXLfuuvHcxZUucRXhQO0q1mD8cvCduqInJa~EscA23x5fxhXXUZxoqYejAC7OGRegqIqUAa7IWAKVf7TI943j7DwRfvBBOMABDQBrAMUF37U5PFl~UKLK5ZilOH9nVbFTdgFq8PFk3v2EKIpY4K5l20bLzIA41zZ4E4ejsOkA0SkY6W9G7GK8Dfb8IZxzgZctYcMaQjvTbpVOBdCLCfxWPqqqUPw__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
       }
      ],
      "everyday": {
@@ -193,21 +211,24 @@
       "per": 13.99,
       "name": "AAA Certified Angus Beef Outside Round Roast"
      },
-     "pct_cheaper": 13,
-     "next_store": "Independent",
-     "south": {
-      "town": "Vancouver",
-      "store": "Real Canadian Superstore",
-      "name": "BEEF BLADE ROAST OR STEAK",
-      "per": 6.35,
-      "price": "$14.00 lb $30.86/kg",
-      "pct": 39
-     }
+     "pct_cheaper": 40,
+     "next_store": "FreshSt",
+     "history": "Lowest in 11 weeks"
     },
     {
      "item": "Short ribs",
      "unit": "/lb",
      "stores": [
+      {
+       "store": "Independent",
+       "name": "BEEF RIB ROAST",
+       "price": "$13.88 lb $30.60/kg",
+       "per": 6.3,
+       "sale": true,
+       "until": "Dec 25",
+       "reg": 13.99,
+       "img": "https://f.wishabi.net/page_items/443599026/1797038932/extra_large.jpg"
+      },
       {
        "store": "FreshSt",
        "name": "Short Ribs - Thin Cut Boneless",
@@ -224,7 +245,10 @@
       "store": "FreshSt",
       "per": 20.99,
       "name": "Short Ribs - Thin Cut Boneless"
-     }
+     },
+     "pct_cheaper": 70,
+     "next_store": "FreshSt",
+     "history": "Lowest in 11 weeks"
     },
     {
      "item": "Brisket",
@@ -254,6 +278,26 @@
      "unit": "/lb",
      "stores": [
       {
+       "store": "Independent",
+       "name": "PC\u00ae SPLIT CHICKEN WINGS, UP TO 990 G",
+       "price": "$17.00",
+       "per": 7.79,
+       "sale": true,
+       "until": "Dec 25",
+       "reg": null,
+       "img": "https://f.wishabi.net/page_items/443599296/1797038924/extra_large.jpg"
+      },
+      {
+       "store": "Nesters",
+       "name": "Split Chicken Wings",
+       "price": "$7.99 lb",
+       "per": 7.99,
+       "sale": true,
+       "until": "Dec 25",
+       "reg": null,
+       "img": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0Njc3MzIyLzg4MjNmYmRjLWY2YWYtMTFmMS1hMzY3LWVlMTRiN2E5ODlmZC94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTmpjM016SXlMemc0TWpObVltUmpMV1kyWVdZdE1URm1NUzFoTXpZM0xXVmxNVFJpTjJFNU9EbG1aQzk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODAzNDYzOX19fV19&Signature=Mjck4LJ5M8j63fRT~vZOek~p3kBnlWnq0uvjhobEip4KnOTw563SZ8TfGZ~GPy2NPbL8-KFvGIJFIwj6PpGEQWQs76hGNQRcXBTzkm0Gdogya~EhrIRq0CRZa0wqiCEVa25cyMVlLyL6x4CbOwwJmCTq7LemYLrHdnqWmUrzczjxchlU10blIGpb~QcRc1iEMEBnp8m54O0PW0O7Bij-niggRmb0KkxhbFCoktVdzigZVVIo2GOk-Ebe8NTVBhWH0Ika5ZfAVrVK747jB1ayw~8P-ZhPh~E5eejFPpLxEFjVOkdEBGVBqDlgUz3vkV4n1BrYVKYPvX3OU4KFoODkfA__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+      },
+      {
        "store": "FreshSt",
        "name": "Vij\u2019s Cauliflower - Chilli Garlic Wings 460g",
        "price": "$8.59",
@@ -280,8 +324,16 @@
       "per": 8.47,
       "name": "Vij\u2019s Cauliflower - Chilli Garlic Wings 460g"
      },
-     "pct_cheaper": 4,
-     "next_store": "Shoppers"
+     "pct_cheaper": 3,
+     "next_store": "Nesters",
+     "south": {
+      "town": "Squamish",
+      "store": "Walmart",
+      "name": "Lilydale fresh split chicken wings",
+      "per": 6.21,
+      "price": "$6.21 lb",
+      "pct": 20
+     }
     },
     {
      "item": "Chicken thighs",
@@ -295,7 +347,7 @@
        "sale": true,
        "until": "Dec 17",
        "reg": null,
-       "img": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9pdGVtcy80NDMzODYwMTEvMTc5Njk1ODg0Ny9leHRyYV9sYXJnZS5qcGc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXBkR1Z0Y3k4ME5ETXpPRFl3TVRFdk1UYzVOamsxT0RnME55OWxlSFJ5WVY5c1lYSm5aUzVxY0djPyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTc5NDc5NDB9fX1dfQ__&Signature=Dy6i3874HGPvY7emDj3haDCtLmE~Z1KfxbXP0VRp6LcE-XUlSQxtocckVSzLWspCd-w0HT2Lc8pnz5PdbLikcrimBgCojBNWb0XlAcpXs1v4OHNrls3SJumHSzH4GMifrcFRU~hmAX9YhbZnal~dAuW7Mk2SopuhfIKHfE~w1o7N9wufT9F7vPdCgmVJS~UQxlbBtZ7oEd7E~HDq~GtC9KACiKjMoPw4JmvSJYNOShYmINByGud0vkpR2Lt3f6kXoge091xvKIEc2DXKARFMV3ix9Fa8pdROcmgLf9DGEDVsINWLkq6sIH4vzUlxvPeOGVCfnaEBrIGU3FYfUqq~Pg__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+       "img": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9pdGVtcy80NDMzODYwMTEvMTc5Njk1ODg0Ny9leHRyYV9sYXJnZS5qcGc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXBkR1Z0Y3k4ME5ETXpPRFl3TVRFdk1UYzVOamsxT0RnME55OWxlSFJ5WVY5c1lYSm5aUzVxY0djPyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTgwMzM5MjF9fX1dfQ__&Signature=hmzafCZP4-bM6hk0Kao0KBzHirxxmEdgIj2m8IeZYPzBbnuqFk6wWqzBXV2GKGuQcTbapbzPMbOjs6teN4QIVgYWyV5w8uundNHpUNX7VOzjTLZxcr~imQp9ypN1XcLlsrgrtjRoT66CMUl1H2BP6sZB4Sc0ZZmZJAEhsGfXGEfbrWc2VZMOApSlOCPkvkrZcP5VsE0hbrWVdaiNamN7pZXFiOWjttkYiv22Bl-bYB8vD5V9gqIHp8HhIlFZ-YhcDxq5HBHstuM6BwtjIAFy27Wy6QQpN0r-uZeAKvcdHdHhyx-DKER2hx9qnz2AgesonhOKcQKkZoqDxD0PJfuP6A__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
       },
       {
        "store": "FreshSt",
@@ -319,10 +371,10 @@
      "south": {
       "town": "Vancouver",
       "store": "Real Canadian Superstore",
-      "name": "PC\u00ae CHICKEN DRUMSTICKS, THIGHS, BONE IN OR BREAST FILLET, UP",
-      "per": 6.78,
-      "price": "$13.00",
-      "pct": 25
+      "name": "SUPRA HALAL CHICKEN DRUMSTICKS OR THIGHS, UP TO 1.375 KG",
+      "per": 5.61,
+      "price": "$17.00",
+      "pct": 38
      }
     },
     {
@@ -342,7 +394,7 @@
        "sale": true,
        "until": "Dec 17",
        "reg": null,
-       "img": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NjMyMTIwLzkyOTFlYTc0LWVmZWUtMTFmMS05ODYwLWJlZjA0MWUwMzlhNC94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTmpNeU1USXdMemt5T1RGbFlUYzBMV1ZtWldVdE1URm1NUzA1T0RZd0xXSmxaakEwTVdVd016bGhOQzk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5Nzk0ODMwMX19fV19&Signature=LWx-S7LtQG9GLHLCdvxCC0ThxvSZOsmtwXzctYvp3qv-zMh1kIj2~tWJf~26Z651vJPhhB9kRIE9hrBRGHOpOp8XYN2e6cLdkaqL25k4NG~icirKwScwodaVR8J89AmuoSREWMgv7u8BDvgSWE3NlJPjucIvX2AKzIades5NvdjkA3e5QaOmUN~-SMrUeY6AwJQakHDGTGLXrvktvXB0r4-CPtty1ArquKkHtogFW6yauiwc3CL331~60Z2rc7ZU-V50Mo0vqraP00Zqi9ZyuuSAgI09rUI--xBgI~7BZ78B9~9lmtv9TfI7ttrwodVfunFJOgqWYtPsgQx5BIhrmQ__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+       "img": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NjMyMTIwLzkyOTFlYTc0LWVmZWUtMTFmMS05ODYwLWJlZjA0MWUwMzlhNC94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTmpNeU1USXdMemt5T1RGbFlUYzBMV1ZtWldVdE1URm1NUzA1T0RZd0xXSmxaakEwTVdVd016bGhOQzk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODAzNDA1NX19fV19&Signature=gbWb7xmyJ1oUmMJqoa-byir9EcoU6zoSkXvdzMOthbcj33iPuahzAubhTibrJ-g0JJZhpf~2BvTEY~t2xVQaAkPc86q5l0s-ZmVUD~K12duYueDzUh0Y0TT0XTGbqK4jnWLNy0odAUhyhPdfeJO9tHOf~JCbl~aap-qX5oKESRk0u61Z3PkdCk2RS~p5yyhuE2upwPN-H6IeCPIHS9~EH82BBGY83EDmlME6Z1njM2pFNkSdBAffQ4-vdAaUJBTNTvR-JyMmY3YIHKC65nrrdUEdM7YAAbUav1VswtjSwUTce96vPWLzhlcne-YMj3kSnyqIdJbAuM1oE2S05bi-5w__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
       },
       {
        "store": "FreshSt",
@@ -379,6 +431,16 @@
        "until": "",
        "reg": 12.99,
        "img": "https://gmfgcdn.azureedge.net/gmfgcdn-41100db7-5d96-426e-a77b-dbba44febaba/0020039000000_00.jpg?width=500"
+      },
+      {
+       "store": "Nesters",
+       "name": "Chicken Breast",
+       "price": "$8.99 lb",
+       "per": 8.99,
+       "sale": true,
+       "until": "Dec 25",
+       "reg": null,
+       "img": "https://f.wishabi.net/page_items/443663331/1797200633/extra_large.jpg"
       }
      ],
      "everyday": {
@@ -386,6 +448,8 @@
       "per": 13.84,
       "name": "Pinty's Gluten-Free Chicken Breast Fillets 750g"
      },
+     "pct_cheaper": 11,
+     "next_store": "Nesters",
      "south": {
       "town": "Vancouver",
       "store": "Real Canadian Superstore",
@@ -497,20 +561,22 @@
       "store": "FreshSt",
       "per": 10.49,
       "name": "Canadian Fresh Pork Tenderloin"
-     },
-     "south": {
-      "town": "Squamish",
-      "store": "Save-On-Foods",
-      "name": "Pork Tenderloin",
-      "per": 3.97,
-      "price": "$3.97 lb",
-      "pct": 62
      }
     },
     {
      "item": "Ground pork",
      "unit": "/lb",
      "stores": [
+      {
+       "store": "Nesters",
+       "name": "Lean Ground Pork",
+       "price": "$5.49 lb",
+       "per": 5.49,
+       "sale": true,
+       "until": "Dec 25",
+       "reg": null,
+       "img": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0Njc3MzIyLzg4YjU3Y2IwLWY2YWYtMTFmMS1hMzY3LWVlMTRiN2E5ODlmZC94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTmpjM016SXlMemc0WWpVM1kySXdMV1kyWVdZdE1URm1NUzFoTXpZM0xXVmxNVFJpTjJFNU9EbG1aQzk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODAzMzU3NX19fV19&Signature=ltnXt69PIFAdL1s1d1xsQthlJMxTDhs09N2Jvgb156vqVmkm6PRRPVbTLOubri9bI4EW5TdGmVTdGd5yd8xsutkh6Z1tpu-ouApdueEzdzGIQF6LNvvb3YFDWxypsynLHzx~8FEcnr7FFo3K3Cv0~o9-s-DefGBmk-A7XQsQlpPCWLyFBw9fwVykmAOazFjoYiQbcWToB7Yh~7BAPseQxO1auNTYQ63tFN3V4C~Iz-J5k-TLJg6wbU3U16ogjyNXLwPuqXgDzZG08fjmC3HeM9c8R8hKhty3Mhak1mU-xxd283Kju~xSiyYqRgMZhMATmLzvlbdwTEqyPh1n4fqkpA__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+      },
       {
        "store": "FreshSt",
        "name": "Canadian Fresh Lean Ground Pork",
@@ -528,13 +594,15 @@
       "per": 6.49,
       "name": "Canadian Fresh Lean Ground Pork"
      },
+     "pct_cheaper": 15,
+     "next_store": "FreshSt",
      "south": {
       "town": "Vancouver",
       "store": "Real Canadian Superstore",
-      "name": "LEAN GROUND PORK OR MARCANGELO ITALIAN PORK SAUSAGE MEAT, 45",
-      "per": 4.54,
-      "price": "$4.50",
-      "pct": 30
+      "name": "MEDIUM GROUND PORK",
+      "per": 2.04,
+      "price": "$4.50 lb $9.92/kg",
+      "pct": 63
      }
     },
     {
@@ -550,26 +618,8 @@
        "until": "Dec 17",
        "reg": null,
        "img": "https://f.wishabi.net/page_items/442747659/1796434275/extra_large.jpg"
-      },
-      {
-       "store": "FreshSt",
-       "name": "Harvest - Applewood Bacon 500g",
-       "price": "$19.49",
-       "was": null,
-       "per": 17.68,
-       "sale": false,
-       "until": "",
-       "reg": null,
-       "img": "https://gmfgcdn.azureedge.net/gmfgcdn-41100db7-5d96-426e-a77b-dbba44febaba/0005739380032_00.jpg?width=500"
       }
-     ],
-     "everyday": {
-      "store": "FreshSt",
-      "per": 17.68,
-      "name": "Harvest - Applewood Bacon 500g"
-     },
-     "pct_cheaper": 66,
-     "next_store": "FreshSt"
+     ]
     },
     {
      "item": "Sausages",
@@ -587,22 +637,22 @@
       },
       {
        "store": "FreshSt",
-       "name": "Harvest - Garlic Coil Sausage 500g",
-       "price": "$10.99",
+       "name": "Freybe Sausages - Bavarian Smokies 450g",
+       "price": "$10.49",
        "was": null,
-       "per": 9.97,
+       "per": 10.57,
        "sale": false,
        "until": "",
        "reg": null,
-       "img": "https://gmfgcdn.azureedge.net/gmfgcdn-41100db7-5d96-426e-a77b-dbba44febaba/0005739370012_00.jpg?width=500"
+       "img": "https://gmfgcdn.azureedge.net/gmfgcdn-41100db7-5d96-426e-a77b-dbba44febaba/0006435970225_00.jpg?width=500"
       }
      ],
      "everyday": {
       "store": "FreshSt",
-      "per": 9.97,
-      "name": "Harvest - Garlic Coil Sausage 500g"
+      "per": 10.57,
+      "name": "Freybe Sausages - Bavarian Smokies 450g"
      },
-     "pct_cheaper": 68,
+     "pct_cheaper": 70,
      "next_store": "FreshSt",
      "history": "Lowest in 11 weeks"
     },
@@ -610,6 +660,26 @@
      "item": "Salmon",
      "unit": "/lb",
      "stores": [
+      {
+       "store": "Independent",
+       "name": "FRESH ATLANTIC SALMON, 28.66 KG",
+       "price": "$13.00 lb $28.66/kg",
+       "per": 5.9,
+       "sale": true,
+       "until": "Dec 25",
+       "reg": null,
+       "img": "https://f.wishabi.net/page_items/443599015/1797038922/extra_large.jpg"
+      },
+      {
+       "store": "Nesters",
+       "name": "Wild Sockeye Salmon Fillet",
+       "price": "$5.49 100g",
+       "per": 24.9,
+       "sale": true,
+       "until": "Dec 25",
+       "reg": null,
+       "img": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0Njc3MzIyLzhhZWFlYTU2LWY2YWYtMTFmMS1hMzY3LWVlMTRiN2E5ODlmZC94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTmpjM016SXlMemhoWldGbFlUVTJMV1kyWVdZdE1URm1NUzFoTXpZM0xXVmxNVFJpTjJFNU9EbG1aQzk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODAzNDUzMn19fV19&Signature=HROWKKa2eAC7wIUcnKHnqvKv5hDIRtsUDGFMpwPmsCNbQvpjYLUDK7Tbf0niF3U7vowOASBafPOmAic1M25g60F3g76RmkTWTx5Oxep-grTa2Tckm7GfDTQc-rKeq~17homKQ4JKg3APKMM4X8S1NzEXPO4wROtCv-WVmpqrK-6q~BWaZ3b3zE6ROlsWsEEmZyU~gftoxfHn5sLgs~UMtC7l128JgLSR-4vK2Ylxk0shMHcayuPh7PDmIerSJC-5VksfMxAVH3Q2-C65YE4~ONRs8DRKaD~1yq1nl2fW5T2LxcDTfEBCm93d2SRUwdrQ1s9uHrLovRyUrA-8YLzCbQ__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+      },
       {
        "store": "FreshSt",
        "name": "Sockeye Salmon Fillets - Previously Frozen",
@@ -627,19 +697,34 @@
       "per": 33.07,
       "name": "Sockeye Salmon Fillets - Previously Frozen"
      },
-     "south": {
-      "town": "Vancouver",
-      "store": "Real Canadian Superstore",
-      "name": "SEAQUEST\u00ae FROZEN TILAPIA OR SOLE FILLETS, 1 KG OR FRESH COHO",
-      "per": 13.0,
-      "price": "$13.00 ea/lb",
-      "pct": 61
-     }
+     "pct_cheaper": 76,
+     "next_store": "Nesters",
+     "history": "Lowest in 11 weeks"
     },
     {
      "item": "Lamb",
      "unit": "/lb",
      "stores": [
+      {
+       "store": "Nesters",
+       "name": "Leg of Lamb",
+       "price": "$7.99 lb",
+       "per": 7.99,
+       "sale": true,
+       "until": "Dec 25",
+       "reg": null,
+       "img": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0Njc3MzIyLzg5NDI5OWM0LWY2YWYtMTFmMS1hMzY3LWVlMTRiN2E5ODlmZC94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTmpjM016SXlMemc1TkRJNU9XTTBMV1kyWVdZdE1URm1NUzFoTXpZM0xXVmxNVFJpTjJFNU9EbG1aQzk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODAzNDcxNH19fV19&Signature=oPJi0YxLNg7Py0ryRCMPsNqhmAND~ihGuz5noQmCdoepyvCPPSmGxgSVZWeoMLqnO0VxRzI74lgdGjL3MrExqlNBM~-uvlLUfziVLeBqEFN6~g6Iy8XR1nXfO1zmWcl0uUz~eGjuefBVWdmUhxo77unAUgKqYMPF91Ej3uqCXkoaNu8egWrwARxgmyfU4BoCwmVUavNEtHCED6kNX-Z1jye8tAjtjQ6otEN7ylkXqNEqRBXbEJ-hNkX08NVsWgi0R-HORZ3i1M29cr0q0wQnGjDJIw~DxrqbG8KoZtccf6KVa~uFjPIKu2WPNteOulgJ32t4lQf07t~-yM39luLLlw__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+      },
+      {
+       "store": "Independent",
+       "name": "FRENCHED LAMB RACKRACK",
+       "price": "$26.00 lb $57.32/kg",
+       "per": 11.79,
+       "sale": true,
+       "until": "Dec 25",
+       "reg": null,
+       "img": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0Njc0MDkyLzhiODQxN2UwLWY1OTEtMTFmMS1iZmZhLTVlMTEyYTM3YzVjMS94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTmpjME1Ea3lMemhpT0RReE4yVXdMV1kxT1RFdE1URm1NUzFpWm1aaExUVmxNVEV5WVRNM1l6VmpNUzk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODAzNDA1MX19fV19&Signature=WjKB7uqh~V-zRMROKkoC6NH-bRz2CWHlQbWGr4g8r-3Wfz~L2pwQ8jVr7WR2~9WERKRKaK7OVnwDkyWvmEgBCJNHco22z4xOQsfAVkUclCzarPZ06Di0Wjze-XMOT7ywFpsfqRHs9WolCVHVPGWCShsqGiy35Aw8h51q29qbwP8CS5cQoxHUN4d6gLhD7GVxW8b6Ie~PZzd3D6A3b4yVa28YeO-kJlWYFzFzvcuGc4Ih~l4aV4NHXT5vL5S6Jf9~BFt0nGmBpB-OX-zMKjjFLY8XedG5UhNApfztn0IgdWIuEoKo-dxyaiCxgSWk52Xb6LtD3mJo5v65bDEfzuYsfg__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+      },
       {
        "store": "FreshSt",
        "name": "Canadian Ground Lamb",
@@ -657,13 +742,15 @@
       "per": 17.99,
       "name": "Canadian Ground Lamb"
      },
+     "pct_cheaper": 32,
+     "next_store": "Independent",
      "south": {
       "town": "Vancouver",
-      "store": "Real Canadian Superstore",
-      "name": "NEW ZEALAND LAMB SHANKS",
-      "per": 3.62,
-      "price": "$7.99 lb $17.61/kg",
-      "pct": 80
+      "store": "No Frills",
+      "name": "NEW ZEALAND SHORT CUT LAMB LEG",
+      "per": 2.72,
+      "price": "$5.99 lb $13.21/kg",
+      "pct": 66
      }
     }
    ]
@@ -685,6 +772,16 @@
        "until": "Dec 17",
        "reg": null,
        "img": "https://f.wishabi.net/page_items/442747642/1796434263/extra_large.jpg"
+      },
+      {
+       "store": "Nesters",
+       "name": "Kicking Horse Organic Coffee",
+       "price": "$18.99 ea",
+       "per": 4.18,
+       "sale": true,
+       "until": "Dec 25",
+       "reg": null,
+       "img": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0Njc3MzI5Lzg2NzkwYmE2LWY2YWYtMTFmMS04YTBjLTNlZGYwNjk4YWZmNC94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTmpjM016STVMemcyTnprd1ltRTJMV1kyWVdZdE1URm1NUzA0WVRCakxUTmxaR1l3TmprNFlXWm1OQzk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODAzNDcxNX19fV19&Signature=OHPHUfV3eDpmJOnCfcjt0YBSOOmby17iKkI1PocAvzXpciLwxyUNDVXoGVktNfJUNb9XzC0akWWB58SrawXlYfi9ckMHOZgfuNhIdAzxuniYsETRdSIvDA~UbThuV6HkIXyqJInkqTiByii-ggddxaWJ5aXqUjZ-dFe9Xa0zsg-6m1jTyaAtwUWAfF-cf5nN6aDtiY9DNAtnVesMu1XvmWSAuyNLGkTwUMnZ8JTcrroDo5rOn~wXz8IXoIaaHtLb--rJ~EZcRyYxrl8Ui~dGmWB8SBhXwlDB5m6UUfzLnwS1OH9dTczfZv69LugyogxrqaLQFp30wNr-y4Ek2Q8yAw__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
       },
       {
        "store": "FreshSt",
@@ -713,15 +810,15 @@
       "per": 4.62,
       "name": "Republica Coffee Roasters - Organic The Lion\u2019s Den Blend - L"
      },
-     "pct_cheaper": 19,
-     "next_store": "FreshSt",
+     "pct_cheaper": 11,
+     "next_store": "Nesters",
      "south": {
-      "town": "Vancouver",
-      "store": "No Frills",
-      "name": "LAVAZZA GROUND COFFEE, 250 g or TORANI SYRUPS, 375 mL",
-      "per": 2.6,
-      "price": "$6.49",
-      "pct": 30
+      "town": "Squamish",
+      "store": "Costco",
+      "name": "Lavazza Oro Whole Bean Coffee, 1 kg",
+      "per": 2.8,
+      "price": "Online Price $27.99",
+      "pct": 25
      }
     },
     {
@@ -795,9 +892,9 @@
       "town": "Squamish",
       "store": "Walmart",
       "name": "Great Value large white eggs",
-      "per": 4.14,
-      "price": "$10.34",
-      "pct": 26
+      "per": 4.09,
+      "price": "$10.22",
+      "pct": 27
      }
     },
     {
@@ -812,7 +909,17 @@
        "sale": true,
        "until": "Dec 17",
        "reg": null,
-       "img": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NjMyMTIwLzkyOTE3NjY2LWVmZWUtMTFmMS05ODYwLWJlZjA0MWUwMzlhNC94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTmpNeU1USXdMemt5T1RFM05qWTJMV1ZtWldVdE1URm1NUzA1T0RZd0xXSmxaakEwTVdVd016bGhOQzk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5Nzk0NzQxNH19fV19&Signature=oh0qfQ65n9Xt4kKrnP5Y8ASj5nP5ZwEKOsVqVF~lrZg7Ikq57VjPONvo-PXh33w62ZYjvcUAv-aGi3WeKMLtkxbfVm6yaLtEXpdxZcUVN37WOXS~XsfHgqw3jyOlkiVZ-ohnYVE4nveIHeW~ozlNKxCGKtafl5s4fNH5HDL8DG8dg6Xd7Rg0nDOW~rCaBU5zLB4X~PrO~koIYZbqE99YaCHrQ66o3qq7HjRXPr3bqRmjMuGAW27l0yp3NcHmoy16qKYA3OoiiJKeTnc5dMbtaqKwkJNNTNskn35SwFXnP9MNUEtTD1nw1H3KzTKw-qX~U-WWU3L6K9l2yuIlgllf7Q__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+       "img": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NjMyMTIwLzkyOTE3NjY2LWVmZWUtMTFmMS05ODYwLWJlZjA0MWUwMzlhNC94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTmpNeU1USXdMemt5T1RFM05qWTJMV1ZtWldVdE1URm1NUzA1T0RZd0xXSmxaakEwTVdVd016bGhOQzk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODAzNDA4Mn19fV19&Signature=Jr-vgkF2mYDk-QPuIoz-kGXjJ~qw29L6ErBvONGv4ZgWkuJ4PUMWIBZXTClEs5YNSBkRA0F5HwE6eKCgFzns1G9KhGTQcOyRzNfFcDp8VLZ0WmGjrZGfRl7mMt-NQZRb08AgpdzFSg401A-I-goabSsjisqK3K~6mDLcOI2wJCsiuwi37wei72xSZsGlCk6MigLYZbJ0C3dtN0phOMB2DlVsHdut8IdGqw~7AdBZ4OiBoRcdrb5T~es29HOrxUCnIXkvwN4H6b2v6Ht~rpYVonJ3LYtcDLFq~dajBd5WNIyJUaRZUV6UQVN3pcjScIqfcbNoBbaG06qSoko1y532bA__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+      },
+      {
+       "store": "Independent",
+       "name": "GAY LEA BUTTER, 454 G",
+       "price": "$6.50",
+       "per": 1.43,
+       "sale": true,
+       "until": "Dec 25",
+       "reg": null,
+       "img": "https://f.wishabi.net/page_items/443599051/1797038913/extra_large.jpg"
       },
       {
        "store": "FreshSt",
@@ -824,16 +931,6 @@
        "until": "",
        "reg": null,
        "img": "https://gmfgcdn.azureedge.net/gmfgcdn-41100db7-5d96-426e-a77b-dbba44febaba/0006870004505_00.jpg?width=500"
-      },
-      {
-       "store": "Independent",
-       "name": "GAY LEA SPREADABLES BUTTER, 227 G",
-       "price": "$4.50",
-       "per": 1.98,
-       "sale": true,
-       "until": "Dec 17",
-       "reg": null,
-       "img": "https://f.wishabi.net/page_items/442747838/1796434271/extra_large.jpg"
       }
      ],
      "everyday": {
@@ -841,8 +938,8 @@
       "per": 1.97,
       "name": "Dairyland Creamery Butter - Salted 454g"
      },
-     "pct_cheaper": 39,
-     "next_store": "FreshSt"
+     "pct_cheaper": 15,
+     "next_store": "Independent"
     },
     {
      "item": "Cheese",
@@ -856,7 +953,7 @@
        "sale": true,
        "until": "Dec 18",
        "reg": null,
-       "img": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NjI1NDUyLzEzZjhjNzdlLWVmMmEtMTFmMS05MzZiLTUyODZjMDg0OTJlZS94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTmpJMU5EVXlMekV6Wmpoak56ZGxMV1ZtTW1FdE1URm1NUzA1TXpaaUxUVXlPRFpqTURnME9USmxaUzk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5Nzk0ODMyM319fV19&Signature=XIGG5LnWkKp94MsfEfXMfaIpdzBZ~zSeGg0D6My9yBUnDAExrxTJAhO3wGATnTZI9vqak4TG6UG9tvp5P-uu4RYx3J4kiOXflpUjq1BJVzBbcHnN25pTgS~qW3XKb-nwT1arM5M3WSSblvnFB2nH8Xt6pGt-lUc4f~G6UjpIMQtgIGhjyUK75wCSgnI8j7JkKUPZFkPrLUff9LIn~TWx10p~AVXUQyNEiKnlI3p5rCbiOgVE~5zLgY2i~wGJ9HlUfDnCGT~RKBsE0DJh5Z6BKgjSDXEjNQ6EfQMr3ixPfwBss5D3cRIlbVBsVRGQPrTMevAYFw0yVIr~Z~uMlqdBXg__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+       "img": "https://f.wishabi.net/page_items/442621981/1796377222/extra_large.jpg"
       },
       {
        "store": "Independent",
@@ -864,9 +961,9 @@
        "price": "$9.49",
        "per": 1.36,
        "sale": true,
-       "until": "Dec 17",
+       "until": "Dec 25",
        "reg": null,
-       "img": "https://f.wishabi.net/page_items/442747640/1796434262/extra_large.jpg"
+       "img": "https://f.wishabi.net/page_items/443599014/1797038921/extra_large.jpg"
       },
       {
        "store": "Nesters",
@@ -876,7 +973,7 @@
        "sale": true,
        "until": "Dec 17",
        "reg": null,
-       "img": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NjMyMTIwLzkzMWY0YTg2LWVmZWUtMTFmMS05ODYwLWJlZjA0MWUwMzlhNC94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTmpNeU1USXdMemt6TVdZMFlUZzJMV1ZtWldVdE1URm1NUzA1T0RZd0xXSmxaakEwTVdVd016bGhOQzk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5Nzk0MjAzN319fV19&Signature=rDn4r1Rl1Q54COkCVV2ceY1ObJV34uqr-kv1G~a~4HfDWQubw98Q~wmW319Nu3OeDlMAWLsLF6extijebU~oxuXXy09JebdPBrQGtEhrT17E0DkTYj~Je9yHfbJB2qvTybIPElncRK4qWXHoucAIWMpQj~dVeExNp46smUJRWq~c0ck8EeTcy1AVO9g5m3x8WqtmQTJjnAy9oZ9k~n--cTn1J0o6tsJcU-fC~nu4y5TvohyqHF6XwmvdMm8bAARPVkiAaaFA92qui~MuIXw-Yl5-7tcAnnObTbeiV7I6sJ7KN7CemI8bDrLsnktWR4ZbVBBinksbjPsW5XHyk-dtLg__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+       "img": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NjMyMTIwLzkzMWY0YTg2LWVmZWUtMTFmMS05ODYwLWJlZjA0MWUwMzlhNC94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTmpNeU1USXdMemt6TVdZMFlUZzJMV1ZtWldVdE1URm1NUzA1T0RZd0xXSmxaakEwTVdVd016bGhOQzk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODAzMzk1MH19fV19&Signature=UO1oQX5NSC1VtBMfpDFViNV7lstCn7OfJChfnFoq1YardmrurNqyF4Q0z5bZdB6umRRX2wU5Lg1aNvz-p0veB2f5pD7Z-eovnZ9E2FqUMfPk6htcyxMat63LA8fmsoXwb-0xAM2SPe-t85jb05~drZnhwgbePUnyg8~x7ZKhdXQCQn4cK8JdVuTyHrJUUcsp-BkuGXUjHxjqOsNeFysHlagbsiNJLYCeYWtJUejmjCgrLkc7D4w655v3ZhVW0XyaVSepU-uY9Ek9av2q11RmoxFYnd2Ck6rmPBNUwRZ~fapKP3F9HQp8jT6jJS~UN7F-K8viZdlW-0Ku5tfNFgFt0Q__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
       },
       {
        "store": "FreshSt",
@@ -897,7 +994,15 @@
      },
      "pct_cheaper": 57,
      "next_store": "Independent",
-     "history": "Lowest in 11 weeks"
+     "history": "Lowest in 11 weeks",
+     "south": {
+      "town": "Vancouver",
+      "store": "Save-On-Foods",
+      "name": "Pure Gold Gouda Cheese",
+      "per": 0.06,
+      "price": "CHEESE OF THE MONTH $9.99 ea",
+      "pct": 90
+     }
     },
     {
      "item": "Yogurt",
@@ -931,7 +1036,7 @@
        "sale": true,
        "until": "Dec 17",
        "reg": null,
-       "img": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NjMyMTM3LzkzZGIxOThjLWVmZWUtMTFmMS1iZDQ1LTZhMzBiMzMwOGYwYS94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTmpNeU1UTTNMemt6WkdJeE9UaGpMV1ZtWldVdE1URm1NUzFpWkRRMUxUWmhNekJpTXpNd09HWXdZUzk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5Nzk0NDQ2Nn19fV19&Signature=CsJHiPd2nabutppNe8mYMDwCMx-mUyCqwAVTx0BjjMMBp5Q~aT5CDd0~EL8m8BAeT0ZpuQYFz6YhU0SM2IKKP9uTqheWs3lAGozRGJmaxUsgMQHM66s0m481KGWmvytMCyRXYDKh39~~D4tTaqGkvpmbh-jrEg-smNQ6PDX3ZxVHjZvjuLUE1ayMuS~j5zQ8Dj-91~AfBzPP8588daL6RZBUIyH~lJeGNVj4JQB-H182F8HKzFfnOqnIp~pplMI9bdSIay3wf~Ma7HoXRPlgDG7w~4v~QJ3VPj9s5rkf~kF3vqEjMbcpi0XG-TIxfUJQYAFeshysEbyGmuiaITr0Ig__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+       "img": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NjMyMTM3LzkzZGIxOThjLWVmZWUtMTFmMS1iZDQ1LTZhMzBiMzMwOGYwYS94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTmpNeU1UTTNMemt6WkdJeE9UaGpMV1ZtWldVdE1URm1NUzFpWkRRMUxUWmhNekJpTXpNd09HWXdZUzk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODAxMjkwOX19fV19&Signature=KdQzkluCS9tO7sGgI4ScsoDoAd3e4yChdHwOwxgVpOAlcWXm1iYvlCsiwE~j-7B9Az1GeEa4K84PA5uuZb0~W1Rx39r-qpkkHfabo~xU7wVBQIk~EV5H7HmxdWWzkhCG-kRXfRaPIfzXaLhhtpyk11OTYXDZ~awzDSc1C6hsXorZ5yyhVkK5CMXv6C6k3y0rAsPnjJyHi7OLhw9lYq5d42ld3Pm4Kt1rkBybM0AWbsRZmA0GquaWc2olhaI69G4u-QULDm1HM-PmNw4YTgzAoElavw6FYTin7tcvXPTadCKc3B-Ih4pVfW4GoAJaxt-orIZHX5SA5IZBoj2P9K09kQ__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
       },
       {
        "store": "FreshSt",
@@ -989,7 +1094,7 @@
        "sale": true,
        "until": "Dec 17",
        "reg": null,
-       "img": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NjMyMTQ3Lzk4MDVmMzRjLWVmZWUtMTFmMS05ODliLTVlYjU1ZTJiNmE4MC94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTmpNeU1UUTNMems0TURWbU16UmpMV1ZtWldVdE1URm1NUzA1T0RsaUxUVmxZalUxWlRKaU5tRTRNQzk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5Nzk0ODMyMn19fV19&Signature=DZwHOsbTRLLF-Hf9xBKgZlwBEpH8m~yeyFaR-lk52f3PJIAseXU1X~PsiQx7FbU0LrwDgBAp1AMNhlJ9UDs3rtBndcnxMt3gcADvdk2UAJu14VmIFjqJJm9EUy1~Hy2G8bPbKmWjqYu16jWgDG43~l8n0S858tYU5pF6Rgn~m~UMZbenSsgtqq4fHEwX~RNZdxJAhjGAVOQKPk0OZ24yfG5NA~al3ILS6pO6OcGQhS70mU3~iZIBbwncgD5XCpXpKjnmcE1CZGtTx~bQl-RSosQB~u1Uov9FhepbrFXaHlPDW1zM5PLQhmuAwtz15nQcFWRipJY26XfE1KEQmosRkw__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+       "img": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NjMyMTQ3Lzk4MDVmMzRjLWVmZWUtMTFmMS05ODliLTVlYjU1ZTJiNmE4MC94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTmpNeU1UUTNMems0TURWbU16UmpMV1ZtWldVdE1URm1NUzA1T0RsaUxUVmxZalUxWlRKaU5tRTRNQzk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODAzNDM5M319fV19&Signature=EZHSxgER~idfDjs47kKDao46TzV5rHJdqYhHxwVPPjuxkNAnMuwTJFJMwqGBz~~x5hpjiMsgeDMnCoSYDfBLyL8B~~t7dTxQxuavLQahbFtnapkQwEFOO9enUDwYqldGfOiWN2rj~BKna1GVzX9KF8IkY2ky8iL~8Iq~BsGh2O85Tx6SOWORHCIp6H1iQ4UqPDAIGHnwlbXFLCj54g1ItY4ezwRr6vxi3b2VWw2IMunlkvlvQPkmdbX8WbJJu1goi~YXxjzD4nrRL4e2V0B4zc0bFsePRm0s6asiW9COS~7dO~XH0mjho7e7G-6L56M25qW27yDxBd7c0HNMT8YtVw__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
       },
       {
        "store": "Independent",
@@ -997,9 +1102,29 @@
        "price": "$8.00",
        "per": null,
        "sale": true,
-       "until": "Dec 17",
+       "until": "Dec 25",
        "reg": null,
-       "img": "https://f.wishabi.net/page_items/442747931/1796434271/extra_large.jpg"
+       "img": "https://f.wishabi.net/page_items/443599213/1797038921/extra_large.jpg"
+      },
+      {
+       "store": "Independent",
+       "name": "BOUNTY PAPER TOWEL",
+       "price": "$18.00",
+       "per": null,
+       "sale": true,
+       "until": "Dec 25",
+       "reg": null,
+       "img": "https://f.wishabi.net/page_items/443599210/1797038919/extra_large.jpg"
+      },
+      {
+       "store": "Nesters",
+       "name": "Western Family Ultra Paper Towels",
+       "price": "$7.99 ea",
+       "per": null,
+       "sale": true,
+       "until": "Dec 25",
+       "reg": null,
+       "img": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0Njc3MzM5LzhmNDMwYmY2LWY2YWYtMTFmMS05ZDU4LWRlMjI5ZjU4ODhkYi94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTmpjM016TTVMemhtTkRNd1ltWTJMV1kyWVdZdE1URm1NUzA1WkRVNExXUmxNakk1WmpVNE9EaGtZaTk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODAzNDQ3OX19fV19&Signature=GImE5WqJBpqbqK9kLtduzPEya9sofz~nyGGWDg9ynq9VXrcLzD75wU8g1uCLGVXAFNtKHhoMtDBVB9oyeGT~u8RKZXprkjTSd1tMj6yAh4UZJF3a~1Wy-MB9kTgIkuxdwZwprKT7O3ZbR1cELl9MWBZclfUGT9XnMxKfmPldY3c1hdg8nJzr~-jPLklg3hMzxndQ9SkXD8Ryv6ALjdRx~XgGIWM143iBRzvm7Y~BpWZJ3qx8GMk9ph0AqpY-vBOoS50b3x5JbEWat2JY9v7l0T77gr6Qv96o3ncgbIy4vaQVcJ6vSxfErOoDqJA8iieSZOp6JH2HnuASNL~fHntCeg__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
       },
       {
        "store": "Independent",
@@ -1010,26 +1135,6 @@
        "until": "Dec 17",
        "reg": null,
        "img": "https://f.wishabi.net/page_items/442747755/1796434271/extra_large.jpg"
-      },
-      {
-       "store": "Independent",
-       "name": "BOUNTY PAPER TOWEL, SELECT-A-SIZE, 6=12 ROLL",
-       "price": "$18.00",
-       "per": null,
-       "sale": true,
-       "until": "Dec 17",
-       "reg": null,
-       "img": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9pdGVtcy80NDI3NDc5MjAvMTc5NjQzNDI2My9leHRyYV9sYXJnZS5qcGc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXBkR1Z0Y3k4ME5ESTNORGM1TWpBdk1UYzVOalF6TkRJMk15OWxlSFJ5WVY5c1lYSm5aUzVxY0djPyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTc5NDc0Mjl9fX1dfQ__&Signature=WNrC8G9ZtKn08hH2knedOaCqGnwL-IyKKLhwCLwgWgMHTEIpgE8H-yMOZuVRoKZZ-Y9JPj2UOhCeDvwP1zcnNcjjvL6b8Vol5pxDJG434CFHxXUJ-5aTK07nEVWMdbyZtZ-bpgHmCGLI8Z9mpux-U7IPk6iPyRT2O-0arDI-ht-QAakXPbYdQsPKEnXhqz3JfaJ4knI5mkd6rocLwc-~Yk8xlEXc0WqBfIbFc-~MzV7DqKE78ySTxvtP6PqQoJIlyknUerV7aUQlPUziXkYzsiNALF0VlgBHaKaLmBMyDeBm8Mklb3v6GLo5cklzEmryGqMY08GvpD~B3BZAbYFtHg__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
-      },
-      {
-       "store": "Shoppers",
-       "name": "BOUNTY PAPER TOWELS",
-       "price": "$10.99 each",
-       "per": null,
-       "sale": true,
-       "until": "Dec 18",
-       "reg": null,
-       "img": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NjI1NDQyLzBmZTllZDIwLWVmMmEtMTFmMS04OGQ5LTFhMDc3NjllZDdlNi94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTmpJMU5EUXlMekJtWlRsbFpESXdMV1ZtTW1FdE1URm1NUzA0T0dRNUxURmhNRGMzTmpsbFpEZGxOaTk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NzkzNzEwMH19fV19&Signature=heX9yIa4PffAIdn5MGcifGySPVVaGOS9~0XQlKzEk8f0nFe1LGVth~M5b83KmR4IzDG9wOFYEF9~Lnr5RBEyYl-P3nPD94R6OoYYA2yuEevqLP5EdUa06ZqQAdw3fecM41BJCQJlh6pLvoxo97AJPLTPBrM7yjHV3Su-P-eCyJ4ZNkx1LJVlHR0N10i5-oaRJKM4EU8ZesrAZIIh~QZYm7W~onKqkFijoqt~fU6jkaWKi12wQc39EpyPbjkwzESD-YmR~sLA0dxPfwGHTC6Rorr18zaczUh5Rxut7caFSyuuMcd-lQ6Yvh5X9L8QdZvdfqLa6qSXn1unp84U193byA__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
       }
      ]
     },
@@ -1045,7 +1150,17 @@
        "sale": true,
        "until": "Dec 17",
        "reg": null,
-       "img": "https://f.wishabi.net/page_items/442747653/1796434271/extra_large.jpg"
+       "img": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NjMzNjM3LzhiYWM3YTQ4LWYwMjEtMTFmMS1hYjIyLTAyNThjODE1NWJmZC94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTmpNek5qTTNMemhpWVdNM1lUUTRMV1l3TWpFdE1URm1NUzFoWWpJeUxUQXlOVGhqT0RFMU5XSm1aQzk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODAwMzY4N319fV19&Signature=Ja9gTCUaBklcmPSfYnptAL9ZP4wMCBNlOUGf~Bn9Ve4pQmhGk1x0w8Yy0kx3m30cLnjPRUy26Ykmt3FlR9MpJ5nA97NoYsEGFx-ifFKpMvjMLfaAEZAF9L9T42L~o4JkbeWnkWcUbMJCVHkKvA7ApFa4CFb~DLUfRnkqmE-DWcXtSFZUmMJOEX4KwuyP8EREBWR9QauZKOMBckNinIJFlreI9Wx2fDKnFJXSdie8xJIGs~OsggD9~jokIHGd2TvRA9vFNYcoeCS7ycPi8EbReThSTL8Q4sIfeGZzMrCT8pQAT3vqoNMWR30RvcQVfAWULq0rF~5TWlTypBYC5mpopw__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+      },
+      {
+       "store": "Independent",
+       "name": "ROYALE BATHROOM TISSUE, 8-16 ROLLS",
+       "price": "$6.00",
+       "per": null,
+       "sale": true,
+       "until": "Dec 25",
+       "reg": null,
+       "img": "https://f.wishabi.net/page_items/443599121/1797038918/extra_large.jpg"
       },
       {
        "store": "Nesters",
@@ -1055,7 +1170,17 @@
        "sale": true,
        "until": "Dec 17",
        "reg": null,
-       "img": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NjMyMTQ3Lzk4MDg1NjBhLWVmZWUtMTFmMS05ODliLTVlYjU1ZTJiNmE4MC94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTmpNeU1UUTNMems0TURnMU5qQmhMV1ZtWldVdE1URm1NUzA1T0RsaUxUVmxZalUxWlRKaU5tRTRNQzk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5Nzk0NzAwNH19fV19&Signature=RbGxhFunDRWPnEcAv5k3CLSOrJb-M5~0H~yXnSKYz2tISBLBaj0S2We-4dGlDz5tvJmwehX18QqMU3liKc0kq~EFsSveh7UnvN6rBKZgMmQ5hsrXpsj0coC9GBjHBovLOREBVg0V1sNm2BQuIMd5~g6YaMtEQPcvmHYPTrRT09cW7OdQLeFY5g2QnjB5gzw1ZDvCB1t5hBrzt2B3JctCg2Oy6Nzl6vgqzVpd~fepLZy3-SSM3wVbd4IZ5yXWIFaQB~eXioJaRPCvHc1SC0WPPvV16lc9dFarGv67BxfTvClR6kvUgGok2nIHZ9aP8aFxNfrSA3JP~F1Pt5C0bDyUAQ__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+       "img": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NjMyMTQ3Lzk4MDg1NjBhLWVmZWUtMTFmMS05ODliLTVlYjU1ZTJiNmE4MC94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTmpNeU1UUTNMems0TURnMU5qQmhMV1ZtWldVdE1URm1NUzA1T0RsaUxUVmxZalUxWlRKaU5tRTRNQzk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODAzNDY4N319fV19&Signature=iOrOA~M4x2y3mIO5dN4jQ0lESRF3y4bOcMkEP9BLupXps5cpLNoBQq4InYv9XRrM3FXKZRXXGn-gmKU5KKYzMwdPXY5478q2hF6E~pGJrflqL2pvGK0gx7QaPPrLCDOv1660Yvlc3tnsJl09dBR3dnSiACjkm-oPcx5rndMyXejjgZUlolr0BDeOVfdEYXbbzg55zPuXKq~L2Rk3gf6ySi87uyZ1dDluBWeNUaaKEvyzYFBd23RiYY0M-W8PPy7iQewmtNrrb6RH6J~jslBKIQCNeanMFJL5MI254uo-kuNmK-nf1alZ9UzgdgGffIPS9TaHr3Xfwzqal2Ur3G0t7w__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+      },
+      {
+       "store": "Independent",
+       "name": "COTTONELLE ULTRA CLEAN OR ULTRA SOFT BATHROOM TISSUE, 12=48 ROLLS OR FLUSHABLE W",
+       "price": "$15.00",
+       "per": null,
+       "sale": true,
+       "until": "Dec 25",
+       "reg": null,
+       "img": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0Njc0MDc5LzgwOTQ4ODQyLWY1OTEtMTFmMS04MGIxLThlNDk4MzFlZjVmOC94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTmpjME1EYzVMemd3T1RRNE9EUXlMV1kxT1RFdE1URm1NUzA0TUdJeExUaGxORGs0TXpGbFpqVm1PQzk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODAzMzgyNX19fV19&Signature=HC5z7gAjT0gHcv11f5AMkVqkpZxJcOJq04mPbE8FxIDjw~tBlU32GBRWODxpq6-U0v-NEgkNljqNsjXhivosqrRHg24YeBtyNOL4GJjbkfWsPjtsgjPK8RfXyZpV8nlRn4dBhQMxU-uKZ89grhPsSquewQ9wvsA46KWRob7BQx6d9tFxzARPm4mmhhPc6SBCksz9zOlNz7cGOzIe80zyj0FOsbyKHVNqCe3er4tb3IbcsUIa~Fv8H4RY61HyH3cL~hZwr2Lc1cRs~ZBRJ6tgC-hKTpwrt3PcMIzHe1I5kGtSHu1zxa6yUybBKzG3oSB7WA5gpuoRzauYanLhejbVeA__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
       },
       {
        "store": "Shoppers",
@@ -1211,30 +1336,30 @@
   "standings": [
    {
     "store": "Independent",
-    "points": 22,
-    "wins": 5,
-    "big_wins": 3,
-    "real_sales": 7,
-    "fake_sales": 2,
-    "avg_margin": 39
+    "points": 37,
+    "wins": 7,
+    "big_wins": 4,
+    "real_sales": 11,
+    "fake_sales": 1,
+    "avg_margin": 41
    },
    {
     "store": "Nesters",
-    "points": 20,
-    "wins": 3,
+    "points": 30,
+    "wins": 5,
     "big_wins": 3,
-    "real_sales": 5,
-    "fake_sales": 0,
-    "avg_margin": 40
+    "real_sales": 12,
+    "fake_sales": 1,
+    "avg_margin": 29
    },
    {
     "store": "FreshSt",
-    "points": 17,
-    "wins": 4,
+    "points": 14,
+    "wins": 3,
     "big_wins": 1,
     "real_sales": 3,
     "fake_sales": 0,
-    "avg_margin": 10
+    "avg_margin": 12
    },
    {
     "store": "Creekside",
@@ -1258,17 +1383,17 @@
   "season": [
    {
     "store": "Independent",
-    "points": 428,
+    "points": 443,
     "weeks_won": 5
    },
    {
     "store": "Nesters",
-    "points": 368,
+    "points": 378,
     "weeks_won": 6
    },
    {
     "store": "FreshSt",
-    "points": 144,
+    "points": 141,
     "weeks_won": 0
    },
    {
@@ -1285,48 +1410,48 @@
   "weeks_scored": 12,
   "awards": {
    "worth_the_drive": {
-    "store": "Nesters",
-    "avg_margin": 40,
-    "wins": 3
+    "store": "Independent",
+    "avg_margin": 41,
+    "wins": 7
    },
    "fake_sale": {
-    "store": "Independent",
-    "item": "Ground beef",
-    "name": "PC\u00ae FREE FROM LEAN GROUND BEEF, 454 G",
-    "per": 9.99,
-    "everyday": 9.49,
+    "store": "Nesters",
+    "item": "Beef roast",
+    "name": "NORTHERN GOLD AAA Prime Rib Roast",
+    "per": 19.99,
+    "everyday": 13.99,
     "unit": "/lb",
-    "pct_over": 5
+    "pct_over": 43
    },
    "deepest": {
-    "store": "FreshSt",
-    "item": "Chicken breast",
-    "name": "Family Pack Fresh Local Chicken Breast Tenders",
-    "per": 7.99,
-    "reg": 12.99,
+    "store": "Independent",
+    "item": "Beef roast",
+    "name": "BEEF RIB ROAST",
+    "per": 6.3,
+    "reg": 13.99,
     "unit": "/lb",
-    "pct_off": 38
+    "pct_off": 55
    },
    "whistler_tax": [
+    {
+     "store": "Nesters",
+     "pct": 291,
+     "items": 13
+    },
+    {
+     "store": "Independent",
+     "pct": 237,
+     "items": 12
+    },
+    {
+     "store": "Shoppers",
+     "pct": 237,
+     "items": 5
+    },
     {
      "store": "FreshSt",
      "pct": 102,
      "items": 3
-    },
-    {
-     "store": "Shoppers",
-     "pct": 78,
-     "items": 4
-    },
-    {
-     "store": "Nesters",
-     "pct": 63,
-     "items": 5
-    },
-    {
-     "store": "Independent",
-     "pct": 60,
-     "items": 9
     }
    ]
   }
