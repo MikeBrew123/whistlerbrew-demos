@@ -1,97 +1,133 @@
 {
- "headline_en": "Easy waves, tacos, and a sunset to remember",
- "headline_es": "Olas suaves, tacos y un atardecer para recordar",
- "weather_en": "Waves 0.7 m (beginner friendly), sunny with UV 5, only 16% rain, sunset at 18:23.",
- "weather_es": "Olas de 0.7 m (buenas para principiantes), soleado con UV 5, solo 16% de lluvia, atardecer a las 18:23.",
+ "headline_en": "Market morning, easy waves, margaritas and a Carricitos sunset",
+ "headline_es": "Mañana de mercado, olas suaves, margaritas y atardecer en Carricitos",
+ "weather_en": "Waves about 0.8 m (beginner friendly), low UV, showers possible this morning and drier after 2 PM, sunset 6:24 PM.",
+ "weather_es": "Olas de unos 0.8 m (buenas para principiantes), UV bajo, posibles chubascos en la mañana y más seco después de las 2 PM, atardecer a las 6:24 PM.",
  "stops": [
   {
-   "time": "08:30",
+   "time": "08:15",
    "kind": "breakfast",
-   "place": "El Espresso",
-   "title_en": "Plaza breakfast",
-   "title_es": "Desayuno en la plaza",
-   "why_en": "A plaza cafe that fills up fast, so go early.",
-   "why_es": "Un café en la plaza que se llena rápido, así que ve temprano.",
+   "place": "Alchemista",
+   "title_en": "Chilaquiles to start the day",
+   "title_es": "Chilaquiles para empezar el día",
+   "why_en": "A breakfast go-to for a relaxed, wellness-minded start.",
+   "why_es": "Un desayuno favorito para empezar con calma y buena energía.",
    "order_en": "Chilaquiles",
    "order_es": "Chilaquiles",
    "swap": {
     "place": "Northswell Cafe",
-    "title_en": "Vegan breakfast instead",
-    "title_es": "Mejor un desayuno vegano",
-    "why_en": "A bright, welcoming vegan cafe for a lighter start.",
-    "why_es": "Un café vegano luminoso y acogedor para empezar más ligero."
+    "title_en": "Vegan breakfast in a bright cafe",
+    "title_es": "Desayuno vegano en un café luminoso",
+    "why_en": "Casual and welcoming if you want something lighter or plant-based.",
+    "why_es": "Informal y acogedor si quieres algo más ligero o vegetal."
    }
   },
   {
    "time": "10:00",
+   "kind": "event",
+   "place": "Mercado del Pueblo, the Friday market",
+   "title_en": "Friday Mercado del Pueblo",
+   "title_es": "Mercado del Pueblo de los viernes",
+   "why_en": "Local food, produce and crafts, open 10 AM to 2 PM on Av. Revolución, part of the 18th season.",
+   "why_es": "Comida local, productos frescos y artesanías, de 10 AM a 2 PM en Av. Revolución, parte de la 18a temporada.",
+   "order_en": "",
+   "order_es": "",
+   "swap": {
+    "place": "Christmas Pop-Up (Pop-Up Navideña)",
+    "title_en": "Christmas pop-up, covered and cozy",
+    "title_es": "Pop-Up Navideña, techado y acogedor",
+    "why_en": "A calmer, indoor-feeling option on the second floor of Anchor Cafe, open 10 AM to 4 PM.",
+    "why_es": "Una opción más tranquila y techada en el segundo piso de Anchor Cafe, de 10 AM a 4 PM."
+   }
+  },
+  {
+   "time": "11:30",
    "kind": "surf",
    "place": "La Lancha Beach",
-   "title_en": "Learn to surf",
-   "title_es": "Aprende a surfear",
-   "why_en": "Gentle waves under 1 m and an uncrowded beach make this the spot to learn, and Surf It Out offers personal lessons with Risa.",
-   "why_es": "Olas suaves de menos de 1 m y una playa tranquila hacen de este el lugar para aprender, y Surf It Out da clases personales con Risa.",
+   "title_en": "Learn-to-surf session",
+   "title_es": "Sesión para aprender a surfear",
+   "why_en": "Gentle, uncrowded waves around 0.8 m with low UV make it a good moment to paddle out.",
+   "why_es": "Olas suaves y sin multitudes de unos 0.8 m con UV bajo, buen momento para entrar al agua.",
    "order_en": "",
    "order_es": "",
    "swap": {
     "place": "Playa Los Muertos",
-    "title_en": "Calm swim in the shade",
-    "title_es": "Nado tranquilo a la sombra",
-    "why_en": "Calm swimming, shady spots and beach chairs if you would rather skip the board.",
-    "why_es": "Nado tranquilo, sombra y camastros si prefieres no usar tabla."
+    "title_en": "Calm swim and beach chairs",
+    "title_es": "Nado tranquilo y sillas de playa",
+    "why_en": "Calm water and shady spots if you would rather float than surf.",
+    "why_es": "Aguas calmas y sombra si prefieres flotar que surfear."
    }
   },
   {
-   "time": "12:30",
-   "kind": "lunch",
-   "place": "Matiz Mariscos",
-   "title_en": "Seafood lunch",
-   "title_es": "Comida de mariscos",
-   "why_en": "A lunch favorite for seafood, and a good way to be out of the strongest sun.",
-   "why_es": "Favorito para comer mariscos, y una buena manera de resguardarte del sol más fuerte.",
-   "order_en": "Atún tostada",
-   "order_es": "Tostada de atún",
+   "time": "13:30",
+   "kind": "street food",
+   "place": "Naty's Cocina",
+   "title_en": "Street tacos before they close",
+   "title_es": "Tacos de calle antes de que cierren",
+   "why_en": "A small, cash-only taco stand that serves breakfast and lunch and closes mid afternoon, so this is a good time to go.",
+   "why_es": "Un puesto pequeño de tacos, solo efectivo, con desayuno y comida, que cierra a media tarde, así que es buena hora.",
+   "order_en": "Vegetarian tacos and a fruit drink",
+   "order_es": "Tacos vegetarianos y una bebida de fruta",
    "swap": {
-    "place": "Choco Banana",
-    "title_en": "Veggie lunch",
-    "title_es": "Comida vegetariana",
-    "why_en": "A casual, vegan-friendly lunch spot, open until 5.",
-    "why_es": "Un lugar casual con opciones veganas, abierto hasta las 5."
+    "place": "Tacos Al Pastor Tal Ivan",
+    "title_en": "Cheap plaza al pastor",
+    "title_es": "Al pastor económico en la plaza",
+    "why_en": "A budget-friendly plaza taco stand with long hours, ideal for meat lovers.",
+    "why_es": "Un puesto económico en la plaza con horario largo, ideal si quieres carne."
    }
   },
   {
-   "time": "16:30",
+   "time": "15:30",
    "kind": "happy hour",
-   "place": "TUKARI",
-   "title_en": "Margarita happy hour",
-   "title_es": "Happy hour de margaritas",
-   "why_en": "Happy hour runs 13:00 to 18:00, a perfect pre-sunset warm-up. Enter through the shop.",
-   "why_es": "El happy hour va de 13:00 a 18:00, ideal antes del atardecer. Se entra por la tienda.",
-   "order_en": "Margaritas or mezcalitas",
-   "order_es": "Margaritas o mezcalitas",
+   "place": "At The Dock",
+   "title_en": "Happy hour drinks on the beach",
+   "title_es": "Happy hour frente a la playa",
+   "why_en": "Happy hour runs 3 to 5 PM daily at this beachfront spot, a great pre-dinner stop.",
+   "why_es": "El happy hour es de 3 a 5 PM todos los días en este lugar frente a la playa, ideal antes de cenar.",
+   "order_en": "Happy hour drinks",
+   "order_es": "Bebidas del happy hour",
    "swap": {
-    "place": "Don Crispin",
-    "title_en": "Coffee, no alcohol",
-    "title_es": "Café sin alcohol",
-    "why_en": "A legendary local wheelbarrow coffee stand.",
-    "why_es": "Un legendario puesto local de café en carretilla."
+    "place": "M&F Coffee Roasters",
+    "title_en": "Specialty coffee, no alcohol",
+    "title_es": "Café de especialidad, sin alcohol",
+    "why_en": "A small roastery for a quiet, alcohol-free break.",
+    "why_es": "Una pequeña tostaduría para un descanso tranquilo sin alcohol."
    }
   },
   {
-   "time": "17:50",
-   "kind": "sunset",
-   "place": "Playa Sayulita",
-   "title_en": "Sunset on the main beach",
-   "title_es": "Atardecer en la playa principal",
-   "why_en": "Sunset is at 18:23 and the beach is lively with boats and people.",
-   "why_es": "El atardecer es a las 18:23 y la playa se anima con botes y gente.",
+   "time": "17:00",
+   "kind": "event",
+   "place": "Jaibos de Sayulita baseball vs Ocelotes de Tepic (UAN)",
+   "title_en": "Jaibos play away at Tepic",
+   "title_es": "Los Jaibos juegan de visita en Tepic",
+   "why_en": "The local team plays Ocelotes de Tepic at 5 PM, an away game, so cheer from here and follow the score.",
+   "why_es": "El equipo local juega contra los Ocelotes de Tepic a las 5 PM, de visita, así que anima desde aquí y sigue el marcador.",
    "order_en": "",
    "order_es": "",
    "swap": {
-    "place": "Playa Carricitos",
-    "title_en": "Quiet sunset",
-    "title_es": "Atardecer tranquilo",
-    "why_en": "A secluded beach with pristine sunsets and virtually no crowds.",
-    "why_es": "Una playa apartada con atardeceres increíbles y casi sin gente."
+    "place": "Pickleball Nights For a Good Cause",
+    "title_en": "Pickleball for charity",
+    "title_es": "Pickleball con causa",
+    "why_en": "A friendly, active 5 to 6:30 PM option at Escuela Primaria Damián Carmona.",
+    "why_es": "Una opción activa y amistosa de 5 a 6:30 PM en la Escuela Primaria Damián Carmona."
+   }
+  },
+  {
+   "time": "17:45",
+   "kind": "sunset",
+   "place": "Playa Carricitos",
+   "title_en": "Secluded sunset",
+   "title_es": "Atardecer en la playa escondida",
+   "why_en": "Pristine sunsets with virtually no crowds, just before the 6:24 PM sunset.",
+   "why_es": "Atardeceres impecables casi sin gente, justo antes de la puesta de sol a las 6:24 PM.",
+   "order_en": "",
+   "order_es": "",
+   "swap": {
+    "place": "At The Dock",
+    "title_en": "Bonfire and live band",
+    "title_es": "Fogata y banda en vivo",
+    "why_en": "Friday bonfire and live band from 6 to 8 PM, lively and good for big groups.",
+    "why_es": "Fogata y banda en vivo de 6 a 8 PM los viernes, animado y bueno para grupos grandes."
    }
   },
   {
@@ -100,56 +136,20 @@
    "place": "Sur 38",
    "title_en": "Favorite dinner spot",
    "title_es": "Cena en un favorito",
-   "why_en": "A well-loved dinner place in town.",
-   "why_es": "Un lugar de cena muy querido en el pueblo.",
+   "why_en": "A well-loved dinner place to end the day with a proper sit-down meal.",
+   "why_es": "Un lugar muy querido para cerrar el día con una buena cena.",
    "order_en": "Poblano rajas",
    "order_es": "Rajas poblanas",
    "swap": {
-    "place": "Bichos Tacos",
-    "title_en": "Casual taco dinner",
-    "title_es": "Cena casual de tacos",
-    "why_en": "Fresh tacos and a traveler favorite, easy on the budget.",
-    "why_es": "Tacos frescos y favorito de viajeros, más económico."
-   }
-  },
-  {
-   "time": "21:00",
-   "kind": "night",
-   "place": "Public House",
-   "title_en": "Thursday DJ night",
-   "title_es": "Noche de DJ en jueves",
-   "why_en": "Thursday nights are for the DJ at this plaza bar.",
-   "why_es": "Los jueves son de DJ en este bar de la plaza.",
-   "order_en": "Craft beer",
-   "order_es": "Cerveza artesanal",
-   "swap": {
-    "place": "Atico Hookah Bar",
-    "title_en": "Live music under the stars",
-    "title_es": "Música en vivo bajo las estrellas",
-    "why_en": "An open-air bar with swings and live music most nights, a mellower vibe.",
-    "why_es": "Un bar al aire libre con columpios y música en vivo casi todas las noches, más relajado."
-   }
-  },
-  {
-   "time": "22:45",
-   "kind": "street food",
-   "place": "Tacos Toño",
-   "title_en": "Late-night taco stand",
-   "title_es": "Tacos de madrugada",
-   "why_en": "Often open late, crowded at night, cash only.",
-   "why_es": "Suele abrir hasta tarde, se llena de noche y solo aceptan efectivo.",
-   "order_en": "Suadero",
-   "order_es": "Suadero",
-   "swap": {
-    "place": "Tacos Al Pastor Tal Ivan",
-    "title_en": "Plaza taco stand",
-    "title_es": "Puesto de tacos en la plaza",
-    "why_en": "A cheap plaza stand with long hours.",
-    "why_es": "Un puesto barato en la plaza con horario largo."
+    "place": "Sayulita Sandbar",
+    "title_en": "Wings, burgers and karaoke",
+    "title_es": "Alitas, hamburguesas y karaoke",
+    "why_en": "Casual and cheap, with a ping pong tournament then karaoke from 9 PM.",
+    "why_es": "Informal y económico, con torneo de ping pong y luego karaoke desde las 9 PM."
    }
   }
  ],
- "date": "2026-12-17",
- "sunset": "18:23",
- "updated": "2026-12-17T07:05-07:00"
+ "date": "2026-12-18",
+ "sunset": "18:24",
+ "updated": "2026-12-18T07:05-07:00"
 }
