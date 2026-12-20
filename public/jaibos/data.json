@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-19T07:09-07:00",
+ "updated": "2026-12-20T07:09-07:00",
  "season": {
   "label": "2026-27 season",
   "status": "Season on 🔥",
-  "note": "Series 1 was played Nov 14-15, 2026; the Jaibos were 4-6 and sixth after Series 5, no source found gives their Series 2-4 games or the Series 5 opener, and Series 6 was suspended for rain."
+  "note": "Serie 1 was played Nov 14 and 15, 2026 with nine clubs in the league; Jaibos are the defending champions and stood 4-6 (sixth) after Serie 5."
  },
  "manager": "César López Andrade",
  "games": [
@@ -24,20 +24,20 @@
    "opponent": "Delfines de Puerto Vallarta",
    "home": false,
    "venue": "Unidad Deportiva Agustín Flores Contreras, Puerto Vallarta",
-   "round": "Regular season, Serie 1, Game 1",
+   "round": "Serie 1, Game 1",
    "result": "L 3-6",
-   "note": "Nine innings. One sentence in the report says 5-3, but its headline, NTV and the later recap all say 6-3. The 18:00 start is from the preview at https://tribunadelabahia.com.mx/delfines-puerto-vallarta-jaibos-sayulita-serie/",
-   "url": "https://tribunadelabahia.com.mx/delfines-puerto-vallarta-vence-jaibos-sayulita/"
+   "note": "Season opener. Time and venue come from the Tribuna preview at https://tribunadelabahia.com.mx/delfines-puerto-vallarta-jaibos-sayulita-serie/",
+   "url": "https://tribunadelabahia.com.mx/puerto-vallarta-delfines-victoria-serie-linabe/"
   },
   {
    "date": "2026-11-15",
    "time": null,
    "opponent": "Delfines de Puerto Vallarta",
    "home": true,
-   "venue": "Estadio Manuel Rodríguez Sánchez, Sayulita",
-   "round": "Regular season, Serie 1, Game 2",
+   "venue": "Sayulita (ballpark not named in the report)",
+   "round": "Serie 1, Game 2",
    "result": "L 4-10",
-   "note": "Venue is uncertain. The recap places this game in Sayulita and the municipality reports the mayor at the league start in the Sayulita stadium, but the Nov 15 preview said it would be in Puerto Vallarta. Score also confirmed by https://ntv.com.mx/2026/11/17/puerto-vallarta-y-compostela-arrancan-con-dos-triunfos-en-la-liga-nayarita-de-beisbol/",
+   "note": "Delfines completed the sweep; score also confirmed by NTV at https://ntv.com.mx/2026/11/17/puerto-vallarta-y-compostela-arrancan-con-dos-triunfos-en-la-liga-nayarita-de-beisbol/",
    "url": "https://tribunadelabahia.com.mx/puerto-vallarta-delfines-victoria-serie-linabe/"
   },
   {
@@ -46,31 +46,31 @@
    "opponent": "Camaroneros de Tecuala",
    "home": true,
    "venue": "Estadio Manuel Rodríguez Sánchez, Sayulita",
-   "round": "Regular season, Serie 5",
+   "round": "Serie 5",
    "result": "W 11-3",
-   "note": "Afternoon game that evened the series, so the Jaibos lost the series opener, for which no score was found. Winning pitcher Donnet Zamudio; Andy Vásquez hit 2 HR and Samuel Hernández 1 HR. Date is the day of the team's live score posts.",
+   "note": "Win tied the series. WP Donnet Zamudio; HR Andy Vásquez (2), Samuel A. Hernández. Game date and Serie 5 label are inferred from the same-day post and the league's Dec 12 and 13 Serie 5 dates. The other game of this series was not found.",
    "url": "https://www.instagram.com/jaibosdesayulita/p/Dg6ce65ObpE/"
   },
   {
    "date": "2026-12-18",
    "time": "17:00",
-   "opponent": "Ocelotes UAN",
+   "opponent": "Ocelotes de Tepic (UAN)",
    "home": false,
-   "venue": "Estadio Universitario, Tepic",
-   "round": "Regular season, Serie 6, Game 1",
+   "venue": "Tepic (ballpark not named)",
+   "round": "Serie 6",
    "result": null,
-   "note": "Not played. The league suspended all of Serie 6 for forecast rain, with the new date still to be confirmed (https://ntv.com.mx/2026/12/18/se-suspende-la-serie-6-de-la-liga-nayarita-de-beisbol/). Time is Tepic time, 18:00 in Bahía de Banderas.",
-   "url": "https://www.instagram.com/linabe.oficial/p/DhGEdOFiUKc/"
+   "note": "Announced for 5:00 PM Tepic time (6:00 PM Bahía de Banderas time). No result found; the league suspended Serie 6 the same day, so it may not have been played.",
+   "url": "https://www.instagram.com/jaibosdesayulita/p/DhD7hmtRp0P/"
   },
   {
    "date": "2026-12-20",
    "time": "13:00",
-   "opponent": "Ocelotes UAN",
+   "opponent": "Ocelotes de la UAN",
    "home": true,
    "venue": "Estadio Manuel Rodríguez Sánchez, Sayulita",
-   "round": "Regular season, Serie 6",
+   "round": "Serie 6",
    "result": null,
-   "note": "Announced by the team on Dec 16, then covered by the Serie 6 suspension. The team posted a rescheduling notice on Dec 18 (https://www.instagram.com/jaibosdesayulita/p/DhGT2uVuPAi/) but the new dates are only in the image, which could not be read.",
+   "note": "Postponed for weather; to be replayed the following week, new date and time not yet announced (https://www.instagram.com/jaibosdesayulita/p/DhJuZaOPQxz/).",
    "url": "https://www.instagram.com/jaibosdesayulita/p/DhCGqxXBzMX/"
   }
  ],
@@ -90,7 +90,7 @@
    "url": "https://www.instagram.com/jaibosdesayulita/reel/Dg52xJPBo6Y/"
   },
   {
-   "name": "Samuel Hernández",
+   "name": "Samuel A. Hernández",
    "pos": "",
    "from": "",
    "number": "",
@@ -152,19 +152,19 @@
   {
    "name": "Andy Vásquez",
    "pos": "",
-   "line": "LINABE Batter of the Week, Serie 5: .667 AVG, 6 H in 10 AB, 2 HR, 5 RBI, 3 R, 1 BB",
-   "url": "https://www.instagram.com/linabe.oficial/p/DhEp6oxoBz_/"
+   "line": "Single game only, Dec 13 vs Tecuala: 2 HR. No season stats published.",
+   "url": "https://www.instagram.com/jaibosdesayulita/p/Dg6ce65ObpE/"
   },
   {
-   "name": "Sergio Zamudio",
-   "pos": "P",
-   "line": "LINABE Pitcher of the Week, Serie 5: 1 W, 0.00 ERA, 7.0 IP, 1 H, 0 ER, 6 SO, 2 BB (probably the same pitcher the team calls Donnet Zamudio)",
-   "url": "https://www.instagram.com/linabe.oficial/p/DhE24ARIFRu/"
-  },
-  {
-   "name": "Samuel Hernández",
+   "name": "Samuel A. Hernández",
    "pos": "",
-   "line": "1 HR on Dec 13 vs Tecuala (single game, no season line published)",
+   "line": "Single game only, Dec 13 vs Tecuala: 1 HR. No season stats published.",
+   "url": "https://www.instagram.com/jaibosdesayulita/p/Dg6ce65ObpE/"
+  },
+  {
+   "name": "Donnet Zamudio",
+   "pos": "P",
+   "line": "Single game only, Dec 13 vs Tecuala: winning pitcher (1 W). No season stats published.",
    "url": "https://www.instagram.com/jaibosdesayulita/p/Dg6ce65ObpE/"
   }
  ],
@@ -230,52 +230,52 @@
  "season_from": "2026-09-01",
  "news": [
   {
+   "date": "2026-12-19",
+   "team": "Jaibos de Sayulita",
+   "headline": "The league suspended Sunday Dec 20 games across Nayarit for weather, and the Jaibos said the series will be replayed the following week with dates to come.",
+   "url": "https://www.instagram.com/jaibosdesayulita/p/DhJuZaOPQxz/"
+  },
+  {
    "date": "2026-12-18",
-   "team": "LINABE",
-   "headline": "The league suspended all of Series 6 (Dec 18-20) because of forecast heavy rain, with the makeup date still to be confirmed.",
+   "team": "League",
+   "headline": "Serie 6 was suspended over forecast rain, with the league and team delegates agreeing to reschedule on a date still to be confirmed.",
    "url": "https://ntv.com.mx/2026/12/18/se-suspende-la-serie-6-de-la-liga-nayarita-de-beisbol/"
   },
   {
    "date": "2026-12-17",
    "team": "Jaibos de Sayulita",
-   "headline": "Andy Vásquez was named LINABE Batter of the Week and Sergio Zamudio Pitcher of the Week for Series 5.",
-   "url": "https://www.instagram.com/linabe.oficial/p/DhEp6oxoBz_/"
+   "headline": "The club organized a fan bus to the Dec 18 game in Tepic, with proceeds going to its Jaibitos Jr. youth program.",
+   "url": "https://www.instagram.com/jaibosdesayulita/p/DhD7hmtRp0P/"
   },
   {
    "date": "2026-12-16",
    "team": "Jaibos de Sayulita",
-   "headline": "After Series 5 the Jaibos sit sixth at 4 wins and 6 losses, inside the playoff zone.",
+   "headline": "After Serie 5 the Jaibos sit sixth with 4 wins and 6 losses, inside the playoff zone.",
    "url": "https://www.instagram.com/jaibosdesayulita/p/DhBSzNjBXus/"
   },
   {
-   "date": "2026-12-14",
-   "team": "LINABE",
-   "headline": "The league published standings as of Dec 13 after Series 5 and said the regular season had reached its midpoint.",
-   "url": "https://www.instagram.com/linabe.oficial/p/Dg8-MLZCbPd/"
+   "date": "2026-12-13",
+   "team": "Jaibos de Sayulita",
+   "headline": "The Jaibos beat Camaroneros de Tecuala 11-3 at home to tie their series, with two home runs from Andy Vásquez.",
+   "url": "https://www.instagram.com/jaibosdesayulita/p/Dg6ce65ObpE/"
+  },
+  {
+   "date": "2026-12-10",
+   "team": "League",
+   "headline": "Serie 5 was set for Dec 12 and 13, with Tepic leading the standings and Delfines de Puerto Vallarta in fourth.",
+   "url": "https://tribunadelabahia.com.mx/puerto-vallarta-delfines-vallarta-enfrentaran-coqueros-tuxpan-serie-5-linabe/"
   },
   {
    "date": "2026-11-18",
    "team": "Jaibos de Sayulita",
-   "headline": "Delfines de Puerto Vallarta swept the defending champion Jaibos 6-3 and 10-4 in the opening series.",
+   "headline": "Delfines de Puerto Vallarta swept the defending champion Jaibos 6-3 and 10-4 on opening weekend.",
    "url": "https://tribunadelabahia.com.mx/puerto-vallarta-delfines-victoria-serie-linabe/"
   },
   {
    "date": "2026-11-17",
-   "team": "LINABE",
-   "headline": "Puerto Vallarta and Compostela opened 2-0 while Sayulita and Santiago started 0-2, with Ocelotes on a bye in Series 1.",
+   "team": "League",
+   "headline": "After Serie 1, Puerto Vallarta and Compostela led at 2-0 while Sayulita and Santiago were 0-2 and Ocelotes had the bye.",
    "url": "https://ntv.com.mx/2026/11/17/puerto-vallarta-y-compostela-arrancan-con-dos-triunfos-en-la-liga-nayarita-de-beisbol/"
-  },
-  {
-   "date": "2026-11-16",
-   "team": "Jaibos de Sayulita",
-   "headline": "Mayor Héctor Santana attended the league start at Estadio Manuel Rodríguez Sánchez and backed the Jaibos to chase a second straight title.",
-   "url": "https://www.bahiadebanderas.gob.mx/hector-santana-acompana-el-arranque-de-la-liga-de-beisbol-2026-2027/"
-  },
-  {
-   "date": "2026-11-13",
-   "team": "LINABE",
-   "headline": "The league presented the 2026-27 season in Tepic with nine teams, including the defending champion Jaibos de Sayulita.",
-   "url": "https://ntv.com.mx/2026/11/13/presentan-nueva-temporadade-la-liga-nayarita-de-beisbol-german-jimenez-camarena-para-la-temporada-2026-2027/"
   }
  ],
  "opponents": {
