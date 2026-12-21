@@ -17,3 +17,4 @@ Start wide, then prune. After 6 to 8 issues, channels that keep earning "Useful"
 | 2026-11-17 | Rugged Athlete | How I Build 6-Month Off-Season PT Plans for Wildland Firefighters |
 | 2026-11-17 | Conservation Biology Institute | Fire Investigations and Forensics 101 |
 | 2026-11-17 | International Fire & Safety Journal | Wildfire Season. What's your plan? |
+| 2026-12-21 | (none) | YouTube search unreachable from this run; section dropped |
