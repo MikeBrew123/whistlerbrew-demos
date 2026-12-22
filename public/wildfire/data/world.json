@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T17:01:31.414Z",
+  "updated_at": "2026-12-22T23:01:33.483Z",
   "fires": [
     {
       "country": "Belgium",
@@ -201,22 +201,7 @@
     }
   ],
   "last_report": {
-    "items_in": {
-      "canada": 0,
-      "world": 0
-    },
-    "items_out": {
-      "canada": 0,
-      "world_fires": 28
-    },
-    "deduped": 0,
-    "rerouted": 0,
-    "notes": [
-      "No new articles provided in input",
-      "All 28 existing world fires preserved as Active status",
-      "No fires eligible for removal (contained >60 days ago)",
-      "No deduplication required",
-      "All image fields preserved in output"
-    ]
+    "error": "Claude parse failed",
+    "raw": "```json\n{\n  \"canada_news\": [\n    {\n      \"title\": \"Makeshift shelters deemed to be 'buildings' in city encampment dismantling operations\",\n      \"url\": \"https://globalnews.ca/news/12203252/makeshift-s"
   }
 }
