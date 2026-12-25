@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T23:01:25.837Z",
+  "updated_at": "2026-12-25T11:01:26.016Z",
   "fires": [
     {
       "country": "Belgium",
@@ -201,7 +201,22 @@
     }
   ],
   "last_report": {
-    "error": "Claude parse failed",
-    "raw": "```json\n{\n  \"canada_news\": [],\n  \"world_fires\": [\n    {\n      \"country\": \"Belgium\",\n      \"name\": \"Belgian Nature Reserve Wildfire\",\n      \"status\": \"Active\",\n      \"summary\": \"Wildfire tearing throug"
+    "items_in": {
+      "canada": 0,
+      "world": 0
+    },
+    "items_out": {
+      "canada": 0,
+      "world_fires": 28
+    },
+    "deduped": 0,
+    "rerouted": 0,
+    "notes": [
+      "No new canada_news or world articles provided - processing existing_fires only",
+      "All 28 existing_fires preserved as Active status",
+      "No fires dropped as none exceeded 60 days contained",
+      "All image fields preserved in output",
+      "No deduplication required - no duplicate entries in existing data"
+    ]
   }
 }
