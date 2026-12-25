@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-24T07:02-07:00",
+ "updated": "2026-12-25T07:01-07:00",
  "season": {
   "label": "2026-27 season",
   "status": "Season on 🔥",
-  "note": "The 2026-27 season was presented on 2026-11-13 with nine teams. Jaibos are the defending champions and were 4-6, in 6th place, after Series 5. No source gave an official opening date, so season_start is the date of the first reported game. I found results for only 3 of their 10 games."
+  "note": "Series 1 was played Nov 14-15, 2026 with nine teams; Jaibos are the defending 2025-26 champions and stood 6th at 4-6 after Series 5, with Series 6 suspended for rain and not yet rescheduled."
  },
  "manager": "César López Andrade",
  "games": [
@@ -20,13 +20,13 @@
   },
   {
    "date": "2026-11-14",
-   "time": "18:00",
+   "time": null,
    "opponent": "Delfines de Puerto Vallarta",
    "home": false,
-   "venue": "Unidad Deportiva Agustín Flores Contreras, Puerto Vallarta",
-   "round": "Serie 1, Juego 1",
+   "venue": "Puerto Vallarta (stadium not named)",
+   "round": "Regular season, Serie 1",
    "result": "L 3-6",
-   "note": "The headline says 6-3, but the body of the 11-15 report says 5-3. Time is from the 11-14 preview at https://tribunadelabahia.com.mx/delfines-puerto-vallarta-jaibos-sayulita-serie/",
+   "note": "Season opener.",
    "url": "https://tribunadelabahia.com.mx/puerto-vallarta-delfines-victoria-serie-linabe/"
   },
   {
@@ -34,58 +34,87 @@
    "time": null,
    "opponent": "Delfines de Puerto Vallarta",
    "home": true,
-   "venue": "Sayulita (stadium not named in the report)",
-   "round": "Serie 1, Juego 2",
+   "venue": "Sayulita (stadium not named in article)",
+   "round": "Regular season, Serie 1",
    "result": "L 4-10",
-   "note": "Delfines swept the opening series.",
-   "url": "https://tribunadelabahia.com.mx/puerto-vallarta-delfines-victoria-serie-linabe/"
+   "note": "Delfines swept the series; same scores reported by NTV.",
+   "url": "https://ntv.com.mx/2026/11/17/puerto-vallarta-y-compostela-arrancan-con-dos-triunfos-en-la-liga-nayarita-de-beisbol/"
   },
   {
    "date": "2026-12-13",
    "time": null,
    "opponent": "Camaroneros de Tecuala",
    "home": true,
-   "venue": "Estadio Manuel Rodríguez Sánchez, Sayulita",
-   "round": "Serie 5",
+   "venue": "Estadio Manuel Rodríguez Sánchez",
+   "round": "Regular season",
    "result": "W 11-3",
-   "note": "The win evened the series. Winning pitcher Donnet Zamudio. Final score confirmed by the team reel https://www.instagram.com/jaibosdesayulita/reel/Dg56x7-h6OO/",
+   "note": "Date is the post date; the game date is not stated. The win tied the series, so Jaibos lost the other game (score not published). WP Donnet Zamudio; 2 HR Andy Vásquez; HR Samuel A. Hernández.",
    "url": "https://www.instagram.com/jaibosdesayulita/p/Dg6ce65ObpE/"
   },
   {
    "date": "2026-12-18",
    "time": "17:00",
-   "opponent": "Ocelotes UAN",
+   "opponent": "Ocelotes de Tepic",
    "home": false,
-   "venue": "Tepic",
-   "round": "Serie 6",
+   "venue": "Tepic (stadium not named)",
+   "round": "Regular season",
    "result": null,
-   "note": "Game time is 5:00 PM Tepic time (6:00 PM Bahía de Banderas). The league suspended Series 6 for rain on 12-18, so this game was probably postponed. See https://ntv.com.mx/2026/12/18/se-suspende-la-serie-6-de-la-liga-nayarita-de-beisbol/",
+   "note": "5:00 PM Tepic time, 6:00 PM Bahía de Banderas time. No result was posted, and the league suspended Series 6 that weekend for rain.",
    "url": "https://www.instagram.com/jaibosdesayulita/p/DhD7hmtRp0P/"
   },
   {
    "date": "2026-12-20",
    "time": "13:00",
-   "opponent": "Ocelotes UAN",
+   "opponent": "Ocelotes de la UAN",
    "home": true,
-   "venue": "Estadio Manuel Rodríguez Sánchez, Sayulita",
-   "round": "Serie 6",
+   "venue": "Estadio Manuel Rodríguez Sánchez",
+   "round": "Regular season, Serie 6",
    "result": null,
-   "note": "Suspended for weather. New date to be announced. See https://www.instagram.com/jaibosdesayulita/p/DhJuZaOPQxz/",
-   "url": "https://www.instagram.com/jaibosdesayulita/p/DhCGqxXBzMX/"
+   "note": "Postponed for weather; new date not published.",
+   "url": "https://www.instagram.com/jaibosdesayulita/p/DhJuZaOPQxz/"
   },
   {
    "date": "2026-12-27",
    "time": "13:00",
    "opponent": "Pureros de Compostela",
    "home": true,
-   "venue": "Estadio Manuel Rodríguez Sánchez, Sayulita",
-   "round": "",
+   "venue": "Estadio Manuel Rodríguez Sánchez",
+   "round": "Regular season",
    "result": null,
-   "note": "Scheduled. The team calls it a return home.",
+   "note": "Upcoming home game.",
    "url": "https://www.instagram.com/jaibosdesayulita/p/DhT_OYaB9X0/"
   }
  ],
- "roster": [],
+ "roster": [
+  {
+   "name": "Donnet Zamudio",
+   "pos": "P",
+   "from": "",
+   "number": "",
+   "url": "https://www.instagram.com/jaibosdesayulita/p/Dg6ce65ObpE/"
+  },
+  {
+   "name": "Andy Vásquez",
+   "pos": "",
+   "from": "",
+   "number": "",
+   "url": "https://www.instagram.com/jaibosdesayulita/p/Dg6ce65ObpE/"
+  },
+  {
+   "name": "Samuel A. Hernández",
+   "pos": "",
+   "from": "",
+   "number": "",
+   "url": "https://www.instagram.com/jaibosdesayulita/p/Dg6ce65ObpE/"
+  },
+  {
+   "name": "Jesús García",
+   "pos": "",
+   "from": "",
+   "number": "",
+   "url": "https://www.instagram.com/jaibosdesayulita/p/DhVcy4xBNFO/"
+  }
+ ],
  "standouts": [
   {
    "name": "Samuel Zamudio",
@@ -141,19 +170,19 @@
   {
    "name": "Donnet Zamudio",
    "pos": "P",
-   "line": "Winning pitcher, W 11-3 vs Tecuala on (single game)",
+   "line": "Winning pitcher, 11-3 win over Tecuala (single game; no season stats published)",
    "url": "https://www.instagram.com/jaibosdesayulita/p/Dg6ce65ObpE/"
   },
   {
    "name": "Andy Vásquez",
    "pos": "",
-   "line": "2 HR vs Tecuala on (single game)",
+   "line": "2 HR in the 11-3 win over Tecuala (single game)",
    "url": "https://www.instagram.com/jaibosdesayulita/p/Dg6ce65ObpE/"
   },
   {
-   "name": "Samuel Hernández",
+   "name": "Samuel A. Hernández",
    "pos": "",
-   "line": "1 HR vs Tecuala on (single game; the caption reads 'Samuel a Hernández')",
+   "line": "1 HR in the 11-3 win over Tecuala (single game)",
    "url": "https://www.instagram.com/jaibosdesayulita/p/Dg6ce65ObpE/"
   }
  ],
@@ -219,45 +248,39 @@
  "season_from": "2026-09-01",
  "news": [
   {
-   "date": "2026-12-23",
-   "team": "Jaibos de Sayulita",
-   "headline": "The Jaibos announced their next game, at home against Pureros de Compostela on at 1:00 PM.",
-   "url": "https://www.instagram.com/jaibosdesayulita/p/DhT_OYaB9X0/"
+   "date": "2026-12-18",
+   "team": "LINABE",
+   "headline": "The league suspended Series 6 because of heavy rain forecasts and will reschedule it on a date still to be confirmed.",
+   "url": "https://ntv.com.mx/2026/12/18/se-suspende-la-serie-6-de-la-liga-nayarita-de-beisbol/"
   },
   {
    "date": "2026-12-18",
-   "team": "LINABE",
-   "headline": "The league suspended all of Series 6 because of rain from an atmospheric river, and the new dates are still to be confirmed.",
-   "url": "https://ntv.com.mx/2026/12/18/se-suspende-la-serie-6-de-la-liga-nayarita-de-beisbol/"
+   "team": "Jaibos de Sayulita",
+   "headline": "The Jaibos posted an official notice rescheduling Series 6, with the new dates shown only in an image.",
+   "url": "https://www.instagram.com/jaibosdesayulita/p/DhGT2uVuPAi/"
   },
   {
    "date": "2026-12-17",
    "team": "Jaibos de Sayulita",
-   "headline": "The team ran a fan bus to the Tepic game against Ocelotes, with proceeds going to the Jaibitos Jr. youth program.",
+   "headline": "The club ran a fan bus, the Jaibito Móvil, to the road game in Tepic, with profits going to the Jaibitos Jr. youth program.",
    "url": "https://www.instagram.com/jaibosdesayulita/p/DhD7hmtRp0P/"
   },
   {
    "date": "2026-12-16",
    "team": "Jaibos de Sayulita",
-   "headline": "After Series 5 the Jaibos are 4-6 and in 6th place, inside the playoff spots.",
+   "headline": "After Series 5 the Jaibos were 4-6, in 6th place and inside the playoff zone.",
    "url": "https://www.instagram.com/jaibosdesayulita/p/DhBSzNjBXus/"
   },
   {
    "date": "2026-11-18",
    "team": "Jaibos de Sayulita",
-   "headline": "Delfines de Puerto Vallarta swept the defending champion Jaibos in the opening series, 6-3 and 10-4.",
+   "headline": "Delfines de Puerto Vallarta swept the defending champion Jaibos in the opening series, renewing last season's finals rivalry.",
    "url": "https://tribunadelabahia.com.mx/puerto-vallarta-delfines-victoria-serie-linabe/"
-  },
-  {
-   "date": "2026-11-16",
-   "team": "Jaibos de Sayulita",
-   "headline": "Bahía de Banderas mayor Héctor Santana attended the season opener at Estadio Manuel Rodríguez Sánchez and backed the Jaibos' run at a second straight title.",
-   "url": "https://www.bahiadebanderas.gob.mx/hector-santana-acompana-el-arranque-de-la-liga-de-beisbol-2026-2027/"
   },
   {
    "date": "2026-11-13",
    "team": "LINABE",
-   "headline": "The league presented its 2026-27 season with nine teams, including Jaibos de Sayulita, and handed out uniforms.",
+   "headline": "The league presented its 2026-27 season in Tepic with nine teams, including Jaibos de Sayulita, and president Conrado Lizárraga.",
    "url": "https://ntv.com.mx/2026/11/13/presentan-nueva-temporadade-la-liga-nayarita-de-beisbol-german-jimenez-camarena-para-la-temporada-2026-2027/"
   },
   {
@@ -265,6 +288,12 @@
    "team": "Jaibos de Sayulita",
    "headline": "Jaibos player Aram Samuel Castellón was named to Mexico's Under-18 team for the Pan American Championship in Santo Domingo, Oct 22 to 29.",
    "url": "https://consentidocomun.mx/jairo-de-sayulita-representara-a-mexico-en-el-panamericano-de-beisbol-sub-18r/"
+  },
+  {
+   "date": "2026-10-08",
+   "team": "Delfines de Puerto Vallarta",
+   "headline": "Delfines manager Osiris García blamed last season's lost final on baseball fights, after his club split two preseason games with LMP side Charros de Jalisco.",
+   "url": "https://noticiasal.com.mx/index.php/2026/10/08/delfines-de-vallarta-muestran-nivel-de-liga-mexicana-y-serie-del-pacifico/"
   }
  ],
  "opponents": {
