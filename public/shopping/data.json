@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T07:05-07:00",
+ "updated": "2026-12-26T07:05-07:00",
  "bubbly": {
   "item": "Bubly",
   "unit": "/can",
@@ -121,6 +121,14 @@
       "store": "FreshSt",
       "per": 38.99,
       "name": "AAA Certified Angus Beef Rib Eye Steak"
+     },
+     "south": {
+      "town": "Squamish",
+      "store": "Save-On-Foods",
+      "name": "Rib Eye Steak",
+      "per": 19.99,
+      "price": "$19.99 lb",
+      "pct": 49
      }
     },
     {
@@ -258,7 +266,7 @@
        "sale": true,
        "until": "Dec 28",
        "reg": null,
-       "img": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NjQ2MzA3LzZiYmY3OGUwLWYzM2YtMTFmMS1hYjRhLTQ2ODczYTM4NzkxMi94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTmpRMk16QTNMelppWW1ZM09HVXdMV1l6TTJZdE1URm1NUzFoWWpSaExUUTJPRGN6WVRNNE56a3hNaTk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODgwNjU1MX19fV19&Signature=FTz~U~7U-VufL96boQ8l1G9L3ESRsruXfuslZaKIoOl9lfTBygFTR9UR8m3ZWh3ju6mZLz5RXx5Lev8zLNxMYikhEFdjk~kYO6ftzj18j0hreKcSGRkcbzybIj2dHt0gsYWiZVrB77ZhdvwIWJvaVeC2Dj4YM18DZd0ze8-hRUbYkdcMVoxMY2MyJsCsUfWA--fFPwipeo3Or6wBvoLZl~5HBm0xgnjJVeUB4BbRsnQ9TCtM83~tEAyNxZ7XttLX91FzUW5svi92Asea-ObNXhk9QH9lbrKJK8zSVJvPV0xtMFo~k2jwwlJ2EbNps6HSdZT6ZtKR4lB7Cciwq6tgSw__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+       "img": "https://f.wishabi.net/page_items/442975952/1796801730/extra_large.jpg"
       }
      ],
      "everyday": {
@@ -290,7 +298,7 @@
        "sale": true,
        "until": "Jan 1",
        "reg": null,
-       "img": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NzA0MzA1Lzk2MzQxOTI4LWZhY2UtMTFmMS05Yjg0LTgyYzIzNzZlODE1Ny94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTnpBME16QTFMemsyTXpReE9USTRMV1poWTJVdE1URm1NUzA1WWpnMExUZ3lZekl6TnpabE9ERTFOeTk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODgwODc3NX19fV19&Signature=hZTfio0NOGlUihtEril~tD9E0Z1ao~hKMHbFbDwetFtQKgYQC5jASw3w1zOh~1WnwA39hz5chH7XPtJzC5zmB2DUz26nxuUbxklcbn-ygDpAtJgNqcKQ52DkU964Sn--UrJb2A9hMXMd-hge4rhrKIvK6leNnJYVsin~lwymOpA5zWINiYost1bx0pU7R6763~eliEBkKOedH7KcD7RPKeoX5OMbfK2aRATZE98CVK~h3kRjGUsIws~8DlXQne8M6-AkdCQKPevD1jDGAWtiywWcwvlGssXBZvz09KRyQt5gryTUd-dMWdmZjm7ynjLdOcdigYX76p150zCLRTD-AA__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+       "img": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NzA0MzA1Lzk2MzQxOTI4LWZhY2UtMTFmMS05Yjg0LTgyYzIzNzZlODE1Ny94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTnpBME16QTFMemsyTXpReE9USTRMV1poWTJVdE1URm1NUzA1WWpnMExUZ3lZekl6TnpabE9ERTFOeTk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODg5MzM4M319fV19&Signature=DForouhtkpC4qh6lvhQiy~qs5DhkaI0IFhI5owMEKhWOUP2RX3MuGJWFKyj3ZFdjRTrxIXx5bFQOewkRkreC8Hn5f4A5p9pFI5Srp9SrEVnQzbXkp-lwwRliyRFWg4DUKNaqa~QDe0BK-TPdB9pIHCjvhsV5HHoR3FojqmPjsyupPLEGbAKMaTVGIU-MeBsJNsA8UxOzsbhkH~1LJx6eZ~fq16hI9ogT5thYeA4iE2rOrTlyeRHk2cA7-h6~T1WsROmDjd57ME7iq1xv~a3hEu4IaWPI4a5GnjT3ajMRy4x3wboOBDZibRw~SiZGCdgzfC84mL9oU3cV3zWVzKxUEg__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
       },
       {
        "store": "FreshSt",
@@ -337,7 +345,7 @@
        "sale": true,
        "until": "Jan 1",
        "reg": null,
-       "img": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NzA0MzA1Lzk2ZjYxMDMyLWZhY2UtMTFmMS05Yjg0LTgyYzIzNzZlODE1Ny94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTnpBME16QTFMemsyWmpZeE1ETXlMV1poWTJVdE1URm1NUzA1WWpnMExUZ3lZekl6TnpabE9ERTFOeTk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODgxMjI4Nn19fV19&Signature=bTqkXPjlv1lPDxddiAPMYV5NivVmGB9oYCgfZO5qOqQ-nS5W1i3o3qNQY1C8ywwReBNAvf-ImpnszkRofKYKG7KhF0HVWAwdyvxX7TPJ5fdyeaGto9lccmVa~kpL7WmMDuIG~eF2p~tZcMEsca~VF7oiiJaxsHhtFB7JiwvuAyauJUSDQ69Suyu8iD-a4ER-Sr0T1zxSSfYLNQ2ReRW~zk-x7LV7J1hSDOW7JNo7QYsBK2wg~69dMOQmyETtlw49THhXdfEmyG7~MEBA7xvYNfyBKG7YIlzgnZNvwVV~uJMS1Kgl8Qx6dom8TMcmsJ2xPC3TRRjGiW7SKfdsV~GcFw__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+       "img": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NzA0MzA1Lzk2ZjYxMDMyLWZhY2UtMTFmMS05Yjg0LTgyYzIzNzZlODE1Ny94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTnpBME16QTFMemsyWmpZeE1ETXlMV1poWTJVdE1URm1NUzA1WWpnMExUZ3lZekl6TnpabE9ERTFOeTk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODg5ODcwNX19fV19&Signature=sGHFoUJMVEMI7b6fkiZXgiXx78kkTclkHB2YGn4Syu5B6nfhCZD2UmZfWgk2FMQcoucoJ4SRSE2daCbXRCtkPPtUyHoDo~hIXzERoSmZ9UMSaXywM2z7K60kat7LcmWouuli0Sz4q79ba3aYjA0NFLySYMCeGv~HdB5xYVKqb~DEoDJ3eRo0NxNEZpEBCddnzQFkHUBLQyxZEzuv1j-94ZDVsOXK3tJ3zmH4TRwzQDmcxLKXES45t2GnpG-ypTVj9POfsMHKrwyVWR8asMBdu9rRWSgp9ZC2Z~24EpA6vn5mbQa7jI3yPgjEBGWpc-LPImBfE5pHA10yiPACCgmPLQ__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
       },
       {
        "store": "FreshSt",
@@ -382,7 +390,7 @@
        "sale": true,
        "until": "Jan 1",
        "reg": null,
-       "img": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NzA0MzA4Lzk2OGQ0ZTFjLWZhY2UtMTFmMS04OWMwLWNlYzIzMDFkZTc4YS94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTnpBME16QTRMemsyT0dRMFpURmpMV1poWTJVdE1URm1NUzA0T1dNd0xXTmxZekl6TURGa1pUYzRZUzk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODgwNzI2Nn19fV19&Signature=ihNcCBoe1cODPM~G4k7ifJDOFFND8BN3juJszou54h0fTNXvY6mXO-eOSzrB6FIA7KolSO4IK66zebOXapuTww8wEXsopprvj3YoTEx9eLf22~FlhLnEBChYMHGoRcBP7xWwj3NyKk7xKcGFrbrW5cKFVqrauvSo42Ca5XR~i0YDCTe4Izulw0ClvQMDrNT52bX-0DdYYyrwhTRGeOroBkOw8CPUImDzHoeWzIli0UlnyCWWPqhvPKZocpmMjRQnN-PEEB~grK3SAZnIwG9IW4xNVL--ETz-ClKXz4wGVUSKaHXLnPCJgdDThrxG9oVDGluZLtV64e9IIvTWummZ0w__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+       "img": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NzA0MzA4Lzk2OGQ0ZTFjLWZhY2UtMTFmMS04OWMwLWNlYzIzMDFkZTc4YS94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTnpBME16QTRMemsyT0dRMFpURmpMV1poWTJVdE1URm1NUzA0T1dNd0xXTmxZekl6TURGa1pUYzRZUzk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODg5ODQ1OH19fV19&Signature=HagvLMcnHaHxEG07MnR1c6c9M0RUJraAcGjdfq9-LvKE4E5kZNfSh4-cbFkgRq83eemU8-xxt0U6VmDYdk054X7SL~VADur8xkFeAudErnExdnEjbj2PX-drdeMixZWh60IGk13RtTaF3K1~kItTEtNluZo6gzegn5x0pG~2kuv1U54FeySah4srPMr~zYmaNIYsxwjX1hM4-XGkw2XPEyN9Nk7SexuDQJxfC6o9BlofYxlidGo0i7CvdF64POZpxvshO2jZ5Yysy5DxdxfTKwvgvoqzcq8wB9pbAO7MZ1qpAtb6evd-hAfn4jQGl-2FYRRBEFJlouDGSpjIjf7xmw__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
       }
      ],
      "everyday": {
@@ -464,7 +472,7 @@
        "sale": true,
        "until": "Jan 1",
        "reg": null,
-       "img": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NzA0MzA1Lzk2NWU2ZTQ0LWZhY2UtMTFmMS05Yjg0LTgyYzIzNzZlODE1Ny94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTnpBME16QTFMemsyTldVMlpUUTBMV1poWTJVdE1URm1NUzA1WWpnMExUZ3lZekl6TnpabE9ERTFOeTk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODgxMjMwNH19fV19&Signature=bsOCOvrj9HjpqOKd-pW9v9xziviJN7tPSYhnPVMhwN4~zIXAU~DyYcM2~9KL4wqUTRvedAlhbfV94LnbQMV9WNgj-XWYhjJ9Fv5DTOI3Dkk2wZ~yuuF9YCJAvxW5Sq21rKv4B5erj96Ply9cFAfD4EGsQaNGX46Q-~FgebHIofkhZ9Js~oe5po1bmZKFrhnNLs0FGV1Sfy9eprQd7sizwaPGbe3ZP6kkm006UyHgZtW0nFetmoedIrYmhTwuQhyvW3tErLNhcUchwgYEbEcDq738ntF1gb8arZOjG2OL1nPXvDSrfLu2l~As990Zj4VQE2btc0K2CRwWb-UvpBkZMQ__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+       "img": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NzA0MzA1Lzk2NWU2ZTQ0LWZhY2UtMTFmMS05Yjg0LTgyYzIzNzZlODE1Ny94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTnpBME16QTFMemsyTldVMlpUUTBMV1poWTJVdE1URm1NUzA1WWpnMExUZ3lZekl6TnpabE9ERTFOeTk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODg5ODcxMH19fV19&Signature=e1dU6trQLILhvyLdPEQMwXvSXD-Md4GiNq~5iUFg9-7psWUM0NlMUVzJAWVqJldQL~biSB~1h9cPKQ2oDirp8WX6rHNIc5WGPEdjmO8pdKBd-cdoCeOCyK3t7MVq07ueFBpUhsi9mWmkxZdc7q1VsNDyUBsvMTAZi58rqy~QpKi-aBIyf8oJAOK0a1n9Fz52BLr94JZC~0Hs6DM6TdkT4upSkfDyr5CQYs1CEZ7Wk~VBiT3SkxiTSOufkxIfgG14hZM-WxJx77IA2-cWl4Eg31crm9ecBgxClvxjJDQMoZIt9kXbXFoLMlyVFYPi1jHGbjZhPMSOSCokefFCNbJHaA__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
       }
      ],
      "everyday": {
@@ -514,7 +522,7 @@
        "sale": true,
        "until": "Jan 1",
        "reg": null,
-       "img": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NzA0MzA1Lzk3MTQ0ZTZjLWZhY2UtMTFmMS05Yjg0LTgyYzIzNzZlODE1Ny94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTnpBME16QTFMemszTVRRMFpUWmpMV1poWTJVdE1URm1NUzA1WWpnMExUZ3lZekl6TnpabE9ERTFOeTk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODgxMDI3NH19fV19&Signature=Oepa3xT3-93icx81N8w4JnxYglLGB~0ALJB9W2IENagx0~~g7pCGKSdS5PyDHITemwV48qIGSKnJcstERGsYlum9OOw-TOGxb3Zj-1an364tCTDl4TLxjONeiUczNkFSA5NAH1cG~3NlR1KkPygpnDC3g3X1cIwLRh3Qm1X9Um~JfzSrztFczgGCxTIGZdQr5DW~2-87sWbXWPw4910ZCPlTuxe816m5apCbf8mzDixpBj7be3leSqcElNnbx1nZstQyGxs9tBPHYEc0fJ~WGFBYl-166yW9l7pnV-l1vQcdxou2iAY5ReaRl1M9Vc9c905H6IGKftO2cT2hKypKfw__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+       "img": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NzA0MzA1Lzk3MTQ0ZTZjLWZhY2UtMTFmMS05Yjg0LTgyYzIzNzZlODE1Ny94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTnpBME16QTFMemszTVRRMFpUWmpMV1poWTJVdE1URm1NUzA1WWpnMExUZ3lZekl6TnpabE9ERTFOeTk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODg5ODcxMX19fV19&Signature=PB9uKqg0vyxP6li5x~Fxs-1UD59qVBtnHcBBu01WvcjcJF5bcCslTJKrS7mZ61TpTdHxGp2nsMN~DHHLoR7BrYLVipNcZtLrjDVcw9U89Uh02eI2mRfWW1hwJRBfthFY0cQL-k~JYOKOgQbl-N~ugE2AjcR2XPCrxKBvMPOOBdaoyZGsjzugu64vpGDKIjUIqaV2xd7WNiTHcElN6EPEOh7BEyPbkDwjExUKttOk6MbFUNXf1CnWUwbpAxnTcM6LXfNGFlVjoUjVpqlYOD17wNJUzRIv6TtgsaxQyv2JaOzaBUdiPNc8F6TqUo6xETKOuzXnFz~bBysYm-WqWjVLSA__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
       },
       {
        "store": "FreshSt",
@@ -600,7 +608,7 @@
        "sale": true,
        "until": "Dec 30",
        "reg": null,
-       "img": "https://f.wishabi.net/page_items/444250307/1797634608/extra_large.jpg"
+       "img": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NzA3MTc2LzljNGY2YTU4LWZiMjYtMTFmMS1iNmVhLWM2Yzc3NzMzNjI4Ny94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTnpBM01UYzJMemxqTkdZMllUVTRMV1ppTWpZdE1URm1NUzFpTm1WaExXTTJZemMzTnpNek5qSTROeTk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODg5Njc3MH19fV19&Signature=jaDt4x7VrxPjqUTvDX9gfoWm7K38fkIkJCJ6lG-1FvehGUG5B4SGU3npEHn4F2El~-W9jDwK8~tz946kgVvWQwptEo6yyVA5847ikektAK5idtL1ZFhsGSCzjdqGclY8gWHxz21PDnUxTbP-DBcauzP1uXSuG~UQRGJ9OkKS1kkr8EUUbVzNpNwu7wj6Uz56QlRtVm2S6MsIyI02W9cw4yMUqvilGZdndzLESk3mvStxuL0HglYsVJ-J96-UL6sKruiJP4egcquflWRsI4339CcbU~JlsH7ZadgUO9tHyLIr12RXYU9MFkTc7OZOX2RZsLVSTgR7kL1chpiA~VwBeA__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
       },
       {
        "store": "Shoppers",
@@ -610,13 +618,13 @@
        "sale": true,
        "until": "Dec 31",
        "reg": null,
-       "img": "https://f.wishabi.net/page_items/442980050/1796801749/extra_large.jpg"
+       "img": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NjQ2MzU3Lzc2ODg3MTE0LWYzM2YtMTFmMS05MzRmLTBlYzk2MzUxZTdiNC94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTmpRMk16VTNMemMyT0RnM01URTBMV1l6TTJZdE1URm1NUzA1TXpSbUxUQmxZemsyTXpVeFpUZGlOQzk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODg5ODA0N319fV19&Signature=ijqauPTXGQeMcF92zpyEjTQrlJoGc-fl6B6Qtqr9gZfHOvyICFYAfzAxuijxCvLZu5JZe2VEdme5gGJgGGQjLrR3Lx5IepSqOeP75bSLSLPbUVc4SN7gzl6dGSGPsbM1HwMukb3oWarlSe4vhtBpAI8MMNK99FIMBO53Csw4SJ0AS80vFewlX-kXmF54e1vkDV-8v-vZEYl~PGJ7ZIrhB6VY8aeF3phqMEwbXmsHORxMqnmFzS6qRf3czpgSrZGOONJb4odTLrkW~HTLaHkjlg4MWiCSH2UuObP6zXiXWdY4wiYrSLeAFbEuRSg7CfKRd0lAmvHFl82eu15qnEg8WA__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
       }
      ],
      "everyday": {
       "store": "FreshSt",
-      "per": 10.57,
-      "name": "Freybe Sausages - Bavarian Smokies 450g"
+      "per": 9.97,
+      "name": "Harvest - Garlic Coil Sausage 500g"
      },
      "pct_cheaper": 20,
      "next_store": "Independent",
@@ -641,7 +649,7 @@
        "sale": true,
        "until": "Jan 1",
        "reg": null,
-       "img": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NzA0MzA1Lzk3ZTA2OTAyLWZhY2UtMTFmMS05Yjg0LTgyYzIzNzZlODE1Ny94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTnpBME16QTFMemszWlRBMk9UQXlMV1poWTJVdE1URm1NUzA1WWpnMExUZ3lZekl6TnpabE9ERTFOeTk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODgwNjg3N319fV19&Signature=Xxjtn3alZFjXJ5sAg2n-WIuKIP6YCH-tJZbuD~f4EQB9iweHkhzn28lVJDe3P59mGCGJSfXmFHDgOxezBM~hYv50Km~4ikmrvruCkVq8RBnIF42nfXf3MtjZWAlqa0tutkqemV5xO0CZxSkm1PG7ummhIMp4-4uYNd36~Gb3-4wm7gZp-qtOQaSL4y6UGvLr1A~IZZbI9yrGmXhGU3R3zySoIIlftaKxV7a2UI3c0vtVqnRtttMFplc2ZQvyHTtKCTaDjAVEoIgeGiPjr7UrYDaKQgg8g5c1gsDoGgfoMK7t~n46RNk0GaMriSPF4kLInGH4PF4ZuOms95qETLMxgw__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+       "img": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NzA0MzA1Lzk3ZTA2OTAyLWZhY2UtMTFmMS05Yjg0LTgyYzIzNzZlODE1Ny94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTnpBME16QTFMemszWlRBMk9UQXlMV1poWTJVdE1URm1NUzA1WWpnMExUZ3lZekl6TnpabE9ERTFOeTk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODg5ODcxM319fV19&Signature=JfC4hle6xI7afA7LK7IyJvwbURF4Ao5X1ubnmS0ceN4BhuSGw-tJh2PaCYyJiR-KivktBB5x7inLQloq101kbMs51n-Aqfs7xtOywZhvqCNm03Y0KFJeIu1We0vZD9UmrOOtKHVmy5SOAp0qmWgu9Dt1durjMuhEAqu1U60GFTOty7Keu4yEGnggkDoZ-gTDuKBKeKuzwS6PgbVWkC1LzgawGAptgHUSKATH~f3XPE~9Jy6On8S-6K08Oris~kKSH33GKor3GQ36WeidLEiUhwq-Gk9m8fo-kd2Ra~ekYEIMYS4OJBT-XeIdGYM8YE0mI4LfMYh35F9J4h7Lau1AgQ__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
       },
       {
        "store": "FreshSt",
@@ -762,7 +770,7 @@
        "sale": true,
        "until": "Jan 1",
        "reg": null,
-       "img": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NzA0MzEyLzlhMjNkMmY4LWZhY2UtMTFmMS1iMjg5LTRlOTk5MjM0ZGVmMy94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTnpBME16RXlMemxoTWpOa01tWTRMV1poWTJVdE1URm1NUzFpTWpnNUxUUmxPVGs1TWpNMFpHVm1NeTk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODgwOTYzNX19fV19&Signature=lWA2rcTzFE4ZKGM0ldYMcN24VRRDMjN9C~c1YFkkbT7xL2QYajSTYEg7WQQlg7qrRSWUfxklHiewYTNFYyiHWoJwatRNps-e5hNuUaSisNc27ebc-BMzVk9wO6Sis2pL0MXKFN2CaO8nXGeOaTqST0cVLhyvvYs3vn59LctYtRex3QccBhKQDJ8S~jQXJhOooBTJM-eVw9rQDbYnbxrJ1D~FDFa2ZGEFzxVujvQY5VzEM9rMKO9t6hvEK83CYX1quoE70~F09nf9R0JUJsTxaoUPgis5AfaDNnXkDPjiaI6t59P~o8yB4yh6q14LL-UK-B2A4J~YP4zfCaLs2ew8KQ__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+       "img": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NzA0MzEyLzlhMjNkMmY4LWZhY2UtMTFmMS1iMjg5LTRlOTk5MjM0ZGVmMy94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTnpBME16RXlMemxoTWpOa01tWTRMV1poWTJVdE1URm1NUzFpTWpnNUxUUmxPVGs1TWpNMFpHVm1NeTk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODg5ODcxNH19fV19&Signature=rfIxduNBsPQ2bU5D0j6hQC7VbffGm~TqBLYldaKqHd42PP2dHbZQpfxl-w2xI-O~L2~xn8HwC6oOOo0QAR3iRDDbCvAaurz9FW~AcTjZf9w9Yy4o69d2RrdDKq9pARnXd9IJtYIv~xoZh9uXoCYYRQ85sHhL79~WdJ3qldA3Rotoo2r56VulHOv~a7wtF63VO6cyWzOxH8Aj2BAvoVpZORiZ9HrI3U6TYODNhbJWXNlGlrCBQQhHp9n-4pojh4heXwy~rlp58Om2qS686sqaN-bqyPiN~SenW148NoIl6F6rl987aEyk3RxbeBGCbit7xFnjhr8ug6eItVm7RcQVXw__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
       }
      ],
      "everyday": {
@@ -819,7 +827,7 @@
        "sale": true,
        "until": "Dec 28",
        "reg": null,
-       "img": "https://f.wishabi.net/page_items/442981286/1796801735/extra_large.jpg"
+       "img": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NjQ2MzA3LzZlMGM5NjAwLWYzM2YtMTFmMS1hYjRhLTQ2ODczYTM4NzkxMi94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTmpRMk16QTNMelpsTUdNNU5qQXdMV1l6TTJZdE1URm1NUzFoWWpSaExUUTJPRGN6WVRNNE56a3hNaTk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODg5MzIyNn19fV19&Signature=Fpy13jDJXBmaqEZEgPXQ4JCNfFAMLZ1hfnduBejCnkX3q2RQYfuuAIvmJmZXPGioKwagHUoyrGVq4QRjQunRban50FPNtS64aQSERr~EkFq9cYUY6wafxr4Y04gzrTh95-zHqu9En6um~UkpnSgJQ0x8qNReOWARfGQkE7rXQPXErWATu1f-BvgQoo6s3~zI9n7Yqj4LMOBdpCpopmbbcjRZt-VYVTy7CIHbuRpYYG1eKtKal7Keopdw456lxIz5rXMDEL5Zw5zR-pdbTRjAVwou-LFNFoYs-9~gZJ-ld2WwdsEu24Wm5N0SitSdyPDi8XY8f3KPgLblMmp1zvKZAQ__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
       },
       {
        "store": "FreshSt",
@@ -873,7 +881,7 @@
        "sale": true,
        "until": "Jan 1",
        "reg": null,
-       "img": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NzA0MzEwLzk1Zjk1Yjk0LWZhY2UtMTFmMS1iYWUzLWNlOGU0ZThhODRlMS94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTnpBME16RXdMemsxWmprMVlqazBMV1poWTJVdE1URm1NUzFpWVdVekxXTmxPR1UwWlRoaE9EUmxNUzk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODgwODUyM319fV19&Signature=CLjiocQBhmiY36Kvac1fOSTZ9oH4Gk2oNkcNxosLF4J2dxe9hoNnnrP-MfSbsroKznBRCYj3MiCETVBLSbM2cKfKrDReY~MjQFtJlsoviclIKOc-v7xrsO6Xzwjs7J0b9~ndjWX~8YutOqax6FddSsnk7gMnX2NEp54wpG40AuUH6ZTJcEOJLKQfpeQFORHEw4w6hdQofjgnlRsUsCIIehg7~KsB9ydMQUyliLqu5eSn9lK~vAW5aqX0qanlr57YhfgZhNL1a8IntOb5rmQk9JAYpkgefUBZ41y0QhdwSTEQgh6QmJG70sjeb0v7gE2krQee2nQgL~OpqZmjkf8BhA__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+       "img": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NzA0MzEwLzk1Zjk1Yjk0LWZhY2UtMTFmMS1iYWUzLWNlOGU0ZThhODRlMS94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTnpBME16RXdMemsxWmprMVlqazBMV1poWTJVdE1URm1NUzFpWVdVekxXTmxPR1UwWlRoaE9EUmxNUzk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODg5NjM3Mn19fV19&Signature=rO3dd0DB0xkMyU2mIPldh1jzJSl6MAKD-bGSJFNU7fBmjML7t1Ev83m7SpkGWs~QXfaKBVbzchxKhVQoBQAf~7FNJWfU8dgAuGLrskDpEFrwu0pXRqLMidSDsfDPjtiIyy76tX9OJRjAREK7CKUXUEFLs-iuL0z44bFIK~19yYIFWi34Xe7iiaZvCEY~ZQSsHQa99YDr4vE4Ic4Jjdn-uOYxhaJPh70SZr~11~CNVEZql0OlGNEH0LJuE-3u-sYxFaQ0JiY8n0~Q66F6CvsicwPvxKXBIcFcLgmFMX~Q1c4CDOy-U5rWi~40QfTMHVkAstPQeM45Uez23ajdq7hpXg__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
       },
       {
        "store": "FreshSt",
@@ -917,7 +925,7 @@
        "sale": true,
        "until": "Jan 1",
        "reg": null,
-       "img": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NzA0MjkzLzk1NTk0ZWM0LWZhY2UtMTFmMS04ZmQ4LWYyZGFiYjAxNjA5ZS94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTnpBME1qa3pMemsxTlRrMFpXTTBMV1poWTJVdE1URm1NUzA0Wm1RNExXWXlaR0ZpWWpBeE5qQTVaUzk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODgxMTk4Mn19fV19&Signature=MsHYXW9lEK0wgVjNSrVg5OZ1Mn1--O0PGsjWFpMrG0d8pNUIGGo44H~cGFIuNTuvLa67SUzItuMtWPbtnMasVS3V41rHfWyVtuMe5VtlfLrGJZjY9AVRPRR5UfQzf03e4HCcEluRZO91gqwyabl6z1-oFSqfuiHrkScrnluY6v6XAymfjIuAaI~0Or0K3lwESf2v0Z6LWd1X1Sbq1q-2yU2fAv9~dNQa9YaLQWnW6RbfWHbDbKHXs76oQu4aw9l0sjEjdLvxygaK3JU7IYqSDlfSy96UY1-If8NDa3OvYham0c18Zir7wzlY~GryoUVsq1QUzNcDQAEsGuOu0uj3cA__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+       "img": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NzA0MjkzLzk1NTk0ZWM0LWZhY2UtMTFmMS04ZmQ4LWYyZGFiYjAxNjA5ZS94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTnpBME1qa3pMemsxTlRrMFpXTTBMV1poWTJVdE1URm1NUzA0Wm1RNExXWXlaR0ZpWWpBeE5qQTVaUzk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODg5ODcxNn19fV19&Signature=lXMo4cPP7v1iVJXmJzcKYeitjO-WWLKvMLzxdZpPd8O20c3dqh6qH00YgNsLpDykp7~mGkrK-~CjPTuGpDWVdrBWkZtQdqsLfl8fN6e7Bzgf1f1AmASLprjuMvckW3OoYXfa68uV-~-E5vP~9bV5nP7mI9vXTDwrZzw~0avapoN5gc~C97669udB4boEg3yaIQeJ6c~Ueg3VYt3-q2xm01L2EcawbbL3HrGE~bgFfKDjy7YAnycf~3N-ZrRqi4Sm7TPRNa1ypy~5az21r5WCtTQbj0IDUDER6rwn5NZPADWt3pM8Jo23DeCbKHpgFLrZLt8Mk0YBG6cHN1lNUC0P1g__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
       },
       {
        "store": "FreshSt",
@@ -990,7 +998,7 @@
        "sale": true,
        "until": "Jan 1",
        "reg": null,
-       "img": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NzA0MzEwLzk2NDQxMWEyLWZhY2UtMTFmMS1iYWUzLWNlOGU0ZThhODRlMS94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTnpBME16RXdMemsyTkRReE1XRXlMV1poWTJVdE1URm1NUzFpWVdVekxXTmxPR1UwWlRoaE9EUmxNUzk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODgwNjM0NH19fV19&Signature=fca8uzmdngZSTGJupCdopTNIb5mwNgOAqW4kJG8Wcdblxvk4YYLRKsl7W5OQ6dFM2Pgl01y5R9-mc0hLuIRBJx5fGIXF7tFu4k4aLpTHY9zHIA6yeGPmio3FIwsaBIje8QUXhkU0Xd3fAggKUhT8V1nX3u1KAtqIuRocUK-psOwAcwFDYAk1gCCh8lwZUFM5ARsWSULaMbuRPG6lYgBivRBMboSaBGoccF1c9AI-3HbrdMWOat8gnOg40K~KH1yl-1eg6tPTEdIVQWrVBvvr7MOWQOe7jseWBjjLI07EKTEFLxjDAXiK5OpdWMM5fBVW2WDl2mwKI2S1Y8~LHTKLpQ__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+       "img": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NzA0MzEwLzk2NDQxMWEyLWZhY2UtMTFmMS1iYWUzLWNlOGU0ZThhODRlMS94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTnpBME16RXdMemsyTkRReE1XRXlMV1poWTJVdE1URm1NUzFpWVdVekxXTmxPR1UwWlRoaE9EUmxNUzk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODg5ODA0Mn19fV19&Signature=gmAME7iHC8S0OPl6OrVovAYLEyplGsm72U7lBTCRMHXHM2ia4mmRY2IgbW228dfmZSC6SmyZBl-FvRy2aus7XGgEdMk~8XRMTruy05ViNea1ptBCh93I4KPjkqCX9Slhjd1POnM1-i85m9nO~kz58IwCLTZIW6-dsn1mmk6xcBoXgBK8hP2-v5QsTmW6tfY962U9zX2BHXGOtUy-m-Q3WeMD00UhS-OMbYxyX0RplsFSDEZ~4qG1Ql3GOa5~hL4TXiYWT5NMtS3a~kM504MzGnbgJsuwcj3Cm2Z3M7Pnr-zf17nc0W46~eK-xaNIo02sVxIixOlHZ7yJ7wckVFusBg__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
       }
      ],
      "pct_cheaper": 10,
@@ -1022,7 +1030,7 @@
        "sale": true,
        "until": "Dec 30",
        "reg": null,
-       "img": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NzA3MTcwLzljMmIwYTAwLWZiMjYtMTFmMS1hNWEzLTdhMmU3NjVmOWY0ZC94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTnpBM01UY3dMemxqTW1Jd1lUQXdMV1ppTWpZdE1URm1NUzFoTldFekxUZGhNbVUzTmpWbU9XWTBaQzk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODgwOTQwMX19fV19&Signature=jkwl4ZxEssjiQmw3nB-u--Q2WV8RbVoJPqo~D-7zs4QoMe5TDv8rO21yBRLqhNA56Gqhu5ugP~HnZx~KCDpWqX2Fo1njGntKgKF1Ylb3qS8nNwJkDAYkMU8q9rQqSth3CiXpq2JxLSoyqLVwCnjpaHFEf3r~dJVUe4mvCMcpNTxXd-1jejUGeBcwAylIM2CjjYC9K0Z2YRQ5BE71CUoUV5URXviOV8ENdfJ9qR87WNP71nHdq44Gfv9toY5BWmlk7lfCK8khtKVWAsWlkFTzityoqwzxM2Z9X~ve7GLkHE2j8-a7LGw~YqSojiEuoEIlgsMLq43mVMcj7PcsSY3nww__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+       "img": "https://f.wishabi.net/page_items/444250209/1797634605/extra_large.jpg"
       },
       {
        "store": "Shoppers",
@@ -1036,16 +1044,6 @@
       },
       {
        "store": "Shoppers",
-       "name": "NO NAME PAPER TOWELS (2 Roll), ALUMINUM FOIL (25') or GLAD CLING WRAP (30m)",
-       "price": "$1.49 each",
-       "per": null,
-       "sale": true,
-       "until": "Dec 31",
-       "reg": null,
-       "img": "https://f.wishabi.net/page_items/442977663/1796801755/extra_large.jpg"
-      },
-      {
-       "store": "Shoppers",
        "name": "BOUNTY PAPER TOWELS (1 Roll), ZIPLOC STORAGE BAGS (16's - 100's) or DAWN DISH SO",
        "price": "$4.99 each",
        "per": null,
@@ -1056,13 +1054,23 @@
       },
       {
        "store": "Shoppers",
+       "name": "NO NAME PAPER TOWELS (2 Roll), ALUMINUM FOIL (25') or GLAD CLING WRAP (30m)",
+       "price": "$1.49 each",
+       "per": null,
+       "sale": true,
+       "until": "Dec 31",
+       "reg": null,
+       "img": "https://f.wishabi.net/page_items/442977663/1796801755/extra_large.jpg"
+      },
+      {
+       "store": "Shoppers",
        "name": "ROYALE ULTRA (3 Roll) or PC MAX (2 Roll - 3 Roll) PAPER TOWELS",
        "price": "$7.49 each",
        "per": null,
        "sale": true,
        "until": "Dec 31",
        "reg": null,
-       "img": "https://f.wishabi.net/page_items/442976271/1796801738/extra_large.jpg"
+       "img": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NjQ2MzEwLzcwM2QyNDllLWYzM2YtMTFmMS04MDMwLWVhMDIyNGY1N2I2Zi94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTmpRMk16RXdMemN3TTJReU5EbGxMV1l6TTJZdE1URm1NUzA0TURNd0xXVmhNREl5TkdZMU4ySTJaaTk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODg5NjE3N319fV19&Signature=Hm5eiGBCNSQJXLiZfGf8eLw292VK9WCGdmhN7-8OMhwbBQVZyH2FItn2ZZYjGKEpODnTw6R9NU5UiCoG5XrHmE3TUkQwoywCLhcEiTB1e87eutGK46csBP2g6QxRODkKZVGfI0aYWXN1MKWY7ElIAshdNSMvqMNF3H3SetC1xILNrKfyOa8n1PbOiW~-broH~dvuLmxfeF7ba0Mm7WLIwtJRorSg0UYynEpiJagJ8oDFjXDcqwuj-QxeUe5IHLUQD8~VQMkb-O14ojmpHnrIPAyASxS4-GYYkeHKy4HcaP7y9SBBeQu9ghj5G-nXdxbBKGiqbFeI8MHeDiluPB7ACQ__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
       }
      ]
     },
@@ -1078,7 +1086,7 @@
        "sale": true,
        "until": "Jan 1",
        "reg": null,
-       "img": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NzA0MzE2Lzk5YWZkNGMwLWZhY2UtMTFmMS04N2M0LTJlYzk3MDQyMDFiYy94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTnpBME16RTJMems1WVdaa05HTXdMV1poWTJVdE1URm1NUzA0TjJNMExUSmxZemszTURReU1ERmlZeTk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODgwOTU0M319fV19&Signature=dwwahpDC6-zGAjg4HGzT6-mSlAW~4vC8ntx5WJk-i3~~LrC2iVN3XwnI3uW0wNSwmwzjTfWi748UMEg3a5JHfiI-bacg59uUWUwDJE91TYi-SII7uNAoU8bkOHeFiBhQ8i8bjfJDQNDu6pCIfFrp64Z3LZb3ehJlgq2EuRi~ZHekZ61O~6Mw5Pp3DUmcfE~q2I5n4UbaFv0HgPS0JgxbzOmeZB-PQJDEbz7dLjg4zVYtDVguZyijhWeh0O3yAx~IEBIwSK0qtr6h9oJrFaBSDX8AhSFSleCuAUEExiXtQdsK3pSWNW9DHV3a5nCXVDCS2YBQIUMjbhMfY5I~ywr0pg__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+       "img": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NzA0MzE2Lzk5YWZkNGMwLWZhY2UtMTFmMS04N2M0LTJlYzk3MDQyMDFiYy94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTnpBME16RTJMems1WVdaa05HTXdMV1poWTJVdE1URm1NUzA0TjJNMExUSmxZemszTURReU1ERmlZeTk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODg5Nzk1M319fV19&Signature=YKFhmA0CW8-lt2PDUvP8tbQ8LYC4hdEntyE-9JM6yWllQ5~p~ylJ7W4WEZUveomGGJIKDVGws-qtvORHWl4v9dMRExH2duc9jys6p16k0ynowpaRP~cE76RGlZejNw1yk8EBq1gwk8DTKhLVkBr44RTB9u5ifdwS7X-p~h1H8BCFDHnXrtCmIcVY~ifNSw7qpMaR74JlKUAdpDWYMQpNKkB2MUbe8eWKDZbaj-7mtmjaHmxkY34lzkdMrSSyY3lUWtIHIUz7AQvCIMUzgGVc7lWmLLCVEuiIfsE7lKA5zHZNLofUsSeuxrspZ9oG442V08GU-DL3NgkwMsz9IXvuSg__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
       },
       {
        "store": "Independent",
@@ -1200,22 +1208,10 @@
      "ends": "Dec 31"
     },
     {
-     "title": "Up to 30% back in points",
-     "detail": "Shoppers Drug Mart: select Lancome beauty gift sets, in store and online",
-     "store": "Shoppers",
-     "ends": "Dec 25"
-    },
-    {
      "title": "Scratch 'n Score",
      "detail": "Shoppers Drug Mart: scratch in the PC Optimum app to score savings of up to 30%, limit 1 (needs a play in the app)",
      "store": "Shoppers",
      "ends": "Dec 27"
-    },
-    {
-     "title": "7,500 points",
-     "detail": "Shoppers Drug Mart: for every $50 spent on Gap Inc. brands, Google Play, Moxies or Subway gift cards",
-     "store": "Shoppers",
-     "ends": "Dec 25"
     },
     {
      "title": "10,000 points",
