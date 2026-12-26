@@ -88,11 +88,14 @@
       <p><button class="btn" id="fixgo" disabled>Redraw them</button></p>
     </div>
 
-    <h2>Two honest questions</h2>
+    <h2>Three honest questions</h2>
     <p>Does it look like them?</p>
     <div class="row" data-q="them"><button class="btn" data-v="1">That's them</button><button class="btn" data-v="0">Not really</button></div>
     <p>Did you laugh?</p>
-    <div class="row" data-q="laugh"><button class="btn" data-v="1">Out loud</button><button class="btn" data-v="0">No</button></div>
+    <div class="row" data-q="laugh"><button class="btn" data-v="loud">Out loud</button><button class="btn" data-v="smile">I smiled</button><button class="btn" data-v="no">No</button></div>
+    <p>If these were real, which one would you want?</p>
+    <div class="row" data-q="want"><button class="btn" data-v="mug">Mug</button><button class="btn" data-v="sticker">Sticker</button><button class="btn" data-v="shirt">Shirt</button><button class="btn" data-v="picture">Just the picture</button><button class="btn" data-v="none">None of them</button></div>
+    <input id="note" type="text" maxlength="300" placeholder="Anything else? (optional)" aria-label="Anything else you want to tell us">
     <p><button class="btn" id="send" disabled>Send answers</button> <span id="sent" class="small" role="status"></span></p>
   </section>
 </main>
@@ -165,7 +168,7 @@ async function make(fix) {
       const b = document.createElement("button"); b.className = "btn"; b.textContent = t;
       b.onclick = () => { $("own").value = ""; pick(t, b); }; return b;
     }));
-    $("own").value = $("fix").value = ""; $("sent").textContent = ""; answers = {};
+    $("own").value = $("fix").value = $("note").value = ""; $("sent").textContent = ""; answers = {};
     $("send").disabled = $("fixgo").disabled = true; $("redraw").hidden = !!fix;
     document.querySelectorAll("[data-q] .btn").forEach((b) => b.setAttribute("aria-pressed", "false"));
     pick(d.captions[0] ?? "", $("caps").firstChild); show("done");
@@ -188,13 +191,14 @@ $("save").onclick = () => compose(1200, true).toBlob((b) => {
   setTimeout(() => URL.revokeObjectURL(a.href), 5000);
 }, "image/jpeg", 0.94);
 document.querySelectorAll("[data-q] .btn").forEach((b) => (b.onclick = () => {
-  answers[b.parentElement.dataset.q] = b.dataset.v === "1";
+  const q = b.parentElement.dataset.q;
+  answers[q] = q === "them" ? b.dataset.v === "1" : b.dataset.v;
   b.parentElement.querySelectorAll(".btn").forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
-  $("send").disabled = !("them" in answers && "laugh" in answers);
+  $("send").disabled = !("them" in answers && "laugh" in answers && "want" in answers);
 }));
 $("send").onclick = async () => {
   $("send").disabled = true;
-  const ok = await api({ mode: "rate", ...answers, caption, note: "" }).then((r) => r.ok, () => false);
+  const ok = await api({ mode: "rate", ...answers, caption, note: $("note").value.trim() }).then((r) => r.ok, () => false);
   $("sent").textContent = ok ? "Got it, thank you." : "That didn't send. Try again."; if (!ok) $("send").disabled = false;
 };
 show(key ? "start" : "locked");

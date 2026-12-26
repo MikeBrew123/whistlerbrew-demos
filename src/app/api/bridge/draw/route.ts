@@ -7,7 +7,7 @@ export const runtime = "edge";
 // Needs header x-draw-key = DRAW_KEY; without it this endpoint doesn't exist.
 // mode "draw" → Claude reads the photo (markings, expression, captions), then an image model draws the caricature.
 //               body.fix is the owner's "that's not quite them" note for a redraw.
-// mode "rate" → "is it them?" / "did you laugh?" answers, kept as draw:fb:<time>:<id> in BRIDGE KV for a year.
+// mode "rate" → "is it them?" / "did you laugh?" / "which would you want?" answers, kept as draw:fb:<time>:<id> in BRIDGE KV for a year.
 // Photos and drawings are never stored here.
 
 const MODEL = "claude-sonnet-5-5";
@@ -110,7 +110,8 @@ export async function POST(req: NextRequest) {
 
   if (body.mode === "rate") {
     const yes = (v: unknown) => (typeof v === "boolean" ? v : null);
-    const row = { them: yes(body.them), laugh: yes(body.laugh), caption: String(body.caption ?? "").slice(0, 80), note: String(body.note ?? "").slice(0, 300) };
+    const oneOf = (v: unknown, ok: string[]) => (ok.includes(String(v)) ? v : null);
+    const row = { them: yes(body.them), laugh: oneOf(body.laugh, ["loud", "smile", "no"]), want: oneOf(body.want, ["mug", "sticker", "shirt", "picture", "none"]), caption: String(body.caption ?? "").slice(0, 80), note: String(body.note ?? "").slice(0, 300) };
     await store?.put(`draw:fb:${new Date().toISOString()}:${crypto.randomUUID().slice(0, 6)}`, JSON.stringify(row), { expirationTtl: 60 * 60 * 24 * 365 });
     return NextResponse.json({ ok: true });
   }
