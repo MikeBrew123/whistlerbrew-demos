@@ -71,6 +71,7 @@
 
     <h2>What are they thinking?</h2>
     <div class="row" id="caps"></div>
+    <p><button class="btn" id="more">Show me four more</button></p>
     <input id="own" type="text" maxlength="90" placeholder="Or write your own" aria-label="Write your own caption">
 
     <h2>How it would look</h2>
@@ -178,8 +179,9 @@ async function make(fix) {
     if (!r.ok) throw Object.assign(new Error(d.message), { ours: true });
     art = await load(d.drawing);
     await document.fonts.load("40px Anton").catch(() => {});
-    $("caps").replaceChildren(...d.captions.map((t) => {
-      const b = document.createElement("button"); b.className = "btn"; b.textContent = t;
+    $("more").hidden = d.captions.length < 5;
+    $("caps").replaceChildren(...d.captions.map((t, i) => {
+      const b = document.createElement("button"); b.className = "btn"; b.textContent = t; b.hidden = i > 3;
       b.onclick = () => { $("own").value = ""; pick(t, b); }; return b;
     }));
     $("own").value = $("fix").value = $("note").value = ""; $("sent").textContent = ""; answers = {};
@@ -196,6 +198,7 @@ $("file").onchange = async (e) => {
   try { photo = await shrink(file); } catch { return oops("We couldn't open that photo. Try a JPG, or a screenshot of it."); } finally { e.target.value = ""; }
   art = null; make("");
 };
+$("more").onclick = () => { document.querySelectorAll("#caps .btn").forEach((b) => (b.hidden = false)); $("more").hidden = true; };
 $("own").oninput = (e) => pick(e.target.value.trim(), null);
 $("fix").oninput = (e) => ($("fixgo").disabled = !e.target.value.trim());
 $("fixgo").onclick = () => make($("fix").value.trim());
