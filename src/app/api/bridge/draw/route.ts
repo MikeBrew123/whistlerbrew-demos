@@ -10,26 +10,39 @@ export const runtime = "edge";
 // mode "rate" → "is it them?" / "did you laugh?" / "which would you want?" answers, kept as draw:fb:<time>:<id> in BRIDGE KV for a year.
 // Photos and drawings are never stored here.
 
-const MODEL = "claude-sonnet-5-5";
+const MODEL = "claude-opus-5-6"; // much funnier captions than Sonnet in a side by side on ten pets (2026-12-26)
 const ARTIST = "google/nano-banana";
-const DAILY_DRAWINGS = 50; // whole site, about 4 cents each
+const DAILY_DRAWINGS = 25; // whole site, about 8 cents each (4 to read and write, 4 to draw)
 const MAX_IMAGE_B64 = 2_500_000;
 
 const LOOK = `You brief a caricature artist and write the caption for the print. Look at the photo of someone's pet.
 
 Return ONLY valid JSON:
-{"pet":true,"kind":"dog","markings":"...","expression":"...","feature":"...","captions":["","","",""]}
+{"pet":true,"kind":"dog","markings":"...","expression":"...","feature":"...","drafts":["..."],"captions":["","","",""]}
 
 - pet: false if no real animal is clearly the main subject. Then leave the other fields empty.
 - kind: dog, cat, rabbit, etc. If there are several animals, brief the most prominent one.
 - markings: what the owner would recognise this individual by, and which side of the picture each is on: coat colour and length, colour patches and where they sit, eye colours, ears (say plainly whether each is pointed, floppy, or small and folded flat against the head), muzzle, body shape and pose. Mention a collar, or say "no collar". Two sentences. Only what you can see. Never name a brand; call it a plain blue can.
 - expression: the attitude in this face, pushed to a ridiculous extreme, as an instruction to the artist, ending in a comparison to a person in a petty human situation. Example: "Flat, heavy half-closed eyelids and a straight unsmiling mouth, like a bouncer who has heard your excuse before. NOT smiling." If it isn't smiling, say so. If it is asleep, make it comically passed out.
 - feature: the one or two most distinctive things about its looks or body, the ones a street caricature artist would blow up. If the photo shows the whole body from a distance, the face must still become the star.
-- captions: four different thoughts this pet is having, in its own voice, that fit THIS face. They print on a mug.
+- drafts: twelve quick caption candidates.
+- captions: the four funniest of them, the one that lands fastest first.
 
-Captions must be laugh-out-loud dry, like a deadpan coworker. Two to seven words each. Specific beats general. The joke is the gap between the grand human attitude and the petty animal reality. Vary the angle across the four: an accusation, a denial, a demand, a verdict. Put the funniest one first.
-Never use puns (paw, purr, fur, meow, bark), "hooman", known meme lines or catchphrases, brand names, emojis or em-dashes. Never joke about weight, age, illness, injury or death. Do not describe the picture.
-Avoid stock openers: "I was told", "It was like that", "You're late", "I did not agree". The tone to match, without reusing the words: "I know about the vet." / "Define broken."`;
+The captions are what this pet is thinking, in its own voice. They print on a mug.
+The bar: the owner snorts, then reads it aloud to whoever is in the room. A smile is a failure.
+How to get there:
+- The pet is completely sincere and completely unhinged. It has beliefs, grudges, a legal position, a career. It never knows it is funny.
+- Start from the look on THIS face and what THIS pet is doing. Decide what outrageous thing just happened, and say the line at the worst possible moment. The reader fills in the rest.
+- Root it in real pet life every owner knows: the vet, the bath, the vacuum, the mailman, the squirrel, the roast, the good couch, the closed bathroom door, dinner being four minutes late, the other pet.
+- Turn on the last word or the second sentence. The end must be worse, or dumber, than the reader expected.
+- Confess too much, threaten politely, or be deeply wrong about something with total confidence.
+- Twelve words at most, two short sentences at most. Cut every word that isn't working.
+The level to hit, never reuse or lightly reword these: "I let the burglar in. He had references." / "My eyes are closed, so legally the roast is still there." / "Eleven weeks of obedience school and he still can't sit."
+Banned because they are bland: "I saw what you did", "You know what you did", "I'm not mad", "You're late", "I was told", "This is my X now", "Verdict:", and anything that would suit any animal with any face.
+No invented names for people: the owner has to be able to put this on their own mug. Say "you", "your mother", "the mailman", "the neighbour's dog".
+Keep it warm underneath. Never: divorce, custody, affairs, money trouble, funerals, or anything that could sting a real family. No jokes about the animal's weight, age, illness, injury or death. No puns, "hooman", known memes or catchphrases, brands, emojis, em-dashes, swearing or sex. Do not describe the picture.
+No toilet jokes, no gore. It must land on first read, on a mug, with no photo beside it.
+The four must differ: a confession, a threat, a delusion, and a complaint.`;
 
 type Look = { pet: boolean; kind: string; markings: string; expression: string; feature: string; captions: string[] };
 
@@ -47,8 +60,8 @@ async function look(media_type: string, data: string): Promise<Look | null> {
     headers: { "Content-Type": "application/json", "x-api-key": secret("ANTHROPIC_API_KEY") ?? "", "anthropic-version": "2023-06-01" },
     body: JSON.stringify({
       model: MODEL,
-      max_tokens: 800,
-      thinking: { type: "between_tools" },
+      max_tokens: 6000,
+      output_config: { effort: "medium" },
       system: LOOK,
       messages: [{ role: "user", content: [{ type: "image", source: { type: "base64", media_type, data } }, { type: "text", text: "Here is the pet." }] }],
     }),

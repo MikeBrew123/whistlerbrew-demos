@@ -38,7 +38,7 @@
   .mug { position:relative; width:158px; height:188px; margin-right:34px; border-radius:6px 6px 18px 18px; background:linear-gradient(90deg,#eee,#fff 25%,#fff 70%,#ddd); display:flex; align-items:center; padding:12px; box-shadow:0 10px 18px -6px #8a7540; }
   .mug::after { content:""; position:absolute; left:100%; top:38px; width:40px; height:96px; border:12px solid #eee; border-left:0; border-radius:0 48px 48px 0; }
   .sticker { width:190px; background:#fff; border-radius:20px; padding:12px; transform:rotate(-3deg); box-shadow:0 6px 16px -4px #8a7540; }
-  .shirt { position:absolute; inset:0; margin:auto; height:240px; width:250px; }
+  .shirt { position:absolute; top:0; left:50%; transform:translateX(-50%); height:240px; width:250px; max-width:none; }
   .stage .shirt + .art { width:104px; position:relative; top:8px; }
   #err { background:var(--paper); border-left:5px solid #c2502e; border-radius:10px; padding:12px 16px; }
 </style>
@@ -59,7 +59,7 @@
   <section id="busy" class="busy" hidden aria-live="polite">
     <h1 id="busyline">Studying the face...</h1>
     <img id="busyphoto" alt="The photo you chose">
-    <p class="small">This takes about 15 seconds.</p>
+    <p class="small">This takes about 20 seconds.</p>
   </section>
 
   <p id="err" role="alert" hidden></p>
@@ -71,7 +71,7 @@
 
     <h2>What are they thinking?</h2>
     <div class="row" id="caps"></div>
-    <input id="own" type="text" maxlength="42" placeholder="Or write your own" aria-label="Write your own caption">
+    <input id="own" type="text" maxlength="90" placeholder="Or write your own" aria-label="Write your own caption">
 
     <h2>How it would look</h2>
     <div class="goods">
@@ -122,11 +122,25 @@ async function shrink(file) {
   } finally { URL.revokeObjectURL(url); }
 }
 
+// Trim the white around the drawing so the pet itself is centred, not the artist's canvas.
+function petBox(img) {
+  const n = 256, c = document.createElement("canvas"); c.width = c.height = n;
+  const g = c.getContext("2d"); g.fillStyle = "#fff"; g.fillRect(0, 0, n, n); g.drawImage(img, 0, 0, n, n);
+  const d = g.getImageData(0, 0, n, n).data, cols = Array(n).fill(0), rows = Array(n).fill(0);
+  for (let i = 0; i < n * n; i++) if (Math.min(d[i * 4], d[i * 4 + 1], d[i * 4 + 2]) < 225) { cols[i % n]++; rows[(i / n) | 0]++; }
+  const ends = (a) => [a.findIndex((v) => v > 1), a.findLastIndex((v) => v > 1)];
+  const [x0, x1] = ends(cols), [y0, y1] = ends(rows), k = img.naturalWidth / n;
+  if (x1 - x0 < n / 5 || y1 - y0 < n / 5) return [0, 0, img.naturalWidth, img.naturalHeight];
+  const X = Math.max(0, x0 - 2), Y = Math.max(0, y0 - 2);
+  return [X * k, Y * k, (Math.min(n, x1 + 3) - X) * k, (Math.min(n, y1 + 3) - Y) * k];
+}
+
 // The print: caricature and words only, never the photo.
 function compose(size, mark) {
   const c = document.createElement("canvas"); c.width = size; c.height = Math.round(size * ((caption ? 1.2 : 1) + (mark ? 0.05 : 0)));
   const g = c.getContext("2d"); g.fillStyle = "#fff"; g.fillRect(0, 0, c.width, c.height);
-  g.drawImage(art, 0, 0, size, size);
+  const [x, y, w, h] = art.box ??= petBox(art), fit = (size * 0.88) / Math.max(w, h);
+  g.drawImage(art, x, y, w, h, (size - w * fit) / 2, (size * 1.02 - h * fit) / 2, w * fit, h * fit);
   g.fillStyle = "#141414"; g.textAlign = "center"; g.textBaseline = "middle";
   if (caption) {
     const words = caption.toUpperCase().split(/\s+/);
