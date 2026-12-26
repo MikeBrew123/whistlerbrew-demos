@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Private test | My Little Shadow</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root { --ink:#1c2140; --soft:#4a5070; --butter:#fff0a8; --paper:#fffdf6; --head:"Bricolage Grotesque",system-ui,sans-serif; --body:"Figtree",system-ui,sans-serif; }
+  * { box-sizing:border-box; }
+  body { margin:0; min-height:100dvh; background:linear-gradient(180deg,#d6ecfa 0,#e9f2ef 400px,#fbefb4 1100px,#ffe28f 1800px) no-repeat #ffe28f; color:var(--ink); font:17px/1.5 var(--body); }
+  main { max-width:760px; margin:0 auto; padding:24px 20px 60px; }
+  [hidden] { display:none !important; }
+  .brand { font:700 19px var(--head); }
+  h1 { font:800 clamp(2.3rem,8vw,3.8rem)/1.02 var(--head); letter-spacing:-.03em; margin:28px 0 14px; }
+  h2 { font:800 1.7rem/1.1 var(--head); letter-spacing:-.02em; margin:40px 0 14px; }
+  .lede { font-size:19px; margin:0 0 24px; max-width:30em; }
+  .small { font-size:15px; color:var(--soft); }
+  .btn { font:700 17px var(--body); min-height:52px; padding:8px 24px; border-radius:999px; border:2px solid var(--ink); background:var(--paper); color:var(--ink); cursor:pointer; display:inline-flex; align-items:center; text-align:left; }
+  .btn.primary, .btn[aria-pressed="true"] { background:var(--ink); color:var(--butter); }
+  .btn:disabled { opacity:.5; cursor:default; }
+  .btn:focus-visible, input:focus-visible, .file:focus-within { outline:3px solid var(--ink); outline-offset:3px; }
+  .file input { position:absolute; opacity:0; width:1px; height:1px; }
+  .row { display:flex; flex-wrap:wrap; gap:10px; }
+  .print { width:100%; max-width:440px; display:block; border-radius:20px; background:#fff; }
+  .was { display:flex; align-items:center; gap:12px; margin:14px 0 0; }
+  .was img { width:76px; height:76px; object-fit:cover; border-radius:12px; }
+  .busy img { max-width:300px; width:70%; border-radius:16px; display:block; }
+  input[type=text] { width:100%; font:600 17px var(--body); padding:14px 16px; border:2px solid var(--ink); border-radius:14px; background:var(--paper); color:var(--ink); margin-top:12px; }
+  .goods { display:grid; grid-template-columns:repeat(auto-fit,minmax(210px,1fr)); gap:16px; }
+  .good { background:#ead9ae; border-radius:18px; padding:24px 14px 14px; text-align:center; font-weight:600; }
+  .stage { height:240px; display:flex; align-items:center; justify-content:center; position:relative; margin-bottom:10px; }
+  .stage .art { display:block; width:100%; mix-blend-mode:multiply; }
+  .mug { position:relative; width:158px; height:188px; margin-right:34px; border-radius:6px 6px 18px 18px; background:linear-gradient(90deg,#eee,#fff 25%,#fff 70%,#ddd); display:flex; align-items:center; padding:12px; box-shadow:0 10px 18px -6px #8a7540; }
+  .mug::after { content:""; position:absolute; left:100%; top:38px; width:40px; height:96px; border:12px solid #eee; border-left:0; border-radius:0 48px 48px 0; }
+  .sticker { width:190px; background:#fff; border-radius:20px; padding:12px; transform:rotate(-3deg); box-shadow:0 6px 16px -4px #8a7540; }
+  .shirt { position:absolute; inset:0; margin:auto; height:240px; width:250px; }
+  .stage .shirt + .art { width:104px; position:relative; top:8px; }
+  #err { background:var(--paper); border-left:5px solid #c2502e; border-radius:10px; padding:12px 16px; }
+</style>
+</head>
+<body>
+<main>
+  <div class="brand">My Little Shadow</div>
+
+  <section id="locked" hidden><h1>Nothing to see here yet.</h1><p class="lede">This page is a private test. It needs its full link.</p></section>
+
+  <section id="start" hidden>
+    <h1>Send us a photo. We'll tell you what they're thinking.</h1>
+    <p class="lede">Pick one where you can see their face, eyes open. The more attitude, the better.</p>
+    <label class="btn primary file">Choose a photo<input id="file" type="file" accept="image/*"></label>
+    <p class="small">Private test. The photo goes to our AI artist to make the drawing, and we don't keep it. Nothing is for sale.</p>
+  </section>
+
+  <section id="busy" class="busy" hidden aria-live="polite">
+    <h1 id="busyline">Studying the face...</h1>
+    <img id="busyphoto" alt="The photo you chose">
+    <p class="small">This takes about 15 seconds.</p>
+  </section>
+
+  <p id="err" role="alert" hidden></p>
+
+  <section id="done" hidden>
+    <h1>We know that look.</h1>
+    <img id="print" class="print art" alt="The caricature with its caption">
+    <div class="was"><img id="photo" alt="Your photo"><span class="small">Your photo, just for comparing. It never prints.</span></div>
+
+    <h2>What are they thinking?</h2>
+    <div class="row" id="caps"></div>
+    <input id="own" type="text" maxlength="42" placeholder="Or write your own" aria-label="Write your own caption">
+
+    <h2>How it would look</h2>
+    <div class="goods">
+      <div class="good"><div class="stage"><div class="mug"><img class="art" alt=""></div></div>Mug</div>
+      <div class="good"><div class="stage"><div class="sticker"><img class="art" alt=""></div></div>Sticker</div>
+      <div class="good"><div class="stage"><svg class="shirt" viewBox="0 0 700 660" aria-hidden="true"><path d="M250 30Q350 95 450 30L560 75 670 215 575 275 540 235V630H160V235L125 275 30 215 140 75Z" fill="#fff" stroke="#ccc" stroke-width="3"/></svg><img class="art" alt=""></div>Shirt</div>
+    </div>
+    <p class="row" style="margin-top:20px"><button class="btn primary" id="save">Save the picture</button><button class="btn" id="again">Try another pet</button></p>
+
+    <div id="redraw">
+      <h2>Not quite them?</h2>
+      <p>Tell the artist what's off and get one redraw.</p>
+      <input id="fix" type="text" maxlength="200" placeholder="Her ears are floppy, and she has no collar" aria-label="What should the artist fix?">
+      <p><button class="btn" id="fixgo" disabled>Redraw them</button></p>
+    </div>
+
+    <h2>Two honest questions</h2>
+    <p>Does it look like them?</p>
+    <div class="row" data-q="them"><button class="btn" data-v="1">That's them</button><button class="btn" data-v="0">Not really</button></div>
+    <p>Did you laugh?</p>
+    <div class="row" data-q="laugh"><button class="btn" data-v="1">Out loud</button><button class="btn" data-v="0">No</button></div>
+    <p><button class="btn" id="send" disabled>Send answers</button> <span id="sent" class="small" role="status"></span></p>
+  </section>
+</main>
+<script>
+const $ = (id) => document.getElementById(id);
+// The key arrives after the # so it never reaches a server log.
+const fromLink = new URLSearchParams(location.hash.slice(1)).get("k");
+let key = fromLink;
+try { if (fromLink) localStorage.setItem("mls-draw", fromLink); key = key || localStorage.getItem("mls-draw"); } catch {}
+const show = (id) => { ["locked", "start", "busy", "done"].forEach((s) => ($(s).hidden = s !== id)); scrollTo(0, 0); };
+const oops = (msg) => { $("err").textContent = msg; $("err").hidden = !msg; };
+let photo = "", art = null, caption = "", answers = {};
+
+const api = (body) => fetch("/api/bridge/draw", { method: "POST", headers: { "Content-Type": "application/json", "x-draw-key": key }, body: JSON.stringify(body) });
+const load = (src) => new Promise((ok, no) => { const i = new Image(); i.onload = () => ok(i); i.onerror = no; i.src = src; });
+
+async function shrink(file) {
+  const url = URL.createObjectURL(file);
+  try {
+    const i = await load(url), s = Math.min(1, 1280 / Math.max(i.naturalWidth, i.naturalHeight));
+    const c = document.createElement("canvas"); c.width = Math.round(i.naturalWidth * s); c.height = Math.round(i.naturalHeight * s);
+    c.getContext("2d").drawImage(i, 0, 0, c.width, c.height);
+    return c.toDataURL("image/jpeg", 0.88);
+  } finally { URL.revokeObjectURL(url); }
+}
+
+// The print: caricature and words only, never the photo.
+function compose(size, mark) {
+  const c = document.createElement("canvas"); c.width = size; c.height = Math.round(size * ((caption ? 1.2 : 1) + (mark ? 0.05 : 0)));
+  const g = c.getContext("2d"); g.fillStyle = "#fff"; g.fillRect(0, 0, c.width, c.height);
+  g.drawImage(art, 0, 0, size, size);
+  g.fillStyle = "#141414"; g.textAlign = "center"; g.textBaseline = "middle";
+  if (caption) {
+    const words = caption.toUpperCase().split(/\s+/);
+    let px = size * 0.13, lines;
+    for (; px > 12; px *= 0.95) {
+      g.font = `${px}px Anton, Impact, sans-serif`;
+      lines = [""];
+      for (const w of words) {
+        const last = lines.length - 1, next = (lines[last] + " " + w).trim();
+        if (lines[last] && g.measureText(next).width > size * 0.92) lines.push(w); else lines[last] = next;
+      }
+      if (lines.length * px * 1.2 <= size * 0.19 && lines.every((l) => g.measureText(l).width <= size * 0.92)) break;
+    }
+    lines.forEach((l, i) => g.fillText(l, size / 2, size * 1.09 + (i - (lines.length - 1) / 2) * px * 1.2));
+  }
+  if (mark) { g.fillStyle = "#6b6f86"; g.font = `600 ${size * 0.026}px Figtree, sans-serif`; g.fillText("mylittleshadow.com", size / 2, c.height - size * 0.03); }
+  return c;
+}
+function pick(text, btn) {
+  caption = text;
+  document.querySelectorAll("#caps .btn").forEach((b) => b.setAttribute("aria-pressed", String(b === btn)));
+  const u = compose(800, false).toDataURL("image/jpeg", 0.92);
+  document.querySelectorAll(".art").forEach((i) => (i.src = u));
+}
+
+async function make(fix) {
+  oops(""); $("busyphoto").src = $("photo").src = photo; show("busy");
+  const lines = ["Studying the face...", "Reading that expression...", "Sharpening the pencil...", "Getting the ears right..."]; let n = 0;
+  $("busyline").textContent = lines[0];
+  const ticker = setInterval(() => ($("busyline").textContent = lines[++n % lines.length]), 4000);
+  try {
+    const r = await api({ mode: "draw", image: photo, fix });
+    if (r.status === 404) { try { localStorage.removeItem("mls-draw"); } catch {} return show("locked"); }
+    const d = await r.json();
+    if (!r.ok) throw Object.assign(new Error(d.message), { ours: true });
+    art = await load(d.drawing);
+    await document.fonts.load("40px Anton").catch(() => {});
+    $("caps").replaceChildren(...d.captions.map((t) => {
+      const b = document.createElement("button"); b.className = "btn"; b.textContent = t;
+      b.onclick = () => { $("own").value = ""; pick(t, b); }; return b;
+    }));
+    $("own").value = $("fix").value = ""; $("sent").textContent = ""; answers = {};
+    $("send").disabled = $("fixgo").disabled = true; $("redraw").hidden = !!fix;
+    document.querySelectorAll("[data-q] .btn").forEach((b) => b.setAttribute("aria-pressed", "false"));
+    pick(d.captions[0] ?? "", $("caps").firstChild); show("done");
+  } catch (err) {
+    show(fix && art ? "done" : "start"); oops(err.ours ? err.message : "Something went wrong. Try again in a minute.");
+  } finally { clearInterval(ticker); }
+}
+
+$("file").onchange = async (e) => {
+  const file = e.target.files[0]; if (!file) return;
+  try { photo = await shrink(file); } catch { return oops("We couldn't open that photo. Try a JPG, or a screenshot of it."); } finally { e.target.value = ""; }
+  art = null; make("");
+};
+$("own").oninput = (e) => pick(e.target.value.trim(), null);
+$("fix").oninput = (e) => ($("fixgo").disabled = !e.target.value.trim());
+$("fixgo").onclick = () => make($("fix").value.trim());
+$("again").onclick = () => { art = null; oops(""); show("start"); };
+$("save").onclick = () => compose(1200, true).toBlob((b) => {
+  const a = document.createElement("a"); a.href = URL.createObjectURL(b); a.download = "my-little-shadow.jpg"; a.click();
+  setTimeout(() => URL.revokeObjectURL(a.href), 5000);
+}, "image/jpeg", 0.94);
+document.querySelectorAll("[data-q] .btn").forEach((b) => (b.onclick = () => {
+  answers[b.parentElement.dataset.q] = b.dataset.v === "1";
+  b.parentElement.querySelectorAll(".btn").forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+  $("send").disabled = !("them" in answers && "laugh" in answers);
+}));
+$("send").onclick = async () => {
+  $("send").disabled = true;
+  const ok = await api({ mode: "rate", ...answers, caption, note: "" }).then((r) => r.ok, () => false);
+  $("sent").textContent = ok ? "Got it, thank you." : "That didn't send. Try again."; if (!ok) $("send").disabled = false;
+};
+show(key ? "start" : "locked");
+</script>
+</body>
+</html>

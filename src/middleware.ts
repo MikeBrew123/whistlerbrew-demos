@@ -24,6 +24,8 @@ const PAGES: Record<string, string> = {
   "/terms": "/shadow/terms.html",
   "/contact": "/shadow/contact.html",
   "/tell": "/shadow/tell.html",
+  // Private caricature test: noindex, and its API needs DRAW_KEY.
+  "/draw": "/shadow/draw.html",
   // Search guides (built from Hazel's drafts by scripts/mls-article.py).
   "/what-would-my-dog-say": "/shadow/articles/what-would-my-dog-say.html",
   "/what-is-my-cat-thinking": "/shadow/articles/what-is-my-cat-thinking.html",

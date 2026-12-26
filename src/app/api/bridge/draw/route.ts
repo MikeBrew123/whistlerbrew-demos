@@ -1,0 +1,134 @@
+import { NextRequest, NextResponse } from "next/server";
+import { cfEnv, kv, secret, tally } from "../shared";
+
+export const runtime = "edge";
+
+// Private test of the pet caricature (page: /draw, public/shadow/draw.html).
+// Needs header x-draw-key = DRAW_KEY; without it this endpoint doesn't exist.
+// mode "draw" → Claude reads the photo (markings, expression, captions), then an image model draws the caricature.
+//               body.fix is the owner's "that's not quite them" note for a redraw.
+// mode "rate" → "is it them?" / "did you laugh?" answers, kept as draw:fb:<time>:<id> in BRIDGE KV for a year.
+// Photos and drawings are never stored here.
+
+const MODEL = "claude-sonnet-5-5";
+const ARTIST = "google/nano-banana";
+const DAILY_DRAWINGS = 50; // whole site, about 4 cents each
+const MAX_IMAGE_B64 = 2_500_000;
+
+const LOOK = `You brief a caricature artist and write the caption for the print. Look at the photo of someone's pet.
+
+Return ONLY valid JSON:
+{"pet":true,"kind":"dog","markings":"...","expression":"...","feature":"...","captions":["","","",""]}
+
+- pet: false if no real animal is clearly the main subject. Then leave the other fields empty.
+- kind: dog, cat, rabbit, etc. If there are several animals, brief the most prominent one.
+- markings: what the owner would recognise this individual by, and which side of the picture each is on: coat colour and length, colour patches and where they sit, eye colours, ears (say plainly whether each is pointed, floppy, or small and folded flat against the head), muzzle, body shape and pose. Mention a collar, or say "no collar". Two sentences. Only what you can see. Never name a brand; call it a plain blue can.
+- expression: the attitude in this face, pushed to a ridiculous extreme, as an instruction to the artist, ending in a comparison to a person in a petty human situation. Example: "Flat, heavy half-closed eyelids and a straight unsmiling mouth, like a bouncer who has heard your excuse before. NOT smiling." If it isn't smiling, say so. If it is asleep, make it comically passed out.
+- feature: the one or two most distinctive things about its looks or body, the ones a street caricature artist would blow up. If the photo shows the whole body from a distance, the face must still become the star.
+- captions: four different thoughts this pet is having, in its own voice, that fit THIS face. They print on a mug.
+
+Captions must be laugh-out-loud dry, like a deadpan coworker. Two to seven words each. Specific beats general. The joke is the gap between the grand human attitude and the petty animal reality. Vary the angle across the four: an accusation, a denial, a demand, a verdict. Put the funniest one first.
+Never use puns (paw, purr, fur, meow, bark), "hooman", known meme lines or catchphrases, brand names, emojis or em-dashes. Never joke about weight, age, illness, injury or death. Do not describe the picture.
+Avoid stock openers: "I was told", "It was like that", "You're late", "I did not agree". The tone to match, without reusing the words: "I know about the vet." / "Define broken."`;
+
+type Look = { pet: boolean; kind: string; markings: string; expression: string; feature: string; captions: string[] };
+
+const artistPrompt = (l: Look, fix: string) => `Draw a professional caricature of this exact ${l.kind}, the way a great street caricature artist would. Likeness comes first: the owner must recognise this individual instantly. These features MUST be right: ${l.markings}
+Now push its expression to a ridiculous extreme: ${l.expression}
+Exaggerate this most: ${l.feature}
+The head must be at least half the height of the whole drawing, on a tiny body, with big comic distortion, even if the photo shows the full body. Ears are ears, never a hat. Bold black ink outlines, flat bright colours, isolated on a pure plain white background with margin, filling most of the frame. One animal only. Do not add a collar, clothing or props that are not in the photo. If the pet is holding or wearing something, keep it but leave it blank: no logos, labels or brand names. No people, no background scene, no floor, no frame or border, no shadow, no text.${fix ? `\nThe owner looked at an earlier drawing and said this was wrong, so correct it: "${fix}"` : ""}`;
+
+const fail = (error: string, message: string, status: number) => NextResponse.json({ error, message }, { status });
+const LOST_PENCIL = "The artist lost their pencil. Try again in a minute.";
+
+async function look(media_type: string, data: string): Promise<Look | null> {
+  const resp = await fetch("https://api.anthropic.com/v1/messages", {
+    method: "POST",
+    headers: { "Content-Type": "application/json", "x-api-key": secret("ANTHROPIC_API_KEY") ?? "", "anthropic-version": "2023-06-01" },
+    body: JSON.stringify({
+      model: MODEL,
+      max_tokens: 800,
+      thinking: { type: "between_tools" },
+      system: LOOK,
+      messages: [{ role: "user", content: [{ type: "image", source: { type: "base64", media_type, data } }, { type: "text", text: "Here is the pet." }] }],
+    }),
+  });
+  if (!resp.ok) {
+    console.error("draw: anthropic", resp.status, (await resp.text()).slice(0, 300));
+    return null;
+  }
+  const reply = await resp.json();
+  await tally(kv(), { claude_calls: 1, claude_in: reply?.usage?.input_tokens, claude_out: reply?.usage?.output_tokens });
+  const raw: string = (reply?.content ?? []).filter((c: { type: string }) => c.type === "text").map((c: { text: string }) => c.text).join("");
+  try {
+    const l = JSON.parse(raw.match(/\{[\s\S]*\}/)?.[0] ?? "") as Look;
+    l.captions = (Array.isArray(l.captions) ? l.captions : []).map((c) => String(c).replace(/\s*\u2014\s*/g, ", ").trim()).filter(Boolean).slice(0, 4);
+    return l;
+  } catch {
+    console.error("draw: unreadable reply", raw.slice(0, 200));
+    return null;
+  }
+}
+
+async function draw(l: Look, photo: string, fix: string): Promise<string | null> {
+  const headers = { Authorization: `Bearer ${secret("REPLICATE_API_TOKEN") ?? ""}`, "Content-Type": "application/json" };
+  let resp = await fetch(`https://api.replicate.com/v1/models/${ARTIST}/predictions`, {
+    method: "POST",
+    headers: { ...headers, Prefer: "wait=55" },
+    body: JSON.stringify({ input: { prompt: artistPrompt(l, fix), image_input: [photo], aspect_ratio: "1:1", output_format: "jpg" } }),
+  });
+  if (!resp.ok) {
+    console.error("draw: replicate", resp.status, (await resp.text()).slice(0, 300));
+    return null;
+  }
+  let p = await resp.json();
+  for (let i = 0; i < 15 && (p.status === "starting" || p.status === "processing"); i++) {
+    await new Promise((r) => setTimeout(r, 2000));
+    resp = await fetch(p.urls.get, { headers });
+    if (!resp.ok) return null;
+    p = await resp.json();
+  }
+  if (p.status !== "succeeded") {
+    console.error("draw: artist", p.status, String(p.error ?? "").slice(0, 300));
+    return null;
+  }
+  const img = await fetch(Array.isArray(p.output) ? p.output[0] : p.output);
+  if (!img.ok) return null;
+  const bytes = new Uint8Array(await img.arrayBuffer());
+  let bin = "";
+  for (let i = 0; i < bytes.length; i += 0x8000) bin += String.fromCharCode(...bytes.subarray(i, i + 0x8000));
+  return `data:${img.headers.get("content-type")?.split(";")[0] ?? "image/jpeg"};base64,${btoa(bin)}`;
+}
+
+export async function POST(req: NextRequest) {
+  const want = secret("DRAW_KEY");
+  if (!want || req.headers.get("x-draw-key") !== want) return new Response(null, { status: 404 });
+  const body = await req.json().catch(() => ({}));
+  const store = kv();
+  // Online, the daily cap depends on the store: without it, refuse rather than draw uncapped.
+  if (!store && Object.keys(cfEnv()).length) return fail("down", LOST_PENCIL, 503);
+
+  if (body.mode === "rate") {
+    const yes = (v: unknown) => (typeof v === "boolean" ? v : null);
+    const row = { them: yes(body.them), laugh: yes(body.laugh), caption: String(body.caption ?? "").slice(0, 80), note: String(body.note ?? "").slice(0, 300) };
+    await store?.put(`draw:fb:${new Date().toISOString()}:${crypto.randomUUID().slice(0, 6)}`, JSON.stringify(row), { expirationTtl: 60 * 60 * 24 * 365 });
+    return NextResponse.json({ ok: true });
+  }
+
+  const m = typeof body.image === "string" ? body.image.match(/^data:(image\/(?:jpeg|png|webp));base64,([A-Za-z0-9+/=]+)$/) : null;
+  if (!m || m[2].length > MAX_IMAGE_B64) return fail("photo", "That photo didn't come through. Try another one.", 400);
+
+  const key = `draw:count:${new Date().toISOString().slice(0, 10)}`;
+  const used = parseInt((await store?.get(key)) ?? "0", 10) || 0;
+  if (used >= DAILY_DRAWINGS) return fail("rest", "The artist has drawn all day and gone to bed. Back tomorrow.", 429);
+
+  const l = await look(m[1], m[2]);
+  if (!l) return fail("down", LOST_PENCIL, 502);
+  if (!l.pet) return fail("nopet", "We couldn't find a pet in there. Try a photo where their face is easy to see.", 422);
+
+  await store?.put(key, String(used + 1), { expirationTtl: 60 * 60 * 26 });
+  const drawing = await draw(l, body.image, String(body.fix ?? "").replace(/["\n]/g, " ").slice(0, 200).trim());
+  if (!drawing) return fail("down", LOST_PENCIL, 502);
+  await tally(store, { drawings: 1 });
+  return NextResponse.json({ drawing, captions: l.captions });
+}
