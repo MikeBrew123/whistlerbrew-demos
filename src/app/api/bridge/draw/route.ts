@@ -33,16 +33,21 @@ The bar: the owner snorts, then reads it aloud to whoever is in the room. A smil
 How to get there:
 - The pet is completely sincere and completely unhinged. It has beliefs, grudges, a legal position, a career. It never knows it is funny.
 - Start from the look on THIS face and what THIS pet is doing. Decide what outrageous thing just happened, and say the line at the worst possible moment. The reader fills in the rest.
-- Root it in real pet life every owner knows: the vet, the bath, the vacuum, the mailman, the squirrel, the roast, the good couch, the closed bathroom door, dinner being four minutes late, the other pet.
+- Root it in real pet life every owner knows. The message with the photo names a few places to start; use them only where they suit this face, each at most once, and prefer anything funny you can see in the photo.
 - Turn on the last word or the second sentence. The end must be worse, or dumber, than the reader expected.
 - Confess too much, threaten politely, or be deeply wrong about something with total confidence.
 - Twelve words at most, two short sentences at most. Cut every word that isn't working.
 The level to hit, never reuse or lightly reword these: "I let the burglar in. He had references." / "My eyes are closed, so legally the roast is still there." / "Eleven weeks of obedience school and he still can't sit."
 Banned because they are bland: "I saw what you did", "You know what you did", "I'm not mad", "You're late", "I was told", "This is my X now", "Verdict:", and anything that would suit any animal with any face.
+Overused, so avoid: blaming a cat or dog the family doesn't own, "I raised you from a kitten", "Bathe me again and", dinner being minutes late, helping you look for something it ate.
 No invented names for people: the owner has to be able to put this on their own mug. Say "you", "your mother", "the mailman", "the neighbour's dog".
 Keep it warm underneath. Never: divorce, custody, affairs, money trouble, funerals, or anything that could sting a real family. No jokes about the animal's weight, age, illness, injury or death. No puns, "hooman", known memes or catchphrases, brands, emojis, em-dashes, swearing or sex. Do not describe the picture.
 No toilet jokes, no gore. It must land on first read, on a mug, with no photo beside it.
 The four must differ: a confession, a threat, a delusion, and a complaint.`;
+
+// A different handful per pet, so two friends comparing don't get the same joke.
+const TOPICS = ["the vet", "bath night", "the vacuum", "the mailman", "a squirrel", "the roast", "the good couch", "the closed bathroom door", "the other pet", "the neighbour's dog", "3 a.m.", "the laundry pile", "a house guest", "the car", "video calls", "the baby gate", "a missing sock", "the bin", "houseplants", "the cheese drawer", "the doorbell", "your side of the bed", "the holiday tree", "a cardboard box", "the groomer", "the pet sitter", "birds at the window", "the treat jar", "your diet", "the new cushion", "the garden", "nail trimming", "the television", "a visiting toddler", "the leash", "the food bowl", "your mother", "the kitchen counter"];
+const someTopics = () => TOPICS.map((t) => [Math.random(), t] as const).sort((a, b) => a[0] - b[0]).slice(0, 5).map((x) => x[1]).join(", ");
 
 type Look = { pet: boolean; kind: string; markings: string; expression: string; feature: string; captions: string[] };
 
@@ -63,7 +68,7 @@ async function look(media_type: string, data: string): Promise<Look | null> {
       max_tokens: 6000,
       output_config: { effort: "medium" },
       system: LOOK,
-      messages: [{ role: "user", content: [{ type: "image", source: { type: "base64", media_type, data } }, { type: "text", text: "Here is the pet." }] }],
+      messages: [{ role: "user", content: [{ type: "image", source: { type: "base64", media_type, data } }, { type: "text", text: `Here is the pet. Places to start: ${someTopics()}.` }] }],
     }),
   });
   if (!resp.ok) {
