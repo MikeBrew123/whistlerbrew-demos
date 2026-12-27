@@ -64,7 +64,7 @@ Exaggerate this most: ${l.feature}
 The head must be at least half the height of the whole drawing, on a tiny body, with big comic distortion, even if the photo shows the full body. Ears are ears, never a hat. Bold black ink outlines, flat bright colours, isolated on a pure plain white background with margin, filling most of the frame. One animal only. Do not add a collar, clothing or props that are not in the photo. If the pet is holding or wearing something, keep it but leave it blank: no logos, labels or brand names. No people, no background scene, no floor, no frame or border, no shadow, no text.${fix ? `\nThe owner looked at an earlier drawing and said this was wrong, so correct it: "${fix}"` : ""}`;
 
 // Flip to true to open the page to everyone (needs Brew's go-ahead: it goes with the new front page).
-const PUBLIC = false;
+const PUBLIC = true;
 const ENLARGER = "recraft-ai/recraft-crisp-upscale";
 const PACK_TTL = 60 * 60 * 24 * 30;
 const devPacks: Map<string, string> = ((globalThis as { mlsPacks?: Map<string, string> }).mlsPacks ??= new Map()); // `next dev` has no KV

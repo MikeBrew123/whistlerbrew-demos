@@ -3,7 +3,6 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="robots" content="noindex, nofollow">
 <title>What is your pet thinking? | My Little Shadow</title>
 <meta name="description" content="Send us a photo of your pet. We draw the face they are making and tell you what they are thinking.">
 <meta property="og:title" content="What is your pet thinking?">
@@ -157,7 +156,7 @@
   <div>Drawn and written by AI, for fun. We use Google Analytics to count visits.</div>
 </footer>
 <script>
-const OPEN = false; // true once Brew opens the page to everyone (with PUBLIC in the API)
+const OPEN = true; // true once Brew opens the page to everyone (with PUBLIC in the API)
 const $ = (id) => document.getElementById(id);
 // The key arrives after the # so it never reaches a server log.
 const fromLink = new URLSearchParams(location.hash.slice(1)).get("k");

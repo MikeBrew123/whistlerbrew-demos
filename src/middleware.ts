@@ -8,6 +8,7 @@ const MOVED: Record<string, string> = {
   "/bridge/index.html": "/bridge",
   "/shadow/index.html": "/",
   "/shadow/": "/",
+  "/shadow/draw.html": "/",
   "/shadow/tell.html": "/tell",
   "/shadow/privacy.html": "/privacy",
   "/shadow/terms.html": "/terms",
@@ -19,12 +20,12 @@ const MOVED: Record<string, string> = {
 
 // Clean addresses on mylittleshadow.com for pages that live under public/shadow/.
 const PAGES: Record<string, string> = {
-  "/": "/shadow/index.html",
+  "/": "/shadow/draw.html",
   "/privacy": "/shadow/privacy.html",
   "/terms": "/shadow/terms.html",
   "/contact": "/shadow/contact.html",
   "/tell": "/shadow/tell.html",
-  // Private caricature test: noindex, and its API needs DRAW_KEY.
+  // Stripe returns to /draw; same page as the front page.
   "/draw": "/shadow/draw.html",
   // Search guides (built from Hazel's drafts by scripts/mls-article.py).
   "/what-would-my-dog-say": "/shadow/articles/what-would-my-dog-say.html",
