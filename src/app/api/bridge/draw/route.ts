@@ -8,6 +8,7 @@ export const runtime = "edge";
 // Until PUBLIC is true it needs header x-draw-key = DRAW_KEY; without it only paid packs open.
 // mode "draw" → Claude reads the photo (markings, expression, captions), then an image model draws the caricature.
 //               body.fix is the owner's "that's not quite them" note for a redraw.
+// mode "status" → whether the artist still has room today, so the page can say so before anyone picks a photo.
 // mode "rate" → "is it them?" / "did you laugh?" / "which would you want?" answers, kept as draw:fb:<time>:<id> in BRIDGE KV for a year.
 // mode "checkout" → Stripe Checkout for the $5 print pack; the drawing and caption wait in KV as pack:<session> for 30 days.
 // mode "pack"     → the paid drawing and caption. mode "big" → the same drawing enlarged for printing.
@@ -15,7 +16,9 @@ export const runtime = "edge";
 
 const MODEL = "claude-opus-5-6"; // much funnier captions than Sonnet in a side by side on ten pets (2026-12-26)
 const ARTIST = "google/nano-banana";
-const DAILY_DRAWINGS = 25; // whole site, about 8 cents each (4 to read and write, 4 to draw)
+// Spending stops by itself. Every attempt counts, about 8 cents each (4 to read and write, 4 to draw).
+const DAILY_DRAWINGS = 10; // under $1 a day
+const TEST_DRAWINGS = 125; // about $10 for the whole live test (Brew, 2026-12-27: don't burn money). Raise only with his OK.
 const MAX_IMAGE_B64 = 2_500_000;
 
 const LOOK = `You brief a caricature artist and write the caption for the print. Look at the photo of someone's pet.
@@ -81,9 +84,22 @@ const PACK: Product = {
 const fail = (error: string, message: string, status: number) => NextResponse.json({ error, message }, { status });
 const LOST_PENCIL = "The artist lost their pencil. Try again in a minute.";
 
+const LOOK_WAIT = 28_000; // normally 9 to 17 seconds; one stalled past 40 on 2026-12-27
+
+// One quiet second try if the reply stalls, breaks or can't be read.
 async function look(media_type: string, data: string): Promise<Look | null> {
+  for (let i = 0; i < 2; i++) {
+    const l = await lookOnce(media_type, data).catch((e) => (console.error("draw: look try", i + 1, String(e)), null));
+    if (l === "refused") return null;
+    if (l) return l;
+  }
+  return null;
+}
+
+async function lookOnce(media_type: string, data: string): Promise<Look | "refused" | null> {
   const resp = await fetch("https://api.anthropic.com/v1/messages", {
     method: "POST",
+    signal: AbortSignal.timeout(LOOK_WAIT),
     headers: { "Content-Type": "application/json", "x-api-key": secret("ANTHROPIC_API_KEY") ?? "", "anthropic-version": "2023-06-01" },
     body: JSON.stringify({
       model: MODEL,
@@ -95,7 +111,7 @@ async function look(media_type: string, data: string): Promise<Look | null> {
   });
   if (!resp.ok) {
     console.error("draw: anthropic", resp.status, (await resp.text()).slice(0, 300));
-    return null;
+    return resp.status >= 400 && resp.status < 429 ? "refused" : null; // no credit or a bad key: trying again won't help
   }
   const reply = await resp.json();
   await tally(kv(), { claude_calls: 1, claude_in: reply?.usage?.input_tokens, claude_out: reply?.usage?.output_tokens });
@@ -146,6 +162,20 @@ async function draw(l: Look, photo: string, fix: string): Promise<string | null>
   let bin = "";
   for (let i = 0; i < bytes.length; i += 0x8000) bin += String.fromCharCode(...bytes.subarray(i, i + 0x8000));
   return `data:${img.headers.get("content-type")?.split(";")[0] ?? "image/jpeg"};base64,${btoa(bin)}`;
+}
+
+const devCounts: Map<string, string> = ((globalThis as { mlsCounts?: Map<string, string> }).mlsCounts ??= new Map()); // `next dev` has no KV
+const bump = async (store: KV | null, k: string, n: number, ttl?: number) =>
+  store ? store.put(k, String(n), ttl ? { expirationTtl: ttl } : undefined) : void devCounts.set(k, String(n));
+
+async function spent(store: KV | null) {
+  const dayKey = `draw:count:${new Date().toISOString().slice(0, 10)}`;
+  const read = async (k: string) => parseInt((store ? await store.get(k) : devCounts.get(k)) ?? "0", 10) || 0;
+  const [today, total] = await Promise.all([read(dayKey), read("draw:total")]);
+  const shut =
+    total >= TEST_DRAWINGS ? "Our artist is taking a break. We'll be back soon." :
+    today >= DAILY_DRAWINGS ? "Our artist draws ten pets a day, and today's ten are done. New spots open tomorrow." : "";
+  return { today, total, dayKey, shut };
 }
 
 const drawingOf = (v: unknown): v is string => typeof v === "string" && v.length < MAX_IMAGE_B64 && /^data:image\/(jpeg|png|webp);base64,[A-Za-z0-9+/=]+$/.test(v);
@@ -209,6 +239,7 @@ export async function POST(req: NextRequest) {
   // Online, the daily cap depends on the store: without it, refuse rather than draw uncapped.
   if (!store && Object.keys(cfEnv()).length) return fail("down", LOST_PENCIL, 503);
 
+  if (body.mode === "status") return NextResponse.json({ shut: (await spent(store)).shut });
   const ip = clientIp(req);
   if (body.mode === "checkout") return buyPack(req, store, body);
   // Testers can open the pack without paying, to check the files.
@@ -230,17 +261,18 @@ export async function POST(req: NextRequest) {
   const m = typeof body.image === "string" ? body.image.match(/^data:(image\/(?:jpeg|png|webp));base64,([A-Za-z0-9+/=]+)$/) : null;
   if (!m || m[2].length > MAX_IMAGE_B64) return fail("photo", "That photo didn't come through. Try another one.", 400);
 
-  const key = `draw:count:${new Date().toISOString().slice(0, 10)}`;
-  const used = parseInt((await store?.get(key)) ?? "0", 10) || 0;
-  if (used >= DAILY_DRAWINGS) return fail("rest", "The artist has drawn all day and gone to bed. Back tomorrow.", 429);
-
+  const { today, total, dayKey, shut } = await spent(store);
+  if (shut) return fail("rest", shut, 429);
   if (!tester && (await overLimit(store, ip, "draw"))) return fail("rest", "That's your free drawings for today. Come back tomorrow for another.", 429);
+
+  // Counted before anything is spent, so photos without a pet and failed drawings count too.
+  await bump(store, dayKey, today + 1, 60 * 60 * 26);
+  await bump(store, "draw:total", total + 1);
 
   const l = await look(m[1], m[2]);
   if (!l) return fail("down", LOST_PENCIL, 502);
   if (!l.pet) return fail("nopet", "We couldn't find a pet in there. Try a photo where their face is easy to see.", 422);
 
-  await store?.put(key, String(used + 1), { expirationTtl: 60 * 60 * 26 });
   const drawing = await draw(l, body.image, String(body.fix ?? "").replace(/["\n]/g, " ").slice(0, 200).trim());
   if (!drawing) return fail("down", LOST_PENCIL, 502);
   await tally(store, { drawings: 1 });

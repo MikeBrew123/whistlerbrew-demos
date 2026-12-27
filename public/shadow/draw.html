@@ -73,10 +73,11 @@
   <section id="locked" hidden><h1>Nothing to see here yet.</h1><p class="lede">This page is a private test. It needs its full link.</p></section>
 
   <section id="start" hidden>
-    <h1>Send us a photo. We'll tell you what they're thinking.</h1>
-    <p class="lede">Pick one where you can see their face, eyes open. The more attitude, the better.</p>
-    <label class="btn primary file">Choose a photo<input id="file" type="file" accept="image/*"></label>
-    <p class="small">Free. Our artist is an AI, and we don't keep your photo.</p>
+    <h1 id="ask">Send us a photo. We'll tell you what they're thinking.</h1>
+    <p class="lede" id="how">Pick one where you can see their face, eyes open. The more attitude, the better.</p>
+    <p id="shut" class="lede" role="status" hidden></p>
+    <label class="btn primary file" id="choose">Choose a photo<input id="file" type="file" accept="image/*"></label>
+    <p class="small" id="free">Free. Our artist is an AI, and we don't keep your photo.</p>
     <div data-watch="examples">
       <h2>What these three were thinking</h2>
       <ul class="eg">
@@ -340,7 +341,7 @@ async function make(fix) {
     const r = await api({ mode: "draw", image: photo, fix });
     if (r.status === 404) { try { localStorage.removeItem("mls-draw"); } catch {} return show("locked"); }
     const d = await r.json();
-    if (!r.ok) throw Object.assign(new Error(d.message), { ours: true });
+    if (!r.ok) { if (d.error === "rest") askShut(); throw Object.assign(new Error(d.message), { ours: true }); }
     drawing = d.drawing; art = await load(drawing);
     await document.fonts.load("40px Anton").catch(() => {});
     $("fix").value = ""; $("sent").textContent = ""; answers = {};
@@ -362,7 +363,7 @@ $("more").onclick = () => { tellOnce("more_captions"); document.querySelectorAll
 $("own").oninput = (e) => { tellOnce("own_caption"); pick(e.target.value.trim(), null); };
 $("fix").oninput = (e) => ($("fixgo").disabled = !e.target.value.trim());
 $("fixgo").onclick = () => make($("fix").value.trim());
-$("again").onclick = () => { tell("another_pet"); art = null; oops(""); show("start"); };
+$("again").onclick = () => { tell("another_pet"); art = null; oops(""); show("start"); askShut(); };
 $("another").onclick = () => { tell("another_pet"); location.href = location.pathname; };
 $("save").onclick = async () => { tell("save_free"); download(await toFile(compose(1200, true), "image/jpeg"), "my-little-shadow.jpg"); };
 document.querySelectorAll(".good").forEach((g) => (g.onclick = () => tell("tap_" + g.dataset.watch)));
@@ -388,10 +389,18 @@ document.querySelectorAll("[data-q] .btn").forEach((b) => (b.onclick = () => {
   if (!("them" in answers && "laugh" in answers)) return;
   api({ mode: "rate", ...answers, caption }).then((r) => ($("sent").textContent = r.ok ? "Got it, thank you." : ""), () => {});
 }));
+// Full for the day, or the test is over: say so before anyone picks a photo.
+const ASK = $("ask").textContent;
+function shutUp(line) {
+  $("shut").textContent = line; $("shut").hidden = !line; $("choose").hidden = $("free").hidden = $("how").hidden = !!line;
+  $("ask").textContent = line ? "The artist has gone to bed." : ASK;
+  if (line) tellOnce("limit_shown");
+}
+const askShut = () => api({ mode: "status" }).then((r) => r.json()).then((d) => shutUp(d.shut || ""), () => {});
 async function begin() {
   if (paid) return openPaid();
   if (!key && !OPEN) return show("locked");
-  show("start");
+  show("start"); askShut();
   if (!q.get("canceled")) return;
   try {
     const d = JSON.parse(sessionStorage.getItem("mls-drawing")); if (!d) return;
