@@ -258,7 +258,7 @@ async function startCheckout(req: NextRequest, kind: Kind) {
     return NextResponse.json({ error: "rest", message: kind.say.rest }, { status: 429 });
   }
   try {
-    return NextResponse.json({ url: await createCheckout(key, req.nextUrl.origin, kind.product) });
+    return NextResponse.json({ url: (await createCheckout(key, req.nextUrl.origin, kind.product)).url });
   } catch (e) {
     console.error("bridge: checkout", kind.product.app, e);
     return NextResponse.json({ error: "veil", message: kind.say.checkout }, { status: 502 });

@@ -1,14 +1,17 @@
 import { NextRequest, NextResponse } from "next/server";
-import { cfEnv, kv, secret, tally } from "../shared";
+import { KV, Product, createCheckout, loadPurchase, savePurchase, validSession } from "../purchase";
+import { cfEnv, clientIp, kv, overLimit, secret, tally } from "../shared";
 
 export const runtime = "edge";
 
-// Private test of the pet caricature (page: /draw, public/shadow/draw.html).
-// Needs header x-draw-key = DRAW_KEY; without it this endpoint doesn't exist.
+// The pet caricature (page: /draw, public/shadow/draw.html).
+// Until PUBLIC is true it needs header x-draw-key = DRAW_KEY; without it only paid packs open.
 // mode "draw" → Claude reads the photo (markings, expression, captions), then an image model draws the caricature.
 //               body.fix is the owner's "that's not quite them" note for a redraw.
 // mode "rate" → "is it them?" / "did you laugh?" / "which would you want?" answers, kept as draw:fb:<time>:<id> in BRIDGE KV for a year.
-// Photos and drawings are never stored here.
+// mode "checkout" → Stripe Checkout for the $5 print pack; the drawing and caption wait in KV as pack:<session> for 30 days.
+// mode "pack"     → the paid drawing and caption. mode "big" → the same drawing enlarged for printing.
+// Photos are never stored. Drawings are stored only when someone goes to checkout.
 
 const MODEL = "claude-opus-5-6"; // much funnier captions than Sonnet in a side by side on ten pets (2026-12-26)
 const ARTIST = "google/nano-banana";
@@ -42,7 +45,7 @@ Banned because they are bland: "I saw what you did", "You know what you did", "I
 Overused, so avoid: blaming a cat or dog the family doesn't own, "I raised you from a kitten", "Bathe me again and", dinner being minutes late, helping you look for something it ate.
 It must be true in ANY home. You know only what is in the photo, so never assume or deny another pet, children, a partner, a parent, a garden, a particular meal, a hobby or how long they have had this animal. Safe ground is what every owner has: a bed, a sofa, a door, a bathroom, a phone, shoes, a fridge, visitors, the vet, work.
 No invented names for people. Say "you", "your boss", "the mailman", "the vet".
-Keep it warm underneath. Never: divorce, custody, affairs, money trouble, funerals, or anything that could sting a real family. No jokes about the animal's weight, age, illness, injury or death. No puns, "hooman", known memes or catchphrases, brands, emojis, em-dashes, swearing or sex. Do not describe the picture.
+Keep it warm underneath. Never: divorce, custody, affairs, money trouble, funerals, or anything that could sting a real family. No jokes about the animal's weight, age, illness, injury or death. No puns, "hooman", known memes or catchphrases, brands, emojis, em-dashes, swearing, sex or innuendo, and nothing about anyone being touched or watched undressed. Do not describe the picture.
 No toilet jokes, no gore. It must land on first read, on a mug, with no photo beside it.
 Every one of the eight is a different joke with a different premise: a different subject, a different place and a different shape of sentence. If the owner rejects one, none of the others may fail for the same reason. No subject word (bath, bed, boss, vet, door, mailman) appears in more than one. Mix confessions, threats, delusions, complaints, announcements and requests.`;
 
@@ -56,6 +59,24 @@ const artistPrompt = (l: Look, fix: string) => `Draw a professional caricature o
 Now push its expression to a ridiculous extreme: ${l.expression}
 Exaggerate this most: ${l.feature}
 The head must be at least half the height of the whole drawing, on a tiny body, with big comic distortion, even if the photo shows the full body. Ears are ears, never a hat. Bold black ink outlines, flat bright colours, isolated on a pure plain white background with margin, filling most of the frame. One animal only. Do not add a collar, clothing or props that are not in the photo. If the pet is holding or wearing something, keep it but leave it blank: no logos, labels or brand names. No people, no background scene, no floor, no frame or border, no shadow, no text.${fix ? `\nThe owner looked at an earlier drawing and said this was wrong, so correct it: "${fix}"` : ""}`;
+
+// Flip to true to open the page to everyone (needs Brew's go-ahead: it goes with the new front page).
+const PUBLIC = false;
+const ENLARGER = "recraft-ai/recraft-crisp-upscale";
+const PACK_TTL = 60 * 60 * 24 * 30;
+const devPacks: Map<string, string> = ((globalThis as { mlsPacks?: Map<string, string> }).mlsPacks ??= new Map()); // `next dev` has no KV
+const PACK: Product = {
+  app: "pet-pack",
+  cents: 500,
+  name: "Pet Print Pack",
+  description: "Your pet's caricature with the caption you picked: a large print file, a cut-out sticker file and a phone wallpaper. Digital download, nothing is shipped.",
+  page: "/draw",
+  displayName: "My Little Shadow",
+  background: "#fff0a8",
+  button: "#1c2140",
+  font: "nunito",
+  suffix: "SHADOW",
+};
 
 const fail = (error: string, message: string, status: number) => NextResponse.json({ error, message }, { status });
 const LOST_PENCIL = "The artist lost their pencil. Try again in a minute.";
@@ -89,12 +110,13 @@ async function look(media_type: string, data: string): Promise<Look | null> {
   }
 }
 
-async function draw(l: Look, photo: string, fix: string): Promise<string | null> {
+// Runs one Replicate model and returns its picture.
+async function replicate(model: string, input: Record<string, unknown>): Promise<Response | null> {
   const headers = { Authorization: `Bearer ${secret("REPLICATE_API_TOKEN") ?? ""}`, "Content-Type": "application/json" };
-  let resp = await fetch(`https://api.replicate.com/v1/models/${ARTIST}/predictions`, {
+  let resp = await fetch(`https://api.replicate.com/v1/models/${model}/predictions`, {
     method: "POST",
     headers: { ...headers, Prefer: "wait=55" },
-    body: JSON.stringify({ input: { prompt: artistPrompt(l, fix), image_input: [photo], aspect_ratio: "1:1", output_format: "jpg" } }),
+    body: JSON.stringify({ input }),
   });
   if (!resp.ok) {
     console.error("draw: replicate", resp.status, (await resp.text()).slice(0, 300));
@@ -112,22 +134,92 @@ async function draw(l: Look, photo: string, fix: string): Promise<string | null>
     return null;
   }
   const img = await fetch(Array.isArray(p.output) ? p.output[0] : p.output);
-  if (!img.ok) return null;
+  return img.ok ? img : null;
+}
+
+const enlarge = async (art: string) => (await replicate(ENLARGER, { image: art }).catch((e) => (console.error("draw: enlarge", e), null)))?.arrayBuffer() ?? null;
+
+async function draw(l: Look, photo: string, fix: string): Promise<string | null> {
+  const img = await replicate(ARTIST, { prompt: artistPrompt(l, fix), image_input: [photo], aspect_ratio: "1:1", output_format: "jpg" });
+  if (!img) return null;
   const bytes = new Uint8Array(await img.arrayBuffer());
   let bin = "";
   for (let i = 0; i < bytes.length; i += 0x8000) bin += String.fromCharCode(...bytes.subarray(i, i + 0x8000));
   return `data:${img.headers.get("content-type")?.split(";")[0] ?? "image/jpeg"};base64,${btoa(bin)}`;
 }
 
+const drawingOf = (v: unknown): v is string => typeof v === "string" && v.length < MAX_IMAGE_B64 && /^data:image\/(jpeg|png|webp);base64,[A-Za-z0-9+/=]+$/.test(v);
+
+// The $5 print pack. The drawing waits in KV under its checkout session, and only a paid session opens it.
+async function buyPack(req: NextRequest, store: KV | null, body: { art?: unknown; caption?: unknown }) {
+  const key = secret("STRIPE_SECRET_KEY");
+  if (!key) return fail("closed", "The till isn't open yet.", 503);
+  if (!drawingOf(body.art)) return fail("photo", "We lost that drawing. Please make it again.", 400);
+  if (await overLimit(store, clientIp(req), "checkout")) return fail("rest", "That's a lot of trips to the till today. Try again tomorrow.", 429);
+  try {
+    const { id, url } = await createCheckout(key, req.nextUrl.origin, PACK);
+    const row = JSON.stringify({ art: body.art, caption: String(body.caption ?? "").slice(0, 90) });
+    if (store) await store.put(`pack:${id}`, row, { expirationTtl: PACK_TTL });
+    else devPacks.set(id, row);
+    return NextResponse.json({ url });
+  } catch (e) {
+    console.error("draw: checkout", e);
+    return fail("down", "Checkout isn't loading right now. Please try again in a moment.", 502);
+  }
+}
+
+async function paidPack(store: KV | null, sid: unknown) {
+  const key = secret("STRIPE_SECRET_KEY");
+  if (!key || !validSession(sid)) return null;
+  const purchase = await loadPurchase(key, store, sid, PACK.app).catch((e) => (console.error("draw: pack", e), null));
+  if (!purchase || purchase.refunded) return null;
+  const row = store ? await store.get(`pack:${sid}`) : devPacks.get(sid);
+  return row ? { sid, purchase, ...(JSON.parse(row) as { art: string; caption: string }) } : null;
+}
+
+async function openPack(store: KV | null, sid: unknown) {
+  const p = await paidPack(store, sid);
+  return p ? NextResponse.json({ art: p.art, caption: p.caption }) : fail("unpaid", "We can't open that pack. If you paid, write to hello@mylittleshadow.com and we'll sort it out.", 402);
+}
+
+// Enlarged once per purchase, then kept with it. If enlarging fails the page falls back to the original drawing.
+async function bigPicture(store: KV | null, sid: unknown) {
+  const p = await paidPack(store, sid);
+  if (!p) return fail("unpaid", "We can't open that pack.", 402);
+  const files = store as unknown as { get(k: string, t: "arrayBuffer"): Promise<ArrayBuffer | null>; put(k: string, v: ArrayBuffer, o: { expirationTtl: number }): Promise<void> } | null;
+  const send = (b: ArrayBuffer) => new Response(b, { headers: { "Content-Type": "image/png", "Cache-Control": "private, no-store" } });
+  const kept = await files?.get(`packbig:${p.sid}`, "arrayBuffer");
+  if (kept) return send(kept);
+  if ((p.purchase.tries ?? 0) >= 5) return fail("down", LOST_PENCIL, 502);
+  await savePurchase(store, p.sid, { ...p.purchase, tries: (p.purchase.tries ?? 0) + 1, used: 1 });
+  const big = await enlarge(p.art);
+  if (!big) return fail("down", LOST_PENCIL, 502);
+  await files?.put(`packbig:${p.sid}`, big, { expirationTtl: PACK_TTL }).catch((e) => console.error("draw: keep big", e));
+  return send(big);
+}
+
 export async function POST(req: NextRequest) {
   const want = secret("DRAW_KEY");
-  if (!want || req.headers.get("x-draw-key") !== want) return new Response(null, { status: 404 });
+  const tester = !!want && req.headers.get("x-draw-key") === want;
   const body = await req.json().catch(() => ({}));
   const store = kv();
+  if (body.mode === "pack") return openPack(store, body.session_id);
+  if (body.mode === "big" && body.session_id) return bigPicture(store, body.session_id);
+  if (!PUBLIC && !tester) return new Response(null, { status: 404 });
   // Online, the daily cap depends on the store: without it, refuse rather than draw uncapped.
   if (!store && Object.keys(cfEnv()).length) return fail("down", LOST_PENCIL, 503);
 
+  const ip = clientIp(req);
+  if (body.mode === "checkout") return buyPack(req, store, body);
+  // Testers can open the pack without paying, to check the files.
+  if (body.mode === "big") {
+    if (!tester || !drawingOf(body.art)) return new Response(null, { status: 404 });
+    const big = await enlarge(body.art);
+    return big ? new Response(big, { headers: { "Content-Type": "image/png" } }) : fail("down", LOST_PENCIL, 502);
+  }
+
   if (body.mode === "rate") {
+    if (!tester && (await overLimit(store, ip, "rate"))) return NextResponse.json({ ok: true });
     const yes = (v: unknown) => (typeof v === "boolean" ? v : null);
     const oneOf = (v: unknown, ok: string[]) => (ok.includes(String(v)) ? v : null);
     const row = { them: yes(body.them), laugh: oneOf(body.laugh, ["loud", "smile", "no"]), want: oneOf(body.want, ["mug", "sticker", "shirt", "picture", "none"]), caption: String(body.caption ?? "").slice(0, 80), note: String(body.note ?? "").slice(0, 300) };
@@ -141,6 +233,8 @@ export async function POST(req: NextRequest) {
   const key = `draw:count:${new Date().toISOString().slice(0, 10)}`;
   const used = parseInt((await store?.get(key)) ?? "0", 10) || 0;
   if (used >= DAILY_DRAWINGS) return fail("rest", "The artist has drawn all day and gone to bed. Back tomorrow.", 429);
+
+  if (!tester && (await overLimit(store, ip, "draw"))) return fail("rest", "That's your free drawings for today. Come back tomorrow for another.", 429);
 
   const l = await look(m[1], m[2]);
   if (!l) return fail("down", LOST_PENCIL, 502);

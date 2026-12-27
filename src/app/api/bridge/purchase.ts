@@ -39,8 +39,11 @@ const devStore = new Map<string, string>(); // `next dev` has no KV
 export const validSession = (sid: unknown): sid is string =>
   typeof sid === "string" && /^cs_(test|live)_[A-Za-z0-9]{10,200}$/.test(sid);
 
+// STRIPE_API_BASE is only ever set on a laptop, to test buying against a pretend Stripe.
+const STRIPE = process.env.STRIPE_API_BASE ?? "https://api.stripe.com";
+
 async function stripe(key: string, method: "GET" | "POST", path: string, form?: Record<string, string>) {
-  const resp = await fetch(`https://api.stripe.com/v1/${path}`, {
+  const resp = await fetch(`${STRIPE}/v1/${path}`, {
     method,
     headers: { Authorization: `Bearer ${key}`, "Content-Type": "application/x-www-form-urlencoded" },
     body: form ? new URLSearchParams(form).toString() : undefined,
@@ -50,7 +53,7 @@ async function stripe(key: string, method: "GET" | "POST", path: string, form?: 
   return data;
 }
 
-export async function createCheckout(key: string, origin: string, product: Product): Promise<string> {
+export async function createCheckout(key: string, origin: string, product: Product): Promise<{ id: string; url: string }> {
   const page = `${origin}${product.page}`;
   const session = await stripe(key, "POST", "checkout/sessions", {
     mode: "payment",
@@ -74,7 +77,7 @@ export async function createCheckout(key: string, origin: string, product: Produ
     "branding_settings[border_style]": "pill",
     "payment_intent_data[statement_descriptor_suffix]": product.suffix,
   });
-  return session.url;
+  return { id: session.id, url: session.url };
 }
 
 const read = async (store: KV | null, k: string) => (store ? store.get(k) : devStore.get(k) ?? null);
