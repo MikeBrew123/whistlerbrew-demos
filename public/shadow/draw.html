@@ -87,6 +87,17 @@
     </div>
   </section>
 
+  <section id="asks" hidden>
+    <div class="was" style="margin:24px 0 0"><img id="askphoto" alt="The photo you chose"><span class="small" id="step"></span></div>
+    <form id="askform" novalidate>
+      <h1><label for="answer" id="askq"></label></h1>
+      <p class="lede" id="askhint"></p>
+      <input id="answer" type="text" autocomplete="off">
+      <div class="row" id="askpick"></div>
+      <p class="row" style="margin-top:18px"><button class="btn primary" id="asknext">Next</button><button class="btn" id="askback" type="button">Back</button></p>
+    </form>
+  </section>
+
   <section id="busy" class="busy" hidden aria-live="polite">
     <h1 id="busyline">Studying the face...</h1>
     <img id="busyphoto" alt="The photo you chose">
@@ -156,13 +167,14 @@
   <div>Drawn and written by AI, for fun. We use Google Analytics to count visits.</div>
 </footer>
 <script>
-const OPEN = true; // true once Brew opens the page to everyone (with PUBLIC in the API)
+const OPEN = true; // open to everyone since 2026-12-27 (with PUBLIC in the API)
+const QUESTIONS_FOR_ALL = false; // testers only until Brew has tried them; the privacy page changes with it
 const $ = (id) => document.getElementById(id);
 // The key arrives after the # so it never reaches a server log.
 const fromLink = new URLSearchParams(location.hash.slice(1)).get("k");
 let key = fromLink;
 try { if (fromLink) localStorage.setItem("mls-draw", fromLink); key = key || localStorage.getItem("mls-draw"); } catch {}
-const show = (id) => { ["locked", "start", "busy", "done", "bought"].forEach((s) => ($(s).hidden = s !== id)); scrollTo(0, 0); };
+const show = (id) => { ["locked", "start", "asks", "busy", "done", "bought"].forEach((s) => ($(s).hidden = s !== id)); scrollTo(0, 0); };
 const oops = (msg) => { $("err").textContent = msg; $("err").hidden = !msg; };
 let photo = "", art = null, drawing = "", caption = "", answers = {}, current = [];
 const q = new URLSearchParams(location.search), paid = q.get("paid"), PRICE = 5;
@@ -331,13 +343,39 @@ function showDrawing(captions, chosen) {
   $("own").value = at < 0 ? chosen : "";
   pick(chosen, btn); show("done");
 }
+// Three quick questions before the drawing. Their words make the captions about this pet.
+const ASKS = [
+  { id: "name", q: "What's their name?", hint: "The full title, if they insist on one.", max: 30, min: 1 },
+  { id: "crime", q: (n) => `What does ${n} do that drives you up the wall?`, hint: "Be specific. We're building a case.", max: 200, min: 4, eg: "Screams at the wall at 3 a.m." },
+  { id: "who", q: (n) => `Who's this picture of ${n} for?`, hint: "", pick: [["me", "Me"], ["gift", "It's a gift"], ["laugh", "Just for a laugh"]] },
+];
+let said = {}, at = 0;
+function ask(i) {
+  at = i; const a = ASKS[i];
+  $("step").textContent = `Question ${i + 1} of ${ASKS.length}`;
+  $("askq").textContent = typeof a.q === "function" ? a.q(said.name) : a.q;
+  $("askhint").textContent = a.hint; $("askhint").hidden = !a.hint;
+  $("answer").hidden = $("asknext").hidden = !!a.pick; $("askback").hidden = !i;
+  $("askpick").replaceChildren(...(a.pick || []).map(([v, t]) => { const b = document.createElement("button"); b.type = "button"; b.className = "btn"; b.textContent = t; b.onclick = () => answer(v); return b; }));
+  if (!a.pick) { $("answer").value = said[a.id] || ""; $("answer").maxLength = a.max; $("answer").placeholder = a.eg || ""; }
+  $("asknext").disabled = !a.pick && $("answer").value.trim().length < a.min;
+  show("asks"); if (!a.pick) $("answer").focus();
+}
+function answer(v) {
+  const a = ASKS[at]; said[a.id] = v; tell("answered_" + a.id); if (a.pick) tell("for_" + v);
+  at < ASKS.length - 1 ? ask(at + 1) : make("");
+}
+$("answer").oninput = () => { said[ASKS[at].id] = $("answer").value; $("asknext").disabled = $("answer").value.trim().length < ASKS[at].min; };
+$("askform").onsubmit = (e) => { e.preventDefault(); const v = $("answer").value.trim(); if (!ASKS[at].pick && v.length >= ASKS[at].min) answer(v); };
+$("askback").onclick = () => ask(at - 1);
+
 async function make(fix) {
   oops(""); tell(fix ? "redraw_start" : "draw_start"); $("busyphoto").src = $("photo").src = photo; show("busy");
   const lines = ["Studying the face...", "Reading that expression...", "Sharpening the pencil...", "Getting the ears right..."]; let n = 0;
   $("busyline").textContent = lines[0];
   const ticker = setInterval(() => ($("busyline").textContent = lines[++n % lines.length]), 4000);
   try {
-    const r = await api({ mode: "draw", image: photo, fix });
+    const r = await api({ mode: "draw", image: photo, fix, told: said });
     if (r.status === 404) { try { localStorage.removeItem("mls-draw"); } catch {} return show("locked"); }
     const d = await r.json();
     if (!r.ok) { if (d.error === "rest") askShut(); throw Object.assign(new Error(d.message), { ours: true }); }
@@ -356,7 +394,8 @@ async function make(fix) {
 $("file").onchange = async (e) => {
   const file = e.target.files[0]; if (!file) return;
   try { photo = await shrink(file); } catch { return oops("We couldn't open that photo. Try a JPG, or a screenshot of it."); } finally { e.target.value = ""; }
-  art = null; make("");
+  art = null; oops(""); said = {}; $("askphoto").src = photo;
+  if (key || QUESTIONS_FOR_ALL) { tell("questions_start"); ask(0); } else make("");
 };
 $("more").onclick = () => { tellOnce("more_captions"); document.querySelectorAll("#caps .btn").forEach((b) => (b.hidden = false)); $("more").hidden = true; };
 $("own").oninput = (e) => { tellOnce("own_caption"); pick(e.target.value.trim(), null); };
