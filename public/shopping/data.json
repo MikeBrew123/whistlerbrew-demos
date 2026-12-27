@@ -76,7 +76,7 @@
       },
       {
        "store": "Independent",
-       "name": "PC\u00ae FREE FROM\u00ae LEAN GROUND BEEF, 454 G",
+       "name": "PC® FREE FROM® LEAN GROUND BEEF, 454 G",
        "price": "$10.00",
        "per": 9.99,
        "sale": true,
@@ -559,7 +559,7 @@
      "stores": [
       {
        "store": "Independent",
-       "name": "PC\u00ae BACON, 375 G",
+       "name": "PC® BACON, 375 G",
        "price": "2/ $14.00 or $7.50 ea.",
        "per": 8.47,
        "sale": true,
@@ -571,7 +571,7 @@
      "south": {
       "town": "Vancouver",
       "store": "Real Canadian Superstore",
-      "name": "NO NAME\u00ae MEATBALLS FROZEN, 680 G OR MITCHELL'S HERITAGE THIC",
+      "name": "NO NAME® MEATBALLS FROZEN, 680 G OR MITCHELL'S HERITAGE THIC",
       "per": 6.67,
       "price": "SALE $10.00",
       "pct": 21
@@ -665,7 +665,7 @@
      "south": {
       "town": "Squamish",
       "store": "Walmart",
-      "name": "Your Fresh Market\u2122 Atlantic salmon portion",
+      "name": "Your Fresh Market™ Atlantic salmon portion",
       "per": 19.5,
       "price": "$19.50 lb",
       "pct": 22
@@ -677,7 +677,7 @@
      "stores": [
       {
        "store": "Independent",
-       "name": "PC\u00ae FREE FROM\u00ae GROUND LAMB, 454 G",
+       "name": "PC® FREE FROM® GROUND LAMB, 454 G",
        "price": "$16.50",
        "per": 16.49,
        "sale": true,
@@ -735,7 +735,7 @@
       },
       {
        "store": "FreshSt",
-       "name": "Republica Coffee Roasters - Organic The Lion\u2019s Den Blend - Light Roast 454g",
+       "name": "Republica Coffee Roasters - Organic The Lion’s Den Blend - Light Roast 454g",
        "price": "$20.99",
        "was": null,
        "per": 4.62,
@@ -768,7 +768,7 @@
      "everyday": {
       "store": "FreshSt",
       "per": 4.62,
-      "name": "Republica Coffee Roasters - Organic The Lion\u2019s Den Blend - L"
+      "name": "Republica Coffee Roasters - Organic The Lion’s Den Blend - L"
      },
      "pct_cheaper": 35,
      "next_store": "FreshSt"
@@ -857,7 +857,7 @@
       },
       {
        "store": "Independent",
-       "name": "PC\u00ae BUTTER QUARTERS, 454 G",
+       "name": "PC® BUTTER QUARTERS, 454 G",
        "price": "$7.00",
        "per": 1.54,
        "sale": true,
@@ -966,7 +966,7 @@
       },
       {
        "store": "Independent",
-       "name": "LIBERT\u00c9 GREEK YOGURT 760 G OR MEDITERRANEAN YOGURT 900 G OR PC\u00ae ORANGE JUICE 2,5",
+       "name": "LIBERTÉ GREEK YOGURT 760 G OR MEDITERRANEAN YOGURT 900 G OR PC® ORANGE JUICE 2,5",
        "price": "$7.00",
        "per": 0.92,
        "sale": true,
@@ -995,6 +995,27 @@
       "price": "$3.47",
       "pct": 26
      }
+    }
+   ]
+  },
+  {
+   "title": "Low-carb veg and keto",
+   "note": "Keto staples, tracked for sale prices. Added Dec 2026 when Brew moved to keto with workout carbs kept low.",
+   "items": [
+    {
+     "item": "Avocado",
+     "unit": "/ea",
+     "stores": []
+    },
+    {
+     "item": "Spinach",
+     "unit": "/ea",
+     "stores": []
+    },
+    {
+     "item": "Asparagus",
+     "unit": "/lb",
+     "stores": []
     }
    ]
   },
