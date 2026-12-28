@@ -168,7 +168,7 @@
 </footer>
 <script>
 const OPEN = true; // open to everyone since 2026-12-27 (with PUBLIC in the API)
-const QUESTIONS_FOR_ALL = false; // testers only until Brew has tried them; the privacy page changes with it
+const QUESTIONS_FOR_ALL = true; // on for everyone since 2026-12-28 (Brew)
 const $ = (id) => document.getElementById(id);
 // The key arrives after the # so it never reaches a server log.
 const fromLink = new URLSearchParams(location.hash.slice(1)).get("k");
