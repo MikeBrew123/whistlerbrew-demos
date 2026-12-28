@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-27T07:02-07:00",
+ "updated": "2026-12-28T07:04-07:00",
  "season": {
   "label": "2026-27 season",
   "status": "Season on 🔥",
-  "note": "The defending champions were 4-6 and in 6th place, inside the playoff zone, after Serie 5; no game results were found for Series 2 to 4."
+  "note": "The defending champions were 4-6 and in 6th place after Serie 5, then swept Compostela on Dec 26-27; the team's full schedule is an image that could not be read, and no scores were found for Series 2 to 4."
  },
  "manager": "César López Andrade",
  "games": [
@@ -26,8 +26,8 @@
    "venue": "Unidad Deportiva Agustín Flores Contreras, Puerto Vallarta",
    "round": "Serie 1",
    "result": "L 3-6",
-   "note": "Season opener. One sentence in Tribuna's recap says Delfines scored five runs, but its headline and NTV both report 6-3. Venue and time are from Tribuna's preview.",
-   "url": "https://ntv.com.mx/2026/11/17/puerto-vallarta-y-compostela-arrancan-con-dos-triunfos-en-la-liga-nayarita-de-beisbol/"
+   "note": "Season opener. One sentence in Tribuna's report says Delfines scored five runs, but its headline and other coverage say 6-3.",
+   "url": "https://tribunadelabahia.com.mx/delfines-puerto-vallarta-vence-jaibos-sayulita/"
   },
   {
    "date": "2026-11-15",
@@ -37,7 +37,7 @@
    "venue": "Estadio Manuel Rodríguez Sánchez, Sayulita",
    "round": "Serie 1",
    "result": "L 4-10",
-   "note": "Home opener. Delfines swept the series. Time and ballpark are from the team's schedule post.",
+   "note": "Home opener, and Delfines swept the series. Time and home site are from the team's schedule post; a Tribuna report had placed this game in Puerto Vallarta.",
    "url": "https://tribunadelabahia.com.mx/puerto-vallarta-delfines-victoria-serie-linabe/"
   },
   {
@@ -48,7 +48,7 @@
    "venue": "Estadio Manuel Rodríguez Sánchez, Sayulita",
    "round": "Serie 5",
    "result": "W 11-3",
-   "note": "The team says this win evened the series. Date is the post date, and the round is inferred from the Dec 12-13 Serie 5 weekend. No score found for the earlier game.",
+   "note": "The team says this win evened the series. Date is the post date and the round is inferred. No score was found for the earlier game.",
    "url": "https://www.instagram.com/p/Dg6ce65ObpE/"
   },
   {
@@ -59,7 +59,7 @@
    "venue": "Tepic (stadium not named)",
    "round": "Serie 6",
    "result": null,
-   "note": "Postponed: Serie 6 was suspended over the rain forecast. It had been set for 5:00 PM Tepic time (listed as 6:00 PM Bahía de Banderas). No new date found.",
+   "note": "Postponed: Serie 6 was suspended over the rain forecast. The team listed it as 5:00 PM Tepic time, 6:00 PM Bahía de Banderas. No new date found.",
    "url": "https://www.instagram.com/p/DhD7hmtRp0P/"
   },
   {
@@ -91,9 +91,9 @@
    "home": true,
    "venue": "Estadio Manuel Rodríguez Sánchez, Sayulita",
    "round": "Serie 7",
-   "result": null,
-   "note": "Game 2 of the series. No result found yet.",
-   "url": "https://www.instagram.com/p/DhT_OYaB9X0/"
+   "result": "W 3-0",
+   "note": "Game 2 of the series, completing what the team called its first series sweep.",
+   "url": "https://www.instagram.com/jaibosdesayulita/reel/Dhd8hKChCBg/"
   },
   {
    "date": "2027-01-03",
@@ -103,7 +103,7 @@
    "venue": "Estadio Manuel Rodríguez Sánchez, Sayulita",
    "round": "",
    "result": null,
-   "note": "From a local events guide, which says the team will announce any time change. No team or league post naming this game was found.",
+   "note": "From a local events guide that cites the team's schedule post. The team announces any time change during game week.",
    "url": "https://sayulitaguide.com/es/listing/jaibos-home-game-2027-01-03"
   }
  ],
@@ -163,6 +163,13 @@
    "from": "",
    "number": "",
    "url": "https://www.instagram.com/jaibosdesayulita/reel/Dhb94ZZMEi2/"
+  },
+  {
+   "name": "Hans Chacón",
+   "pos": "",
+   "from": "",
+   "number": "",
+   "url": "https://www.instagram.com/jaibosdesayulita/reel/DhdvTiBB2-L/"
   }
  ],
  "standouts": [
@@ -226,8 +233,14 @@
   {
    "name": "Andy Vásquez",
    "pos": "SS",
-   "line": "HR with two on at Compostela, Dec 26 (single game)",
+   "line": "Three-run HR at Compostela, Dec 26 (single game)",
    "url": "https://www.instagram.com/jaibosdesayulita/reel/DhbzEB0sdk5/"
+  },
+  {
+   "name": "Andy Vásquez",
+   "pos": "SS",
+   "line": "RBI hit in the 3rd vs Compostela, Dec 27 (single game)",
+   "url": "https://www.instagram.com/jaibosdesayulita/reel/DhdvTiBB2-L/"
   },
   {
    "name": "Fermín López",
@@ -240,6 +253,12 @@
    "pos": "2B",
    "line": "HR vs Tecuala, Dec 13 (single game)",
    "url": "https://www.instagram.com/p/Dg6ce65ObpE/"
+  },
+  {
+   "name": "Samuel Hernández",
+   "pos": "2B",
+   "line": "RBI hit in the 5th at Compostela, Dec 26 (single game)",
+   "url": "https://www.instagram.com/jaibosdesayulita/reel/DhbvFYkRM19/"
   },
   {
    "name": "Samuel Zamudio",
@@ -328,6 +347,12 @@
  "season_from": "2026-09-01",
  "news": [
   {
+   "date": "2026-12-27",
+   "team": "Jaibos de Sayulita",
+   "headline": "Jaibos beat Compostela 3-0 in Sayulita to complete what the team called its first series sweep.",
+   "url": "https://www.instagram.com/jaibosdesayulita/reel/Dhd8hKChCBg/"
+  },
+  {
    "date": "2026-12-26",
    "team": "Jaibos de Sayulita",
    "headline": "Jaibos won 19-12 at Compostela to open Serie 7, with home runs from Fermín López and Andy Vásquez.",
@@ -336,7 +361,7 @@
   {
    "date": "2026-12-19",
    "team": "LINABE",
-   "headline": "The league suspended the Dec 20 games because of weather across Nayarit, with new dates to be announced.",
+   "headline": "The league suspended the Dec 20 games because of weather.",
    "url": "https://www.instagram.com/p/DhJuZaOPQxz/"
   },
   {
@@ -360,7 +385,7 @@
   {
    "date": "2026-11-16",
    "team": "Jaibos de Sayulita",
-   "headline": "Bahía de Banderas mayor Héctor Santana attended the season start in Sayulita and wished the Jaibos a second straight title.",
+   "headline": "Bahía de Banderas mayor Héctor Santana attended the season start in Sayulita and said the Jaibos could contend for a second straight title.",
    "url": "https://www.bahiadebanderas.gob.mx/hector-santana-acompana-el-arranque-de-la-liga-de-beisbol-2026-2027/"
   },
   {
@@ -368,12 +393,6 @@
    "team": "LINABE",
    "headline": "The league presented its 2026-27 season with nine teams, and its president cited more than 96,000 fans over 111 games, apparently last season.",
    "url": "https://ntv.com.mx/2026/11/13/presentan-nueva-temporadade-la-liga-nayarita-de-beisbol-german-jimenez-camarena-para-la-temporada-2026-2027/"
-  },
-  {
-   "date": "2026-11-09",
-   "team": "Jaibos de Sayulita",
-   "headline": "Jaibos released their 2026-27 schedule, with home games starting at 1:00 p.m. at Estadio Manuel Rodríguez Sánchez.",
-   "url": "https://www.instagram.com/p/DfiLGavRRre/"
   }
  ],
  "opponents": {
