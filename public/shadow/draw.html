@@ -187,7 +187,9 @@ const count = !key && location.hostname === "mylittleshadow.com";
 if (count) {
   const ga = document.createElement("script"); ga.async = true; ga.src = "https://www.googletagmanager.com/gtag/js?id=G-6KL3XFSD8V";
   document.head.appendChild(ga); gtag("js", new Date());
-  gtag("config", "G-6KL3XFSD8V", { page_location: location.origin + location.pathname });
+  // Shared posts link to /?p=<name>, so reports show which post brought someone. Nothing else from the address is sent.
+  const post = (q.get("p") || "").replace(/[^a-z0-9-]/g, "").slice(0, 20);
+  gtag("config", "G-6KL3XFSD8V", { page_location: location.origin + location.pathname + (post && `?utm_source=petpost&utm_medium=social&utm_campaign=${post}`) });
 }
 const told = new Set();
 const tell = (name, extra) => gtag("event", name, extra || {});
