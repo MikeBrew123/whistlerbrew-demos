@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T17:01:25.981Z",
+  "updated_at": "2026-12-28T23:01:25.797Z",
   "fires": [
     {
       "country": "Belgium",
@@ -213,11 +213,11 @@
     "rerouted": 0,
     "notes": [
       "No new articles provided in input",
-      "All 27 existing fires retained as Active status",
-      "No fires exceeded 60-day containment threshold for removal",
+      "All 27 fires preserved from existing_fires - all marked Active",
+      "No containment dates provided to evaluate 60-day threshold",
       "All images preserved from existing data",
-      "No deduplication required - no duplicate sources",
-      "No rerouting needed between buckets"
+      "No duplicates to merge",
+      "No misrouted items detected"
     ]
   }
 }
