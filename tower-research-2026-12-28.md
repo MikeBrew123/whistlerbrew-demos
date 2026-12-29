@@ -1,0 +1,5 @@
+k06Abv0PlfA | Summerland Family Faces Long Road to Rebuild After Wildfire | Rogers tv | 2:31 | 2026-12-23 | BC | Summerland family on insurance and temporary housing four months after losing their home
+6P-j0m7R-Yc | Our stories: What Global BC reporters witnessed as the Bald Range wildfire unfolded | Global News | 5:25 | 2026-12-26 | BC | Global BC reporters recall covering the Bald Range wildfire
+EojPEmizAiY | OEH Seminar-Public clean air spaces: effectiveness for reducing harms from wildfire smoke | UBC School of Population and Public Health | 34:12 | 2026-12-24 | BC | UBC seminar on how well public clean air spaces reduce harm from wildfire smoke
+6bI6kunBE0I | Look back at the 2026 wildfire season that destroyed a community in northwestern Ontario | APTN News | 25:45 | 2026-12-24 | Canada | APTN's look back at the northwestern Ontario fires that destroyed a First Nations community
+SBM3oXHWPms | How a decades-old beaver dam is helping Nova Scotia firefighters battle wildfires | Global News | 3:51 | 2026-12-25 | Canada | Beaver dam reservoir used as a rural water supply for Nova Scotia firefighters
