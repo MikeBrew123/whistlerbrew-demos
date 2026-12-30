@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-29T07:05-07:00",
+ "updated": "2026-12-30T07:06-07:00",
  "season": {
   "label": "2026-27 season",
   "status": "Season on 🔥",
-  "note": "Sayulita opened away at Puerto Vallarta on Nov 14, but the text sources found give no scores for Nov 21 to Dec 5 and no games after Jan 3."
+  "note": "Sayulita opened away at Puerto Vallarta on Nov 14 and was 6-6, in sixth place, after Series 7; no scores were found for Nov 21 to Dec 13."
  },
  "manager": "César López Andrade",
  "games": [
@@ -125,7 +125,7 @@
    "venue": "Estadio Manuel Rodríguez Sánchez, Sayulita",
    "round": "Series 7",
    "result": "W 3-0",
-   "note": "Completed the team's first series sweep of the season.",
+   "note": "Completed the team's first series sweep of the season; the scheduled time is from https://www.instagram.com/jaibosdesayulita/p/DhcCSftOVfc/",
    "url": "https://www.instagram.com/jaibosdesayulita/reel/Dhd8hKChCBg/"
   },
   {
@@ -171,6 +171,13 @@
   },
   {
    "name": "Donnet Zamudio",
+   "pos": "P",
+   "from": "",
+   "number": "",
+   "url": "https://www.instagram.com/sayulitaisthebest/p/DhgS7uXHUZE/"
+  },
+  {
+   "name": "Emilio Ramos",
    "pos": "P",
    "from": "",
    "number": "",
@@ -264,7 +271,7 @@
   {
    "name": "S. Zamudio",
    "pos": "",
-   "line": "1 HR in the Dec 6 extra-inning loss (single game, not a season total)",
+   "line": "1 HR in the Dec 6 extra-inning loss (single game; name taken from a tagged handle)",
    "url": "https://www.instagram.com/sayulitaisthebest/p/DgqDhuYGBbL/"
   },
   {
@@ -276,7 +283,13 @@
   {
    "name": "Donnet Zamudio",
    "pos": "P",
-   "line": "7 shutout innings on Dec 27 vs Compostela (single game)",
+   "line": "7 shutout innings on Dec 27 vs Compostela (single game; name taken from a tagged handle)",
+   "url": "https://www.instagram.com/sayulitaisthebest/p/DhgS7uXHUZE/"
+  },
+  {
+   "name": "Emilio Ramos",
+   "pos": "P",
+   "line": "Save on Dec 27 vs Compostela (single game; name taken from a tagged handle)",
    "url": "https://www.instagram.com/sayulitaisthebest/p/DhgS7uXHUZE/"
   },
   {
@@ -348,6 +361,12 @@
  "season_from": "2026-09-01",
  "news": [
   {
+   "date": "2026-12-29",
+   "team": "Jaibos de Sayulita",
+   "headline": "The Jaibos are 6-6 and in sixth place after Series 7, one game off the lead and still in the playoff race.",
+   "url": "https://www.instagram.com/jaibosdesayulita/p/DhireMQxxuw/"
+  },
+  {
    "date": "2026-12-27",
    "team": "Jaibos de Sayulita",
    "headline": "The Jaibos beat Compostela 3-0 at home to complete their first series sweep of the season.",
@@ -368,13 +387,13 @@
   {
    "date": "2026-11-13",
    "team": "Liga Nayarita de Béisbol",
-   "headline": "The league presented its 2026-27 season with nine teams, including the Jaibos, and handed out uniforms.",
+   "headline": "The league presented its 2026-27 season with nine teams, including the Jaibos.",
    "url": "https://ntv.com.mx/2026/11/13/presentan-nueva-temporadade-la-liga-nayarita-de-beisbol-german-jimenez-camarena-para-la-temporada-2026-2027/"
   },
   {
    "date": "2026-11-09",
    "team": "Jaibos de Sayulita",
-   "headline": "The Jaibos released their 2026-27 schedule, with home games starting at 1:00 p.m. at Estadio Manuel Rodríguez Sánchez.",
+   "headline": "The Jaibos released their 2026-27 schedule, with home games starting at 1:00 p.m.",
    "url": "https://www.instagram.com/p/DfiLGavRRre/"
   },
   {
@@ -388,12 +407,6 @@
    "team": "Delfines de Puerto Vallarta",
    "headline": "Delfines manager Osiris García blamed last season's lost final on baseball fights, after his club split two preseason games with LMP side Charros de Jalisco.",
    "url": "https://noticiasal.com.mx/index.php/2026/10/08/delfines-de-vallarta-muestran-nivel-de-liga-mexicana-y-serie-del-pacifico/"
-  },
-  {
-   "date": "2026-04-12",
-   "team": "Jaibos de Sayulita",
-   "headline": "Sayulita kept celebrating its first championship with fans in the streets.",
-   "url": "https://tribunadelabahia.com.mx/jaibos-sayulita-campeonato-liga-nayarita-celebracion/"
   }
  ],
  "opponents": {
