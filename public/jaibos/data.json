@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-30T07:06-07:00",
+ "updated": "2026-12-31T07:06-07:00",
  "season": {
   "label": "2026-27 season",
   "status": "Season on 🔥",
-  "note": "Sayulita opened away at Puerto Vallarta on Nov 14 and was 6-6, in sixth place, after Series 7; no scores were found for Nov 21 to Dec 13."
+  "note": "Sayulita opened away at Puerto Vallarta on Nov 14 and was 6-6, in sixth place, after Series 7; several results from Nov 21 to Dec 13 were not found."
  },
  "manager": "César López Andrade",
  "games": [
@@ -37,7 +37,7 @@
    "venue": "Unidad Deportiva Agustín Flores Contreras, Puerto Vallarta",
    "round": "Series 1",
    "result": "L 3-6",
-   "note": "Time and ballpark are from the published preview: https://tribunadelabahia.com.mx/delfines-puerto-vallarta-jaibos-sayulita-serie/",
+   "note": "Scheduled time and ballpark are from https://tribunadelabahia.com.mx/delfines-puerto-vallarta-jaibos-sayulita-serie/",
    "url": "https://ntv.com.mx/2026/11/17/puerto-vallarta-y-compostela-arrancan-con-dos-triunfos-en-la-liga-nayarita-de-beisbol/"
   },
   {
@@ -59,7 +59,7 @@
    "venue": "Estadio Manuel Rodríguez Sánchez, Sayulita",
    "round": "Regular season",
    "result": null,
-   "note": "Scheduled game; no published score found.",
+   "note": "A Nov 22 post reports an 8-7 walk-off Jaibos win without naming the opponent or game date, so it is not confirmed as this game: https://www.instagram.com/tavo52506/reel/DgEcNH8RjYN/",
    "url": "https://sayulitaguide.com/en/listing/jaibos-home-game-2026-11-22"
   },
   {
@@ -103,7 +103,7 @@
    "venue": "Estadio Manuel Rodríguez Sánchez, Sayulita",
    "round": "Series 6",
    "result": null,
-   "note": "The league suspended Series 6 that weekend over the rain forecast, with a new date to be confirmed: https://ntv.com.mx/2026/12/18/se-suspende-la-serie-6-de-la-liga-nayarita-de-beisbol/",
+   "note": "Not played as scheduled: the league suspended Series 6 over the rain forecast, with a new date to be confirmed: https://ntv.com.mx/2026/12/18/se-suspende-la-serie-6-de-la-liga-nayarita-de-beisbol/",
    "url": "https://sayulitaguide.com/en/listing/jaibos-home-game-2026-12-20"
   },
   {
@@ -114,7 +114,7 @@
    "venue": "Estadio Gilberto Flores Muñoz, Compostela",
    "round": "Series 7",
    "result": "W 19-12",
-   "note": "Uziel Flores was the winning pitcher; Fermín López and Andy Vásquez homered.",
+   "note": "Night game; Uziel Flores was the winning pitcher, and Fermín López and Andy Vásquez homered.",
    "url": "https://www.instagram.com/jaibosdesayulita/p/DhcCSftOVfc/"
   },
   {
@@ -136,11 +136,18 @@
    "venue": "Estadio Manuel Rodríguez Sánchez, Sayulita",
    "round": "Regular season",
    "result": null,
-   "note": "Upcoming; the team posts any time changes on its social media during game week.",
+   "note": "Upcoming; the team posts any changes on its social media during game week.",
    "url": "https://sayulitaguide.com/en/listing/jaibos-home-game-2027-01-03"
   }
  ],
  "roster": [
+  {
+   "name": "S. Zamudio",
+   "pos": "C",
+   "from": "",
+   "number": "",
+   "url": "https://www.instagram.com/tavo52506/reel/Df5K1k8CfGD/"
+  },
   {
    "name": "Andy Vásquez",
    "pos": "SS",
@@ -163,6 +170,13 @@
    "url": "https://www.instagram.com/jaibosdesayulita/p/DhcCSftOVfc/"
   },
   {
+   "name": "Issac Colmenares",
+   "pos": "",
+   "from": "",
+   "number": "",
+   "url": "https://www.instagram.com/sayulitaisthebest/p/DgqDhuYGBbL/"
+  },
+  {
    "name": "Uziel Flores",
    "pos": "P",
    "from": "",
@@ -182,20 +196,6 @@
    "from": "",
    "number": "",
    "url": "https://www.instagram.com/sayulitaisthebest/p/DhgS7uXHUZE/"
-  },
-  {
-   "name": "S. Zamudio",
-   "pos": "",
-   "from": "",
-   "number": "",
-   "url": "https://www.instagram.com/sayulitaisthebest/p/DgqDhuYGBbL/"
-  },
-  {
-   "name": "Issac Colmenares",
-   "pos": "",
-   "from": "",
-   "number": "",
-   "url": "https://www.instagram.com/sayulitaisthebest/p/DgqDhuYGBbL/"
   }
  ],
  "standouts": [
@@ -263,6 +263,12 @@
    "url": "https://www.instagram.com/jaibosdesayulita/reel/DhdvTiBB2-L/"
   },
   {
+   "name": "Andy Vásquez",
+   "pos": "SS",
+   "line": "Walk-off in an 8-7 win posted Nov 22 (single game; name taken from a tagged handle)",
+   "url": "https://www.instagram.com/tavo52506/reel/DgEcNH8RjYN/"
+  },
+  {
    "name": "Fermín López",
    "pos": "",
    "line": "1 HR on Dec 26 at Compostela (single game, not a season total)",
@@ -270,7 +276,7 @@
   },
   {
    "name": "S. Zamudio",
-   "pos": "",
+   "pos": "C",
    "line": "1 HR in the Dec 6 extra-inning loss (single game; name taken from a tagged handle)",
    "url": "https://www.instagram.com/sayulitaisthebest/p/DgqDhuYGBbL/"
   },
@@ -283,13 +289,13 @@
   {
    "name": "Donnet Zamudio",
    "pos": "P",
-   "line": "7 shutout innings on Dec 27 vs Compostela (single game; name taken from a tagged handle)",
+   "line": "7 shutout innings, apparently on Dec 27 vs Compostela (single game; name taken from a tagged handle)",
    "url": "https://www.instagram.com/sayulitaisthebest/p/DhgS7uXHUZE/"
   },
   {
    "name": "Emilio Ramos",
    "pos": "P",
-   "line": "Save on Dec 27 vs Compostela (single game; name taken from a tagged handle)",
+   "line": "1 save, apparently on Dec 27 vs Compostela (single game; name taken from a tagged handle)",
    "url": "https://www.instagram.com/sayulitaisthebest/p/DhgS7uXHUZE/"
   },
   {
