@@ -1,156 +1,155 @@
 {
- "headline_en": "Last day of 2026: chilaquiles first, fireworks last!",
- "headline_es": "Último día de 2026: ¡primero chilaquiles, al final fuegos artificiales!",
- "weather_en": "Sunny, high 25.5°C, water 28°C, waves 1.3 to 1.5 m (a bit big for first-timers), moderate UV, sunset 18:31.",
- "weather_es": "Soleado, máxima de 25.5°C, agua a 28°C, olas de 1.3 a 1.5 m (algo grandes para principiantes), UV moderado, atardecer 18:31.",
+ "headline_en": "New year, new tan: market, shade, margaritas and a bonfire to kick off 2027!",
+ "headline_es": "¡Año nuevo, bronceado nuevo: mercado, sombrita, margaritas y fogata para arrancar el 2027!",
+ "weather_en": "Sunny, 26°C, no rain, 28°C water, 1.3 m waves (a bit big for beginners), UV 6, sunset 18:31.",
+ "weather_es": "Soleado, 26°C, sin lluvia, agua a 28°C, olas de 1.3 m (algo grandes para principiantes), UV 6, atardecer 18:31.",
  "stops": [
   {
    "time": "08:45",
    "kind": "breakfast",
-   "place": "El Espresso",
-   "title_en": "Chilaquiles on the plaza",
-   "title_es": "Chilaquiles en la plaza",
-   "why_en": "It's a plaza favorite that fills up fast, and afterward you can get pesos at Kapital Bank (choose 'decline conversion') since banks close tomorrow.",
-   "why_es": "Es un favorito de la plaza que se llena rápido, y después puedes sacar pesos en Kapital Bank (elige 'rechazar conversión') porque mañana cierran los bancos.",
-   "order_en": "Chilaquiles",
-   "order_es": "Chilaquiles",
+   "place": "Hotelito Los Sueños",
+   "title_en": "Slow New Year's breakfast",
+   "title_es": "Desayuno tranqui de Año Nuevo",
+   "why_en": "It's a quiet way to start the year, and the breakfast buffet (served until 11:30) is what people rave about.",
+   "why_es": "Es una forma tranquila de empezar el año, y el buffet de desayuno (hasta las 11:30) es lo que más recomienda la gente.",
+   "order_en": "Breakfast buffet",
+   "order_es": "Buffet de desayuno",
    "swap": {
-    "place": "Northswell Cafe",
-    "title_en": "Vegan breakfast",
-    "title_es": "Desayuno vegano",
-    "why_en": "A bright, casual cafe where people love the vegan breakfast.",
-    "why_es": "Un café luminoso y relajado donde encanta el desayuno vegano."
+    "place": "El Espresso",
+    "title_en": "Plaza chilaquiles",
+    "title_es": "Chilaquiles en la plaza",
+    "why_en": "Pick this plaza cafe if you'd rather be in the middle of the action, but it fills up fast.",
+    "why_es": "Elige este café de la plaza si prefieres estar en pleno ambiente, aunque se llena rápido."
    }
   },
   {
    "time": "10:15",
+   "kind": "event",
+   "place": "Mercado del Pueblo",
+   "title_en": "Friday market",
+   "title_es": "Mercado del viernes",
+   "why_en": "This is the Friday ritual, with local food, produce and crafts from 10:00 to 14:00.",
+   "why_es": "Es el ritual de los viernes, con comida local, productos frescos y artesanías de 10:00 a 14:00.",
+   "order_en": "Browse the local food, produce and crafts",
+   "order_es": "Date una vuelta por la comida local, los productos y las artesanías",
+   "swap": {
+    "place": "M&F Coffee Roasters",
+    "title_en": "Quiet coffee break",
+    "title_es": "Cafecito tranquilo",
+    "why_en": "If crowds aren't your thing this morning, settle in at this small specialty roastery.",
+    "why_es": "Si hoy no se te antoja el gentío, quédate en este pequeño tostador de especialidad."
+   }
+  },
+  {
+   "time": "12:30",
+   "kind": "street food",
+   "place": "Naty's Cocina",
+   "title_en": "Street taco lunch",
+   "title_es": "Comida de taquitos callejeros",
+   "why_en": "This small veggie-friendly stand is open in the daytime until mid afternoon, and it's cash only, so bring pesos (try the Kapital Bank ATMs).",
+   "why_es": "Este puestito con buenas opciones vegetarianas abre de día hasta media tarde y solo acepta efectivo, así que lleva pesos (prueba los cajeros de Kapital Bank).",
+   "order_en": "Vegetarian tacos and a fruit drink",
+   "order_es": "Tacos vegetarianos y una bebida de fruta",
+   "swap": {
+    "place": "Tacos Al Pastor Tal Ivan",
+    "title_en": "Al pastor fix",
+    "title_es": "Antojo de pastor",
+    "why_en": "Meat lovers can grab cheap al pastor at this plaza stand with long hours.",
+    "why_es": "Los carnívoros pueden echarse un pastor barato en este puesto de la plaza con horario amplio."
+   }
+  },
+  {
+   "time": "14:00",
    "kind": "beach",
    "place": "Playa Los Muertos",
    "title_en": "Swim and shade",
-   "title_es": "Nado y sombrita",
-   "why_en": "With bigger waves today, this spot's calm swimming, shade and beach chairs are just right.",
-   "why_es": "Con olas más grandes hoy, su mar tranquilo para nadar, su sombra y sus camastros caen perfecto.",
+   "title_es": "Chapuzón y sombrita",
+   "why_en": "With bigger waves and a strong sun today, this spot's calm swimming, shady spots and beach chairs are just right.",
+   "why_es": "Con olas más grandes y sol fuerte, aquí te caen perfecto el nado tranquilo, la sombra y las sillas de playa.",
    "order_en": "",
    "order_es": "",
    "swap": {
     "place": "Sayulinda Hotel",
-    "title_en": "Rooftop pool day",
-    "title_es": "Día de alberca en la azotea",
-    "why_en": "Grab a day pass if you'd rather have a pool than sand.",
-    "why_es": "Compra un pase de día si prefieres alberca en vez de arena."
+    "title_en": "Rooftop pool day pass",
+    "title_es": "Pase de día en alberca de azotea",
+    "why_en": "Choose the rooftop pool if you'd rather skip the sand.",
+    "why_es": "Elige la alberca en la azotea si prefieres evitar la arena."
    }
   },
   {
-   "time": "12:15",
-   "kind": "street food",
-   "place": "Naty's Cocina",
-   "title_en": "Taco stand lunch",
-   "title_es": "Comida en el puesto de tacos",
-   "why_en": "This little veggie-friendly stand is a daytime gem, so bring cash before it closes mid afternoon.",
-   "why_es": "Este puestito con opciones vegetarianas es una joya de día, así que lleva efectivo antes de que cierre a media tarde.",
-   "order_en": "Vegetarian tacos and a fruit drink",
-   "order_es": "Tacos vegetarianos y un agua de fruta",
-   "swap": {
-    "place": "Tacos Al Pastor Tal Ivan",
-    "title_en": "Al pastor on the plaza",
-    "title_es": "Al pastor en la plaza",
-    "why_en": "A cheap plaza stand with long hours for the meat lovers.",
-    "why_es": "Un puesto económico en la plaza, con horario amplio, para los carnívoros."
-   }
-  },
-  {
-   "time": "13:30",
-   "kind": "afternoon",
-   "place": "Sayulita Yoga Center",
-   "title_en": "Restorative siesta yoga",
-   "title_es": "Yoga restaurativo tipo siesta",
-   "why_en": "Sister Siesta with Andrea (13:30 to 14:45) keeps you out of the midday sun and rested for a long night.",
-   "why_es": "Sister Siesta con Andrea (13:30 a 14:45) te resguarda del sol del mediodía y te deja con pila para la noche.",
-   "order_en": "",
-   "order_es": "",
+   "time": "16:00",
+   "kind": "happy hour",
+   "place": "Sayulita Cafe Restuarant",
+   "title_en": "Big margarita hour",
+   "title_es": "La hora del margaritón",
+   "why_en": "Happy hour runs from 16:00 to 17:00, a nice warm-up before the bonfire.",
+   "why_es": "La hora feliz es de 16:00 a 17:00, ideal para entrar en ambiente antes de la fogata.",
+   "order_en": "Large margarita on happy hour",
+   "order_es": "Margarita grande en hora feliz",
    "swap": {
     "place": "M&F Coffee Roasters",
-    "title_en": "Coffee break",
-    "title_es": "Pausa cafetera",
-    "why_en": "A small specialty roastery for those who'd recharge with caffeine instead.",
-    "why_es": "Un pequeño tostador de especialidad para quien prefiera recargar con cafeína."
+    "title_en": "Coffee instead",
+    "title_es": "Mejor un café",
+    "why_en": "An easy no-alcohol pick-me-up to get you through the night.",
+    "why_es": "Un levantón sin alcohol para aguantar la noche."
    }
   },
   {
-   "time": "15:30",
-   "kind": "happy hour",
-   "place": "At The Dock",
-   "title_en": "Happy hour drinks",
-   "title_es": "Hora feliz",
-   "why_en": "Drink specials run daily from 15:00 to 17:00, a sweet warm-up for New Year's Eve.",
-   "why_es": "Hay promos en bebidas diario de 15:00 a 17:00, un rico calentamiento para Año Nuevo.",
-   "order_en": "Happy hour drinks",
-   "order_es": "Bebidas de hora feliz",
-   "swap": {
-    "place": "Choco Banana",
-    "title_en": "No-booze casual bite",
-    "title_es": "Algo casual sin alcohol",
-    "why_en": "A relaxed, vegan-friendly spot that's open until 5.",
-    "why_es": "Un lugar relajado y con opciones veganas, abierto hasta las 5.",
-    "order_en": "Bean burger"
-   }
-  },
-  {
-   "time": "17:45",
+   "time": "18:00",
    "kind": "sunset",
-   "place": "Playa Carricitos",
-   "title_en": "Last sunset of 2026",
-   "title_es": "El último atardecer de 2026",
-   "why_en": "A secluded beach with pristine sunsets and hardly any crowds for saying goodbye to the year at 18:31.",
-   "why_es": "Una playa escondida, con atardeceres preciosos y casi sin gente, para despedir el año a las 18:31.",
-   "order_en": "",
-   "order_es": "",
+   "place": "At The Dock Sayulita",
+   "title_en": "Sunset bonfire and live band",
+   "title_es": "Atardecer con fogata y banda en vivo",
+   "why_en": "The Friday bonfire and live band run from 18:00 to 20:00 on the beachfront, right through the 18:31 sunset.",
+   "why_es": "La fogata del viernes con banda en vivo es de 18:00 a 20:00 frente al mar, justo para el atardecer de las 18:31.",
+   "order_en": "A drink by the fire, and save room for dinner",
+   "order_es": "Una bebida junto al fuego, y guarda espacio para la cena",
    "swap": {
-    "place": "Turtle Sanctuary",
-    "title_en": "Baby turtle release",
-    "title_es": "Liberación de tortuguitas",
-    "why_en": "It runs 18:00 to 19:00 only if hatchlings are ready, so check for confirmation around 2 to 3 PM.",
-    "why_es": "Es de 18:00 a 19:00 solo si hay crías listas, así que revisa la confirmación entre 2 y 3 PM."
+    "place": "Alchemize House",
+    "title_en": "Sunset-hour sound bath",
+    "title_es": "Baño de sonido al atardecer",
+    "why_en": "The 18:00 sound bath with Elle and Ana Pau is a calm, alcohol-free way to welcome the year.",
+    "why_es": "El baño de sonido de las 18:00 con Elle y Ana Pau es una forma serena y sin alcohol de recibir el año."
    }
   },
   {
    "time": "20:00",
    "kind": "dinner",
    "place": "Sur 38",
-   "title_en": "New Year's dinner",
-   "title_es": "Cena de Año Nuevo",
-   "why_en": "A much-loved dinner spot hosting a New Year dinner tonight, so confirm the seating time and book ahead.",
-   "why_es": "Un favorito para cenar que hoy ofrece cena de Año Nuevo, así que confirma el horario y reserva.",
+   "title_en": "First dinner of 2027",
+   "title_es": "La primera cena del 2027",
+   "why_en": "It's a favorite dinner spot, known for great poblano rajas.",
+   "why_es": "Es uno de los favoritos para cenar, famoso por sus rajas poblanas.",
    "order_en": "Poblano rajas",
    "order_es": "Rajas poblanas",
    "swap": {
-    "place": "Mary's Taco Sayulita",
-    "title_en": "Easygoing taco dinner",
-    "title_es": "Cena de tacos sin complicaciones",
-    "why_en": "A popular, casual sit-down choice if you'd skip the holiday dinner.",
-    "why_es": "Una opción popular e informal si prefieres saltarte la cena de fiesta."
+    "place": "Aaleyah's Wings",
+    "title_en": "Casual wings night",
+    "title_es": "Noche relajada de alitas",
+    "why_en": "Go here for a budget-friendly, welcoming dinner with friendly owners.",
+    "why_es": "Ven aquí por una cena económica y acogedora con dueños muy amables."
    }
   },
   {
-   "time": "23:00",
+   "time": "21:30",
    "kind": "night",
-   "place": "Sayulita Town Plaza",
-   "title_en": "Midnight in the plaza",
-   "title_es": "Medianoche en la plaza",
-   "why_en": "Ring in 2027 with the town, with GLB playing at midnight and celebrations with fireworks at the plaza and beach.",
-   "why_es": "Recibe 2027 con el pueblo, con GLB tocando a medianoche y festejo con fuegos artificiales en la plaza y la playa.",
-   "order_en": "",
-   "order_es": "",
+   "place": "Sayulita Sandbar",
+   "title_en": "Ping pong and karaoke",
+   "title_es": "Ping pong y karaoke",
+   "why_en": "The ping pong tournament and then karaoke start at 21:00, so you can jump in and sing in the new year.",
+   "why_es": "El torneo de ping pong y luego el karaoke arrancan a las 21:00, para que llegues a cantarle al año nuevo.",
+   "order_en": "Wings and a beer",
+   "order_es": "Alitas y una cerveza",
    "swap": {
-    "place": "Latitude 20",
-    "title_en": "New Year's karaoke",
-    "title_es": "Karaoke de Año Nuevo",
-    "why_en": "Starting at 21:00, it's the pick if you'd rather sing than stand in the plaza crowd.",
-    "why_es": "Empieza a las 21:00 y es ideal si prefieres cantar en vez de estar entre el gentío de la plaza."
+    "place": "Escondido Bar",
+    "title_en": "Big Duo live",
+    "title_es": "Big Duo en vivo",
+    "why_en": "If you'd rather listen than sing, catch Big Duo from 22:00 to midnight.",
+    "why_es": "Si prefieres escuchar en vez de cantar, cáele a Big Duo de 22:00 a medianoche."
    }
   }
  ],
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "sunset": "18:31",
- "updated": "2026-12-31T07:05-07:00"
+ "updated": "2027-01-01T07:05-07:00"
 }
