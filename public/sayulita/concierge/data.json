@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-02T02:34-07:00",
+ "updated": "2027-01-02T02:39-07:00",
  "stats": {
-  "videos": 106,
-  "comments": 8312,
-  "youtube": 2843,
-  "reddit": 5469,
-  "threads": 702,
-  "people": 1167
+  "videos": 118,
+  "comments": 7410,
+  "youtube": 2638,
+  "reddit": 4772,
+  "threads": 630,
+  "people": 1178
  },
  "intro": {
-  "en": "People love Sayulita and San Pancho for great tacos, beautiful sunsets, beginner-friendly surf and a friendly, easy-to-walk vibe.",
-  "es": "A la gente le encantan Sayulita y San Pancho por sus ricos tacos, sus atardeceres preciosos, el surf para principiantes y un ambiente amable y fácil de recorrer a pie."
+  "en": "What people love most here is the mix of beginner-friendly surf, beautiful beaches, amazing tacos and friendly places to gather.",
+  "es": "Lo que más enamora aquí es la mezcla de surf para principiantes, playas hermosas, tacos increíbles y lugares amigables para convivir."
  },
  "min_people": 3,
  "picks": [
@@ -18,121 +18,91 @@
    "name": "La Lancha Beach",
    "town": "Nearby",
    "category": "surf",
-   "people": 23,
+   "people": 22,
    "creators": 0,
-   "fans": 21,
+   "fans": 20,
    "critics": 2,
    "last": "2026-11",
-   "en": "Book a beginner lesson here, where the waves are small and the water is not crowded, then stay for the gorgeous sunset.",
-   "es": "Reserva una clase para principiantes aquí, con olitas chiquitas y poca gente en el agua, y quédate para un atardecer precioso.",
+   "en": "Grab a lesson here, it's a fantastic, uncrowded beach for beginners; catch the gorgeous sunset after your session.",
+   "es": "Toma una clase aquí, es una playa increíble y poco concurrida para principiantes; después disfruta del atardecer espectacular.",
    "orders": [],
    "street": false,
    "when": "",
    "price": "",
-   "quote": "Check out playa la lancha. Great beach with long wave breaks that are perfect for beginner to intermediate surfers.",
-   "vibe": "Gentle beginner waves, uncrowded, sunset views",
+   "quote": "Great beach with long wave breaks that are perfect for beginner to intermediate surfers.",
+   "vibe": "Uncrowded beginner waves, gorgeous sunsets",
    "links": {
     "maps": "https://maps.google.com/?cid=12844829637911513045&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
    },
    "google": {
     "rating": 4.8,
-    "reviews": 716
+    "reviews": 723
    }
   },
   {
    "name": "Mary's Taco Sayulita",
    "town": "Sayulita",
    "category": "food",
-   "people": 25,
+   "people": 23,
    "creators": 0,
-   "fans": 20,
+   "fans": 18,
    "critics": 5,
    "last": "2026-11",
-   "en": "Get the garlic shrimp or the shrimp and fish tacos, expect a line, and know some folks find it overrated.",
-   "es": "Pide los camarones al mojo de ajo o los tacos de camarón y pescado, prepárate para la fila, que a algunos no les convence.",
+   "en": "Get the shrimp and fish tacos at Mary's, and expect a line, since the tables turn fast.",
+   "es": "Pide los tacos de camarón y pescado en Mary's, y prepárate para la fila, porque las mesas rotan rápido.",
    "orders": [
     {
-     "item": "Shrimp tacos",
-     "people": 3
+     "item": "shrimp tacos",
+     "people": 4
     },
     {
-     "item": "Garlic shrimp",
+     "item": "fish tacos",
      "people": 2
     },
     {
-     "item": "Fish tacos",
+     "item": "garlic shrimp",
      "people": 2
-    },
-    {
-     "item": "Poblano and cheese empanada",
-     "people": 1
     }
    ],
    "street": false,
-   "when": "lunch and dinner",
+   "when": "",
    "price": "",
-   "quote": "the best place we've eatin so far it's not even close. Get the shrimp and fish tacos.",
-   "vibe": "Popular sit-down, fast turnover, mixed reviews",
+   "quote": "Mary’s - the best place we’ve eatin so far it’s not even close. Get the shrimp and fish tacos.",
+   "vibe": "Busy line, quick turnover, seafood tacos",
    "links": {
     "maps": "https://maps.google.com/?cid=15358387411800239256&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
    },
    "google": {
     "rating": 4.6,
-    "reviews": 2453
+    "reviews": 2483
    }
-  },
-  {
-   "name": "Lo de Marcos",
-   "town": "Nearby",
-   "category": "beach",
-   "people": 15,
-   "creators": 0,
-   "fans": 15,
-   "critics": 0,
-   "last": "2026-11",
-   "en": "Quiet beach town with calm waters perfect for swimming and peaceful beach days.",
-   "es": "Pueblo de playa tranquilo con aguas calmadas perfectas para nadar y días pacíficos en la playa.",
-   "orders": [],
-   "street": false,
-   "when": "good for lunch and wandering",
-   "price": "",
-   "quote": "Lo of Marcos is a very sleepy, laid back town, go for lunch and a wander on the fine sandy beach.",
-   "vibe": "sleepy, laid-back, safe swimming",
-   "links": {
-    "maps": "https://maps.google.com/?cid=17398658898055301402&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-   },
-   "google": null
   },
   {
    "name": "Sayulita Sandbar",
    "town": "Sayulita",
    "category": "drinks",
-   "people": 14,
+   "people": 13,
    "creators": 0,
-   "fans": 14,
+   "fans": 13,
    "critics": 0,
    "last": "2026-11",
-   "en": "Grab the smoked wings and a burger, then stay for free pickleball and cornhole, since games are free with a food order.",
-   "es": "Pide las alitas ahumadas y una hamburguesa, y quédate a jugar pickleball y cornhole gratis, porque los juegos son gratis si consumes comida o bebida.",
+   "en": "Order the smoked wings and smash burgers, then play pickleball or cornhole for free with your food or drinks.",
+   "es": "Pide las alitas ahumadas y las hamburguesas smash, luego juega pickleball o cornhole gratis si consumes comida o bebida.",
    "orders": [
     {
-     "item": "Wings",
-     "people": 6
+     "item": "smoked wings",
+     "people": 3
     },
     {
-     "item": "Burgers",
-     "people": 5
-    },
-    {
-     "item": "Beers",
-     "people": 1
+     "item": "smash burgers",
+     "people": 3
     }
    ],
    "street": false,
-   "when": "open daily, karaoke Fridays and Sundays",
+   "when": "Quiet 4 to 7, busy later, live music Saturdays",
    "price": "$",
-   "quote": "I love the sandbar on revolucion. Amazing food and loads of games and cool people. V big too.",
-   "vibe": "Sports bar, free games, karaoke nights",
+   "quote": "Delicious smash burgers are only 110 pesos, smoked wings 90 pesos.",
+   "vibe": "Free games, sports TVs, karaoke nights",
    "links": {
     "web": "https://www.sayulitasandbar.com/",
     "ig": "https://www.instagram.com/sandbar.sayulita/",
@@ -141,54 +111,40 @@
    },
    "google": {
     "rating": 4.9,
-    "reviews": 105
+    "reviews": 109
    }
   },
   {
-   "name": "Don Pedro's Restaurant & Bar",
-   "town": "Sayulita",
-   "category": "food",
-   "people": 14,
-   "creators": 1,
+   "name": "Lo de Marcos",
+   "town": "Nearby",
+   "category": "beach",
+   "people": 13,
+   "creators": 0,
    "fans": 13,
    "critics": 0,
    "last": "2026-11",
-   "en": "Upscale restaurant with ocean views, excellent for large groups and special occasions.",
-   "es": "Restaurante de lujo con vistas al océano, excelente para grupos grandes y ocasiones especiales.",
-   "orders": [
-    {
-     "item": "Oysters",
-     "people": 1
-    },
-    {
-     "item": "Braised artichoke",
-     "people": 1
-    }
-   ],
+   "en": "Grab lunch near La Tomatina's, then wander the fine sandy beach; it's sleepy and very safe for swimming.",
+   "es": "Almuerza cerca de La Tomatina's y pasea por la playa de arena fina; es tranquilo y muy seguro para nadar.",
+   "orders": [],
    "street": false,
    "when": "",
-   "price": "$$$",
-   "quote": "On the more fancy/expensive side but good for large groups and great view of the ocean with an awesome menu.",
-   "vibe": "upscale, ocean view, intimate",
+   "price": "",
+   "quote": "Lo de Marcos is a very sleepy, laid back town, go for lunch and a wander on the fine sandy beach. Very safe for swimming there.",
+   "vibe": "Sleepy, laid-back town, fine sandy beach",
    "links": {
-    "web": "https://donpedros.com/",
-    "sl": "https://www.sayulitalife.com/business/donpedro",
-    "maps": "https://maps.google.com/?cid=17305837910640012426&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "maps": "https://maps.google.com/?cid=17398658898055301402&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
    },
-   "google": {
-    "rating": 4.3,
-    "reviews": 2830
-   }
+   "google": null
   },
   {
    "name": "Playa Los Muertos",
    "town": "Sayulita",
    "category": "beach",
    "people": 16,
-   "creators": 0,
-   "fans": 14,
+   "creators": 1,
+   "fans": 13,
    "critics": 2,
-   "last": "2026-11",
+   "last": "2026-12",
    "en": "Come here for the calmest swim spot around, rent a chair and umbrella, and grab a beach massage.",
    "es": "Es la playa más tranquila para nadar, renta silla y sombrilla, y date un masaje en la playa.",
    "orders": [],
@@ -202,7 +158,47 @@
    },
    "google": {
     "rating": 4.6,
-    "reviews": 3041
+    "reviews": 3047
+   }
+  },
+  {
+   "name": "Don Pedro's Restaurant & Bar",
+   "town": "Sayulita",
+   "category": "food",
+   "people": 11,
+   "creators": 1,
+   "fans": 10,
+   "critics": 0,
+   "last": "2026-11",
+   "en": "Go for the ocean view and the oysters, then steak or pasta; it's an awesome menu that works well for big groups.",
+   "es": "Ve por la vista al océano y las ostras, luego pide bistec o pasta; tiene un menú increíble y es ideal para grupos grandes.",
+   "orders": [
+    {
+     "item": "oysters",
+     "people": 1
+    },
+    {
+     "item": "steak",
+     "people": 1
+    },
+    {
+     "item": "pasta",
+     "people": 1
+    }
+   ],
+   "street": false,
+   "when": "Nights, salsa on Mondays",
+   "price": "$$$",
+   "quote": "For great places on the beach, Don Pedro’s is a great spot with everything from steak to pasta and their oysters are great.",
+   "vibe": "Beachfront views, fancy, good for groups",
+   "links": {
+    "web": "https://donpedros.com/",
+    "sl": "https://www.sayulitalife.com/business/donpedro",
+    "maps": "https://maps.google.com/?cid=17305837910640012426&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+   },
+   "google": {
+    "rating": 4.3,
+    "reviews": 2848
    }
   },
   {
@@ -214,52 +210,21 @@
    "fans": 9,
    "critics": 0,
    "last": "2026-11",
-   "en": "Stay for the breakfast buffet with lots of options, then take a yoga class, the teachers are great.",
-   "es": "Quédate por el buffet de desayuno, con muchísimas opciones, y luego toma una clase de yoga con Vane, que es genial.",
-   "orders": [
-    {
-     "item": "Breakfast buffet",
-     "people": 8
-    }
-   ],
+   "en": "Stay for the breakfast buffet and join the daily yoga classes at the palapa, taught by friendly staff.",
+   "es": "Quédate por el buffet de desayuno y toma las clases de yoga diarias en la palapa; el personal es muy amable.",
+   "orders": [],
    "street": false,
-   "when": "breakfast buffet until 11:30",
+   "when": "Breakfast buffet and daily yoga",
    "price": "",
-   "quote": "Check out Hotelito Los Suenos! Great breakfast buffet with lots of options, daily yoga opportunities, 2 pools, quiet area steps from the beach",
-   "vibe": "Quiet north-side hotel, yoga, breakfast buffet",
+   "quote": "Great breakfast buffet with lots of options, daily yoga opportunities, 2 pools, quiet area steps from the beach",
+   "vibe": "Quiet north-side hotel with yoga palapa",
    "links": {
     "web": "https://hotelitolossuenos.com/",
     "maps": "https://maps.google.com/?cid=12423658995168339159&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
    },
    "google": {
     "rating": 4.6,
-    "reviews": 285
-   }
-  },
-  {
-   "name": "Alley Cat Tours",
-   "town": "Sayulita",
-   "category": "outdoors",
-   "people": 11,
-   "creators": 0,
-   "fans": 10,
-   "critics": 1,
-   "last": "2026-11",
-   "en": "Book the Alley Cat catamaran for a full-day all-inclusive trip to Marietas, with snorkeling and whale sightings in season.",
-   "es": "Reserva el catamarán Alley Cat para un día completo todo incluido a Marietas, con snorkel y, en temporada, avistamiento de ballenas.",
-   "orders": [],
-   "street": false,
-   "when": "",
-   "price": "",
-   "quote": "We did the Marietas excursion. They made us feel like family.",
-   "vibe": "All-inclusive catamaran day trip, family-run",
-   "links": {
-    "web": "https://allycattours.com/",
-    "maps": "https://maps.google.com/?cid=6125152452006301185&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-   },
-   "google": {
-    "rating": 5,
-    "reviews": 574
+    "reviews": 288
    }
   },
   {
@@ -267,23 +232,56 @@
    "town": "Sayulita",
    "category": "beach",
    "people": 11,
-   "creators": 0,
-   "fans": 10,
+   "creators": 1,
+   "fans": 9,
    "critics": 1,
-   "last": "2026-10",
-   "en": "Hike or drive to this secluded beach for the most beautiful sunsets you'll ever see.",
-   "es": "Camina o conduce a esta playa aislada para los atardeceres más bellos que jamás hayas visto.",
+   "last": "2026-12",
+   "en": "Walk or golf cart out to Carricitos for a quiet beach and a sunset that people rave about.",
+   "es": "Ve a Carricitos en carrito de golf o caminando, playa tranquila y un atardecer que todos recomiendan.",
    "orders": [],
    "street": false,
    "when": "sunset",
    "price": "",
-   "quote": "I saw the most beautiful sunset of my life there and saw whales jump out of the water.",
-   "vibe": "secluded beach, pristine sunsets, virtually no crowds",
+   "quote": "Take them to Playa Carricitos! It's a quite beach with nothing really on the beach, sometimes not even people.",
+   "vibe": "quiet beach, sunset crowd",
    "links": {
     "maps": "https://maps.google.com/?cid=4973111063470999096&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
    },
    "google": {
-    "rating": 4.8,
+    "rating": 4.9,
+    "reviews": 407
+   }
+  },
+  {
+   "name": "The Dock",
+   "town": "Sayulita",
+   "category": "food",
+   "people": 10,
+   "creators": 0,
+   "fans": 9,
+   "critics": 1,
+   "last": "2027-01",
+   "en": "Grab a beachfront table at The Dock, order the puttanesca, and catch live music on Fridays.",
+   "es": "Siéntate frente a la playa en The Dock, pide la puttanesca y disfruta la música en vivo los viernes.",
+   "orders": [
+    {
+     "item": "Puttanesca",
+     "people": 1
+    }
+   ],
+   "street": false,
+   "when": "Fridays for live music",
+   "price": "",
+   "quote": "The Dock is great that was my travel group's favorite spot of our whole trip back in December",
+   "vibe": "beachfront, big groups, live music",
+   "links": {
+    "web": "https://www.thedocksayulita.com/",
+    "ig": "https://www.instagram.com/thedocksayulita/",
+    "sl": "https://www.sayulitalife.com/business/the-dock",
+    "maps": "https://maps.google.com/?cid=10813782660059040558&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+   },
+   "google": {
+    "rating": 4.7,
     "reviews": 397
    }
   },
@@ -296,8 +294,8 @@
    "fans": 8,
    "critics": 0,
    "last": "2026-10",
-   "en": "Grab a craft beer in a can or bottle, catch the game on the TVs, and come back Thursday for the DJ.",
-   "es": "Pide una cerveza artesanal en lata o botella, ve el partido en las pantallas y regresa el jueves por el DJ.",
+   "en": "Grab a craft beer at Public House on the main plaza, catch the game, and check the Thursday DJ night.",
+   "es": "Pide una cerveza artesanal en Public House, en la plaza principal, mira el partido y no te pierdas el DJ del jueves.",
    "orders": [
     {
      "item": "Craft beer",
@@ -305,10 +303,10 @@
     }
    ],
    "street": false,
-   "when": "Thursday nights for the DJ",
+   "when": "Thursday nights for DJ set",
    "price": "",
-   "quote": "they have great craft beers in cans and bottles from all over Mexico",
-   "vibe": "Tight plaza sports bar, craft beers",
+   "quote": "Public House. On the main plaza. My favorite sports bar here in town.",
+   "vibe": "sports bar, plaza corner, tight space",
    "links": {
     "web": "https://sayulitapublichouse.com/",
     "ig": "https://www.instagram.com/sayulitapublichouse/",
@@ -317,128 +315,46 @@
    },
    "google": {
     "rating": 4.6,
-    "reviews": 337
+    "reviews": 340
    }
   },
   {
-   "name": "Tacos Al Pastor Tal Ivan",
+   "name": "Tropical House Cafe",
    "town": "Sayulita",
    "category": "food",
-   "people": 8,
-   "creators": 0,
-   "fans": 8,
-   "critics": 0,
-   "last": "2026-07",
-   "en": "Grab the al pastor at Tal Ivan on the main square, it's cheap, reliable, and open late.",
-   "es": "Pide los tacos al pastor de Tal Ivan en la plaza, son baratos, confiables y tienen horario largo.",
-   "orders": [
-    {
-     "item": "Al pastor tacos",
-     "people": 2
-    }
-   ],
-   "street": true,
-   "when": "long hours",
-   "price": "$",
-   "quote": "Tacos Tal Ivan is amazing!! They have the best Al pastor tacos",
-   "vibe": "Cheap plaza taco stand, long hours",
-   "links": {
-    "sl": "https://www.sayulitalife.com/business/tacoselivan",
-    "maps": "https://maps.google.com/?cid=4401817770800949697&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-   },
-   "google": {
-    "rating": 4.7,
-    "reviews": 231
-   }
-  },
-  {
-   "name": "Yambak",
-   "town": "Sayulita",
-   "category": "drinks",
    "people": 7,
    "creators": 0,
    "fans": 7,
    "critics": 0,
-   "last": "2026-11",
-   "en": "Hit Yambak for the local brewery and a dance floor with DJs, and try the craft beer or two-for-one Tuesdays.",
-   "es": "Ve a Yambak por la cerveza artesanal local, la pista con DJs y los martes, dos por uno.",
+   "last": "2027-01",
+   "en": "Grab the ceviche and a spicy margarita at Tropical House, and say hi to Luis, the sweetest bartender ever.",
+   "es": "Pide el ceviche y una margarita picante en Tropical House, y saluda a Luis, el bartender más buena onda que existe.",
    "orders": [
     {
-     "item": "Craft beer",
+     "item": "ceviche",
+     "people": 3
+    },
+    {
+     "item": "spicy margarita",
+     "people": 2
+    },
+    {
+     "item": "chicken rice soup",
      "people": 1
     }
    ],
    "street": false,
-   "when": "Tuesdays, two for one",
+   "when": "Breakfast; fun on Tuesday nights",
    "price": "",
-   "quote": "Yambak has a mix of electronic and pop and is a lot of fun with mix of ages.",
-   "vibe": "Local brewery, DJs, dance crowd",
+   "quote": "Go see Luis at Tropical House - they have amazing ceviche, and a delicioussss spicy margarita!",
+   "vibe": "Friendly bar, good music, tropical cafe",
    "links": {
-    "web": "https://www.instagram.com/yambaksayulita/?hl=es",
-    "maps": "https://maps.google.com/?cid=3527234545897685402&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "sl": "https://www.sayulitalife.com/business/tropical-house",
+    "maps": "https://maps.google.com/?cid=9934485184963276676&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
    },
    "google": {
     "rating": 4.6,
-    "reviews": 612
-   }
-  },
-  {
-   "name": "The Dock",
-   "town": "Sayulita",
-   "category": "food",
-   "people": 9,
-   "creators": 0,
-   "fans": 8,
-   "critics": 1,
-   "last": "2026-11",
-   "en": "Grab a beachfront table at The Dock, order the puttanesca, and catch live music on a Friday.",
-   "es": "Siéntate frente a la playa en The Dock, pide la puttanesca y disfruta la música en vivo los viernes.",
-   "orders": [
-    {
-     "item": "Puttanesca",
-     "people": 1
-    }
-   ],
-   "street": false,
-   "when": "Fridays",
-   "price": "",
-   "quote": "It was right on the beach, good food, good drinks, it was so nice",
-   "vibe": "Beachfront, big groups, live music",
-   "links": {
-    "web": "https://www.thedocksayulita.com/",
-    "ig": "https://www.instagram.com/thedocksayulita/",
-    "sl": "https://www.sayulitalife.com/business/the-dock",
-    "maps": "https://maps.google.com/?cid=10813782660059040558&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-   },
-   "google": {
-    "rating": 4.7,
-    "reviews": 375
-   }
-  },
-  {
-   "name": "Sayulinda Hotel",
-   "town": "Sayulita",
-   "category": "stay",
-   "people": 6,
-   "creators": 0,
-   "fans": 6,
-   "critics": 0,
-   "last": "2026-10",
-   "en": "Buy a day pass to the Sayulinda rooftop pool, where the entry is credited against drinks, and they'll hold your bags.",
-   "es": "Compra un pase de día para la alberca en la azotea de Sayulinda, la entrada se descuenta en bebidas y guardan tus bolsas.",
-   "orders": [],
-   "street": false,
-   "when": "",
-   "price": "$$",
-   "quote": "The Sayulinda Hotel has a great rooftop pool, bar, and lounge area, and does day passes as well.",
-   "vibe": "Rooftop pool, day passes, great vibe",
-   "links": {
-    "web": "https://sayulindahotel.com/",
-    "maps": "https://maps.google.com/?cid=18382728836847031282&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-   },
-   "google": {
-    "rating": 4.5,
-    "reviews": 304
+    "reviews": 381
    }
   },
   {
@@ -450,15 +366,15 @@
    "fans": 6,
    "critics": 0,
    "last": "2026-11",
-   "en": "Head to Matiz for lunch and get the atún tostada, you'll thank me later.",
-   "es": "Ve a Matiz a comer y pide la tostada de atún, después me das las gracias.",
+   "en": "Go for lunch at Matiz Mariscos and order the atún tostada, then ask for seafood on the plancha.",
+   "es": "Ve a almorzar a Matiz Mariscos, pide la tostada de atún y pregunta por los mariscos a la plancha.",
    "orders": [
     {
      "item": "Atún tostada",
      "people": 1
     },
     {
-     "item": "Rice with peas and carrots",
+     "item": "Seafood on the plancha",
      "people": 1
     }
    ],
@@ -466,7 +382,7 @@
    "when": "Lunch",
    "price": "",
    "quote": "Go to Matiz and get the atun tostada, thank me later!!",
-   "vibe": "Seafood, tuna tostada, lunch favorite",
+   "vibe": "lunch seafood spot, tostada favorite",
    "links": {
     "ig": "https://www.instagram.com/mariscos_matiz?igsh=dmxlZ2hwNGJkcjV3",
     "sl": "https://www.sayulitalife.com/business/matiz",
@@ -474,7 +390,38 @@
    },
    "google": {
     "rating": 4.7,
-    "reviews": 270
+    "reviews": 279
+   }
+  },
+  {
+   "name": "Tacos Al Pastor Tal Ivan",
+   "town": "Sayulita",
+   "category": "food",
+   "people": 7,
+   "creators": 0,
+   "fans": 7,
+   "critics": 0,
+   "last": "2026-07",
+   "en": "Grab the al pastor tacos at Tacos Tal Ivan on the plaza, cheap, quick, and open long hours.",
+   "es": "Pide los tacos al pastor de Tacos Tal Ivan en la plaza, baratos, rápidos y con horario largo.",
+   "orders": [
+    {
+     "item": "Al pastor tacos",
+     "people": 2
+    }
+   ],
+   "street": true,
+   "when": "Long hours",
+   "price": "$",
+   "quote": "Tacos Tal Ivan is amazing!! They have the best Al pastor tacos",
+   "vibe": "street taco stand, plaza, cheap and quick",
+   "links": {
+    "sl": "https://www.sayulitalife.com/business/tacoselivan",
+    "maps": "https://maps.google.com/?cid=4401817770800949697&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+   },
+   "google": {
+    "rating": 4.7,
+    "reviews": 237
    }
   },
   {
@@ -495,12 +442,95 @@
    "quote": "Risa with Surf it Out is the best for surf lessons.",
    "vibe": "Personal surf lessons with Risa",
    "links": {
-    "web": "https://wintersurfschool.com/",
-    "maps": "https://maps.google.com/?cid=6626315409396557102&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "web": "https://www.sayulitasurfcenter.com/",
+    "maps": "https://maps.google.com/?cid=15053712108258937529&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+   },
+   "google": {
+    "rating": 4.6,
+    "reviews": 112
+   }
+  },
+  {
+   "name": "Yambak",
+   "town": "Sayulita",
+   "category": "drinks",
+   "people": 6,
+   "creators": 0,
+   "fans": 6,
+   "critics": 0,
+   "last": "2026-11",
+   "en": "Hit Yambak for a local craft beer, then dance, and go on Tuesdays for the two-for-one deal.",
+   "es": "Pasa por Yambak por una cerveza artesanal local, baila y ve los martes por el dos por uno.",
+   "orders": [
+    {
+     "item": "Craft beer",
+     "people": 1
+    }
+   ],
+   "street": false,
+   "when": "Tuesdays, two for one",
+   "price": "",
+   "quote": "YamBak is a local brewery but next door is Public House and they have great craft beers in cans and bottles from all over Mexico.",
+   "vibe": "local brewery, dance club, mixed ages",
+   "links": {
+    "web": "https://www.instagram.com/yambaksayulita/?hl=es",
+    "maps": "https://maps.google.com/?cid=3527234545897685402&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+   },
+   "google": {
+    "rating": 4.6,
+    "reviews": 614
+   }
+  },
+  {
+   "name": "Alley Cat Tours",
+   "town": "Sayulita",
+   "category": "outdoors",
+   "people": 8,
+   "creators": 0,
+   "fans": 7,
+   "critics": 1,
+   "last": "2026-11",
+   "en": "Hop on Alley Cat's catamaran for a full day of snorkeling, whale spotting and a party vibe. It's kid friendly too.",
+   "es": "Sube al catamarán de Alley Cat para un día completo de snorkel, avistamiento de ballenas y ambiente de fiesta. También es apto para niños.",
+   "orders": [],
+   "street": false,
+   "when": "",
+   "price": "$$$",
+   "quote": "Ally Cat catamaran 10/10!",
+   "vibe": "Catamaran day trips, snorkel stops",
+   "links": {
+    "web": "https://allycattours.com/",
+    "maps": "https://maps.google.com/?cid=6125152452006301185&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
    },
    "google": {
     "rating": 5,
-    "reviews": 42
+    "reviews": 596
+   }
+  },
+  {
+   "name": "Sayulinda Hotel",
+   "town": "Sayulita",
+   "category": "stay",
+   "people": 5,
+   "creators": 0,
+   "fans": 5,
+   "critics": 0,
+   "last": "2026-10",
+   "en": "Grab a day pass for the rooftop pool and bar, since the entry fee is credited against drinks. They'll also hold your bags.",
+   "es": "Compra un pase de día para la alberca en azotea y el bar, porque la entrada se descuenta en bebidas. También guardan tus maletas.",
+   "orders": [],
+   "street": false,
+   "when": "",
+   "price": "$$$",
+   "quote": "The Sayulinda Hotel has a great rooftop pool, bar, and lounge area, and does day passes as well.",
+   "vibe": "Rooftop pool, day passes, great vibe",
+   "links": {
+    "web": "https://sayulindahotel.com/",
+    "maps": "https://maps.google.com/?cid=18382728836847031282&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+   },
+   "google": {
+    "rating": 4.5,
+    "reviews": 313
    }
   },
   {
@@ -530,46 +560,7 @@
    },
    "google": {
     "rating": 4.6,
-    "reviews": 231
-   }
-  },
-  {
-   "name": "Tropical House Cafe",
-   "town": "Sayulita",
-   "category": "drinks",
-   "people": 7,
-   "creators": 0,
-   "fans": 7,
-   "critics": 0,
-   "last": "2026-11",
-   "en": "Grab the ceviche and a spicy margarita at Tropical House, and say hi to Luis, the sweetest bartender ever.",
-   "es": "Pide el ceviche y una margarita picante en Tropical House, y saluda a Luis, el bartender más buena onda que existe.",
-   "orders": [
-    {
-     "item": "ceviche",
-     "people": 3
-    },
-    {
-     "item": "spicy margarita",
-     "people": 2
-    },
-    {
-     "item": "chicken rice soup",
-     "people": 1
-    }
-   ],
-   "street": false,
-   "when": "Breakfast; fun on Tuesday nights",
-   "price": "",
-   "quote": "Go see Luis at Tropical House - they have amazing ceviche, and a delicioussss spicy margarita!",
-   "vibe": "Friendly bar, good music, tropical cafe",
-   "links": {
-    "sl": "https://www.sayulitalife.com/business/tropical-house",
-    "maps": "https://maps.google.com/?cid=9934485184963276676&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-   },
-   "google": {
-    "rating": 4.6,
-    "reviews": 376
+    "reviews": 235
    }
   },
   {
@@ -611,7 +602,7 @@
    },
    "google": {
     "rating": 4.3,
-    "reviews": 268
+    "reviews": 274
    }
   },
   {
@@ -640,45 +631,68 @@
    "google": null
   },
   {
-   "name": "Pineapple Paradise",
+   "name": "Kapital Bank",
+   "town": "Sayulita",
+   "category": "tip",
+   "people": 9,
+   "creators": 0,
+   "fans": 8,
+   "critics": 1,
+   "last": "2026-10",
+   "en": "Go to Kapital Bank for cash, since its enclosed ATM is the most reliable one around. Skip dollar exchanges, which carry bad rates.",
+   "es": "Ve a Kapital Bank por efectivo, porque su cajero cerrado es el más confiable de la zona. Evita cambiar dólares, el tipo de cambio es malo.",
+   "orders": [],
+   "street": false,
+   "when": "",
+   "price": "",
+   "quote": "Try Kapital Bank. They have two machines there.",
+   "vibe": "Enclosed ATM, usually reliable",
+   "links": {
+    "web": "https://kapital.com/",
+    "maps": "https://maps.google.com/?cid=13194553491465015368&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+   },
+   "google": {
+    "rating": 3.8,
+    "reviews": 59
+   }
+  },
+  {
+   "name": "Cachasol Farm Distillery",
    "town": "Sayulita",
    "category": "food",
-   "people": 7,
+   "people": 6,
    "creators": 0,
-   "fans": 7,
+   "fans": 6,
    "critics": 0,
-   "last": "2026-06",
-   "en": "Get the smash burger taco with the jalapeño relish, and a happy hour beer while you people-watch near the beach.",
-   "es": "Pide el taco de smash burger con el relish de jalapeño, y una cerveza de happy hour mientras miras a la gente junto a la playa.",
+   "last": "2026-11",
+   "en": "Book the tequila tour at Cachasol agave farm for a special evening, and try the elote. Their raicilla tour is also on offer.",
+   "es": "Reserva el tour de tequila en la finca de agave Cachasol para una noche especial y prueba el elote. También hay tour de raicilla.",
    "orders": [
     {
-     "item": "sandwiches",
+     "item": "tequila tasting",
      "people": 2
     },
     {
-     "item": "smash burger taco",
+     "item": "elote",
      "people": 1
     },
     {
-     "item": "beer",
-     "people": 1
-    },
-    {
-     "item": "tequila shots",
+     "item": "raicilla tour",
      "people": 1
     }
    ],
    "street": false,
-   "when": "Happy hour, lunch, Wednesday karaoke",
-   "price": "$",
-   "quote": "Go to Pineapple Paradise for the smash burger taco(be sure to try the jalapeno relish). And great drinks.",
-   "vibe": "Beachside people-watching, fun crowd, karaoke",
+   "when": "",
+   "price": "",
+   "quote": "Do the tequila tour at Cachasol! So great.",
+   "vibe": "Agave farm, tequila tasting, special evening",
    "links": {
-    "maps": "https://maps.google.com/?cid=1724703292935515681&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "web": "https://www.cachasol.com/tours",
+    "maps": "https://maps.google.com/?cid=495363647980674864&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
    },
    "google": {
-    "rating": 4.7,
-    "reviews": 243
+    "rating": 5,
+    "reviews": 225
    }
   },
   {
@@ -704,33 +718,49 @@
    },
    "google": {
     "rating": 4.8,
-    "reviews": 299
+    "reviews": 304
    }
   },
   {
-   "name": "Monkey Mountain",
+   "name": "Pineapple Paradise",
    "town": "Sayulita",
-   "category": "outdoors",
-   "people": 9,
+   "category": "food",
+   "people": 7,
    "creators": 0,
-   "fans": 8,
-   "critics": 1,
-   "last": "2026-08",
-   "en": "Monkey Mountain is a hot, easy-to-follow jungle hike, so bring water and sunscreen and grab an Uber to Higuera Blanca.",
-   "es": "Monkey Mountain es un sendero caluroso y fácil de seguir; lleva agua y bloqueador, y pide un Uber a Higuera Blanca.",
-   "orders": [],
+   "fans": 7,
+   "critics": 0,
+   "last": "2026-06",
+   "en": "Grab a smash burger taco with the jalapeño relish, then snag happy hour beers and a tequila shot while watching the beach crowd.",
+   "es": "Pide el taco de smash burger con salsa de jalapeño, luego aprovecha la hora feliz con cervezas y un shot de tequila mientras ves a la gente de la playa.",
+   "orders": [
+    {
+     "item": "smash burger taco",
+     "people": 1
+    },
+    {
+     "item": "sandwiches",
+     "people": 1
+    },
+    {
+     "item": "happy hour beers",
+     "people": 1
+    },
+    {
+     "item": "tequila shots",
+     "people": 1
+    }
+   ],
    "street": false,
-   "when": "",
-   "price": "",
-   "quote": "Monkey mountain is easy alone. Uber to Higuera Blanca, and then follow the trail using Alltrails.",
-   "vibe": "Hot jungle hike, Higuera Blanca trailhead",
+   "when": "happy hour",
+   "price": "$",
+   "quote": "Go to Pineapple Paradise for the smash burger taco(be sure to try the jalapeno relish). And great drinks.",
+   "vibe": "Beach people-watching, fun crowd",
    "links": {
-    "web": "https://www.monkeymountainhike.mx/",
-    "maps": "https://maps.google.com/?cid=14197291500715669251&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "maps": "https://maps.google.com/?cid=1724703292935515681&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
    },
    "google": {
-    "rating": 4.8,
-    "reviews": 521
+    "rating": 4.6,
+    "reviews": 249
    }
   },
   {
@@ -759,101 +789,6 @@
    "google": null
   },
   {
-   "name": "Northswell Cafe",
-   "town": "Sayulita",
-   "category": "food",
-   "people": 7,
-   "creators": 0,
-   "fans": 7,
-   "critics": 0,
-   "last": "2026-05",
-   "en": "Northswell serves amazing vegan breakfast and those chorizo burritos everyone raves about.",
-   "es": "Northswell sirve un desayuno vegano increíble y esos burritos de chorizo que todos alaban.",
-   "orders": [
-    {
-     "item": "vegan breakfast",
-     "people": 3
-    },
-    {
-     "item": "chorizo burrito",
-     "people": 1
-    }
-   ],
-   "street": false,
-   "when": "breakfast, lunch",
-   "price": "",
-   "quote": "Northswell is wonderful (looooove the chorizo burrito)",
-   "vibe": "vegan cafe, casual, bright, welcoming",
-   "links": {
-    "web": "https://instagram.com/northswell.sabor.natural?igshid=YmMyMTA2M2Y=",
-    "maps": "https://maps.google.com/?cid=1519928833386841123&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-   },
-   "google": {
-    "rating": 4.9,
-    "reviews": 189
-   }
-  },
-  {
-   "name": "Kapital Bank",
-   "town": "Sayulita",
-   "category": "tip",
-   "people": 9,
-   "creators": 0,
-   "fans": 8,
-   "critics": 2,
-   "last": "2026-10",
-   "en": "Kapital Bank's ATMs on Avenida Revolucion are the most reliable for consistent cash access in town.",
-   "es": "Los cajeros del Banco Kapital en Avenida Revolucion son los más confiables para acceso de efectivo consistente en el pueblo.",
-   "orders": [],
-   "street": false,
-   "when": "",
-   "price": "",
-   "quote": "The ATM situation is still bad but has improved in the last 2 weeks. Kapitol bank just reopened their ATM's.",
-   "vibe": "ATM access, improving reliability, cash",
-   "links": {
-    "web": "https://kapital.com/",
-    "maps": "https://maps.google.com/?cid=13194553491465015368&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-   },
-   "google": {
-    "rating": 3.8,
-    "reviews": 56
-   }
-  },
-  {
-   "name": "Atico Hookah Bar",
-   "town": "Sayulita",
-   "category": "drinks",
-   "people": 6,
-   "creators": 0,
-   "fans": 6,
-   "critics": 0,
-   "last": "2026-11",
-   "en": "Grab a cocktail and a seat at the swings bar at Atico, then catch whatever live music is playing that night.",
-   "es": "Pide un coctel, siéntate en la barra con columpios de Atico y disfruta la música en vivo de la noche.",
-   "orders": [
-    {
-     "item": "vegan options",
-     "people": 2
-    },
-    {
-     "item": "cocktails",
-     "people": 1
-    }
-   ],
-   "street": false,
-   "when": "Live music most nights",
-   "price": "",
-   "quote": "Atico hooka bar is sneaky good vibes depending on what live music is playing that night.",
-   "vibe": "Open-air bar, swings, live music",
-   "links": {
-    "maps": "https://maps.google.com/?cid=8659787906347903734&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-   },
-   "google": {
-    "rating": 4.4,
-    "reviews": 263
-   }
-  },
-  {
    "name": "Bichos Tacos",
    "town": "Sayulita",
    "category": "food",
@@ -880,7 +815,7 @@
    },
    "google": {
     "rating": 4.8,
-    "reviews": 417
+    "reviews": 426
    }
   },
   {
@@ -912,7 +847,7 @@
    },
    "google": {
     "rating": 4.3,
-    "reviews": 589
+    "reviews": 591
    }
   },
   {
@@ -937,8 +872,108 @@
    },
    "google": {
     "rating": 4.4,
-    "reviews": 1838
+    "reviews": 1843
    }
+  },
+  {
+   "name": "Chaman Mexican Creative Kitchen",
+   "town": "Sayulita",
+   "category": "food",
+   "people": 5,
+   "creators": 0,
+   "fans": 5,
+   "critics": 0,
+   "last": "2027-01",
+   "en": "Order the fillet mignon mole or the enchiladas enmoladas, then come for breakfast and amazing coffee. Don't skip the 2 for 1 margaritas.",
+   "es": "Pide el mole de filete o las enchiladas enmoladas, luego ven a desayunar y prueba su café increíble. No te pierdas los margaritas 2x1.",
+   "orders": [
+    {
+     "item": "enchiladas enmoladas",
+     "people": 1
+    },
+    {
+     "item": "fillet mignon mole",
+     "people": 1
+    },
+    {
+     "item": "beef ribs quesadilla",
+     "people": 1
+    },
+    {
+     "item": "2 for 1 margaritas",
+     "people": 1
+    },
+    {
+     "item": "coffee",
+     "people": 1
+    }
+   ],
+   "street": false,
+   "when": "breakfast",
+   "price": "",
+   "quote": "Chaman was fantastic! The wife and I split the fillet mignon mole (OMG!) and the beef ribs quesadilla. So good.",
+   "vibe": "Creative Mexican, lovely atmosphere, 2-for-1 margaritas",
+   "links": {
+    "web": "https://chamansayulita.com/",
+    "ig": "https://www.instagram.com/chamansayulita?igsh=eHR0M3RxaXJ4MHZw",
+    "sl": "https://www.sayulitalife.com/business/chaman-restaurant",
+    "maps": "https://maps.google.com/?cid=12099069782440030810&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+   },
+   "google": {
+    "rating": 4.6,
+    "reviews": 560
+   }
+  },
+  {
+   "name": "Monkey Mountain",
+   "town": "Sayulita",
+   "category": "outdoors",
+   "people": 8,
+   "creators": 0,
+   "fans": 7,
+   "critics": 1,
+   "last": "2026-08",
+   "en": "Hike Monkey Mountain's jungle trail, but sort out your ride back first since getting back is the tricky part.",
+   "es": "Súbele al Monkey Mountain, la caminata por la selva está bien padre, pero arregla tu regreso primero, porque volver es lo complicado.",
+   "orders": [],
+   "street": false,
+   "when": "",
+   "price": "",
+   "quote": "Also the hike up Monkey Mountain was super great.",
+   "vibe": "Jungle trail, quiet, access is tricky",
+   "links": {
+    "web": "https://www.monkeymountainhike.mx/",
+    "maps": "https://maps.google.com/?cid=14197291500715669251&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+   },
+   "google": {
+    "rating": 4.8,
+    "reviews": 524
+   }
+  },
+  {
+   "name": "Alchemista",
+   "town": "Sayulita",
+   "category": "food",
+   "people": 5,
+   "creators": 0,
+   "fans": 5,
+   "critics": 0,
+   "last": "2026-10",
+   "en": "Go for breakfast and order the chilaquiles, the dish one regular called their go-to.",
+   "es": "Ve a desayunar y pide los chilaquiles, que para alguien fueron su pedido de siempre.",
+   "orders": [
+    {
+     "item": "Chilaquiles",
+     "people": 1
+    }
+   ],
+   "street": false,
+   "when": "breakfast",
+   "price": "",
+   "quote": "Chilaquiles at alchemista was my go to",
+   "vibe": "Breakfast go-to with chilaquiles",
+   "links": {},
+   "google": null
   },
   {
    "name": "M&F Coffee Roasters",
@@ -967,33 +1002,8 @@
    },
    "google": {
     "rating": 4.8,
-    "reviews": 104
+    "reviews": 121
    }
-  },
-  {
-   "name": "Alchemista",
-   "town": "Sayulita",
-   "category": "stay",
-   "people": 5,
-   "creators": 0,
-   "fans": 5,
-   "critics": 0,
-   "last": "2026-10",
-   "en": "Grab breakfast at Alchemista, where the chilaquiles are a regular's go-to order.",
-   "es": "Desayuna en Alchemista, donde los chilaquiles son el pedido de siempre.",
-   "orders": [
-    {
-     "item": "chilaquiles",
-     "people": 1
-    }
-   ],
-   "street": false,
-   "when": "Breakfast",
-   "price": "",
-   "quote": "Chilaquiles at alchemista was my go to",
-   "vibe": "Breakfast go-to, chilaquiles, wellness-minded crowd",
-   "links": {},
-   "google": null
   },
   {
    "name": "The Embers",
@@ -1020,7 +1030,7 @@
    },
    "google": {
     "rating": 4.9,
-    "reviews": 230
+    "reviews": 269
    }
   },
   {
@@ -1052,8 +1062,8 @@
     "maps": "https://maps.google.com/?cid=18285723410439965949&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
    },
    "google": {
-    "rating": 4.6,
-    "reviews": 264
+    "rating": 4.5,
+    "reviews": 274
    }
   },
   {
@@ -1079,7 +1089,7 @@
    },
    "google": {
     "rating": 4.6,
-    "reviews": 4976
+    "reviews": 4986
    }
   },
   {
@@ -1108,6 +1118,36 @@
    "google": null
   },
   {
+   "name": "Atico Hookah Bar",
+   "town": "Sayulita",
+   "category": "drinks",
+   "people": 5,
+   "creators": 0,
+   "fans": 5,
+   "critics": 0,
+   "last": "2026-11",
+   "en": "Grab a cocktail at Atico, an open-air bar with swings at the counter, and stay for the live music most nights.",
+   "es": "Pide un coctel en Atico, un bar al aire libre con columpios en la barra, y quédate por la música en vivo, que casi todas las noches hay.",
+   "orders": [
+    {
+     "item": "Cocktails",
+     "people": 1
+    }
+   ],
+   "street": false,
+   "when": "",
+   "price": "",
+   "quote": "Atico hooka bar is sneaky good vibes depending on what live music is playing that night.",
+   "vibe": "Open-air bar, swings, live music nights",
+   "links": {
+    "maps": "https://maps.google.com/?cid=8659787906347903734&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+   },
+   "google": {
+    "rating": 4.4,
+    "reviews": 263
+   }
+  },
+  {
    "name": "Viajero Hostel",
    "town": "Sayulita",
    "category": "stay",
@@ -1130,80 +1170,42 @@
    },
    "google": {
     "rating": 4.8,
-    "reviews": 896
+    "reviews": 901
    }
   },
   {
-   "name": "Casa del Chile Relleno",
+   "name": "Sports Garden",
    "town": "Sayulita",
-   "category": "food",
+   "category": "drinks",
    "people": 4,
    "creators": 0,
    "fans": 4,
    "critics": 0,
-   "last": "2026-11",
-   "en": "Order the chicken and rice soup at Casa del Chile Relleno, and try the tortilla soup or the mocahete for two.",
-   "es": "Pide la sopa de pollo con arroz en Casa del Chile Relleno, y prueba la sopa de tortilla o el mocahete para dos.",
+   "last": "2027-01",
+   "en": "Catch a game on the huge TVs at Sports Garden, order a specialty cocktail, and the staff are great.",
+   "es": "Ve a ver el partido en las pantallas gigantes de Sports Garden, pide un coctel de especialidad y el staff es bien buena onda.",
    "orders": [
     {
-     "item": "chicken and rice soup",
+     "item": "Specialty cocktails",
      "people": 2
     },
     {
-     "item": "tortilla soup",
-     "people": 1
-    },
-    {
-     "item": "mocahete for two",
+     "item": "Burgers",
      "people": 1
     }
    ],
    "street": false,
    "when": "",
    "price": "",
-   "quote": "Chile Relleno has a great chicken and rice soup. It’s my go to when I’m not feeling well",
-   "vibe": "Simple cafe, comforting go-to soups",
+   "quote": "A block north of the ballfield is the Sports Garden. Great staff, great drinks and they have a taco truck close by.",
+   "vibe": "Sports bar, huge TVs, cocktails",
    "links": {
-    "maps": "https://maps.google.com/?cid=15612803532138612274&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "web": "https://kalivasayulita.com/",
+    "maps": "https://maps.google.com/?cid=10422329493091063915&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
    },
    "google": {
-    "rating": 4.4,
-    "reviews": 782
-   }
-  },
-  {
-   "name": "Naty's Cocina",
-   "town": "Sayulita",
-   "category": "food",
-   "people": 5,
-   "creators": 0,
-   "fans": 5,
-   "critics": 0,
-   "last": "2026-10",
-   "en": "Go to Naty's Cocina for breakfast or lunch, bring cash, and order the vegetarian tacos, which commenters call delicious and inexpensive.",
-   "es": "Ve a Naty's Cocina a desayunar o comer, lleva efectivo y pide los tacos vegetarianos, deliciosos y baratos.",
-   "orders": [
-    {
-     "item": "vegetarian tacos",
-     "people": 2
-    },
-    {
-     "item": "fruit drinks",
-     "people": 1
-    }
-   ],
-   "street": true,
-   "when": "Daytime, breakfast and lunch, closes mid afternoon",
-   "price": "$",
-   "quote": "I remember Naty's Cocina as having amazing delicious vegetarian tacos.",
-   "vibe": "Small cash-only taco stand, veggie-friendly",
-   "links": {
-    "sl": "https://www.sayulitalife.com/business/natys",
-    "maps": "https://maps.google.com/?cid=8853263357154260367&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-   },
-   "google": {
-    "rating": 4.8,
-    "reviews": 363
+    "rating": 4.6,
+    "reviews": 67
    }
   },
   {
@@ -1228,7 +1230,7 @@
    },
    "google": {
     "rating": 4.6,
-    "reviews": 2725
+    "reviews": 2748
    }
   }
  ],
@@ -1237,13 +1239,13 @@
    "name": "Tacos Al Pastor Tal Ivan",
    "town": "Sayulita",
    "category": "food",
-   "people": 8,
+   "people": 7,
    "creators": 0,
-   "fans": 8,
+   "fans": 7,
    "critics": 0,
    "last": "2026-07",
-   "en": "Grab the al pastor at Tal Ivan on the main square, it's cheap, reliable, and open late.",
-   "es": "Pide los tacos al pastor de Tal Ivan en la plaza, son baratos, confiables y tienen horario largo.",
+   "en": "Grab the al pastor tacos at Tacos Tal Ivan on the plaza, cheap, quick, and open long hours.",
+   "es": "Pide los tacos al pastor de Tacos Tal Ivan en la plaza, baratos, rápidos y con horario largo.",
    "orders": [
     {
      "item": "Al pastor tacos",
@@ -1251,17 +1253,17 @@
     }
    ],
    "street": true,
-   "when": "long hours",
+   "when": "Long hours",
    "price": "$",
    "quote": "Tacos Tal Ivan is amazing!! They have the best Al pastor tacos",
-   "vibe": "Cheap plaza taco stand, long hours",
+   "vibe": "street taco stand, plaza, cheap and quick",
    "links": {
     "sl": "https://www.sayulitalife.com/business/tacoselivan",
     "maps": "https://maps.google.com/?cid=4401817770800949697&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
    },
    "google": {
     "rating": 4.7,
-    "reviews": 231
+    "reviews": 237
    }
   },
   {
@@ -1291,42 +1293,37 @@
    },
    "google": {
     "rating": 4.6,
-    "reviews": 231
+    "reviews": 235
    }
   },
   {
-   "name": "Naty's Cocina",
+   "name": "Tacos Diaz",
    "town": "Sayulita",
    "category": "food",
-   "people": 5,
+   "people": 2,
    "creators": 0,
-   "fans": 5,
+   "fans": 2,
    "critics": 0,
-   "last": "2026-10",
-   "en": "Go to Naty's Cocina for breakfast or lunch, bring cash, and order the vegetarian tacos, which commenters call delicious and inexpensive.",
-   "es": "Ve a Naty's Cocina a desayunar o comer, lleva efectivo y pide los tacos vegetarianos, deliciosos y baratos.",
+   "last": "2026-11",
+   "en": "Just get tacos at Diaz in the plaza, then bounce around to the bars nearby.",
+   "es": "Pide tus tacos en Diaz, en la plaza, y de ahí te rolas a los bares de la vuelta.",
    "orders": [
     {
-     "item": "vegetarian tacos",
-     "people": 2
-    },
-    {
-     "item": "fruit drinks",
+     "item": "Tacos",
      "people": 1
     }
    ],
    "street": true,
-   "when": "Daytime, breakfast and lunch, closes mid afternoon",
-   "price": "$",
-   "quote": "I remember Naty's Cocina as having amazing delicious vegetarian tacos.",
-   "vibe": "Small cash-only taco stand, veggie-friendly",
+   "when": "",
+   "price": "",
+   "quote": "Just get tacos at Diaz in the plaza and bounce around from there.",
+   "vibe": "Plaza taco stop before the bars",
    "links": {
-    "sl": "https://www.sayulitalife.com/business/natys",
-    "maps": "https://maps.google.com/?cid=8853263357154260367&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "maps": "https://maps.google.com/?cid=689063821193184842&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
    },
    "google": {
-    "rating": 4.8,
-    "reviews": 363
+    "rating": 4.7,
+    "reviews": 325
    }
   },
   {
@@ -1363,55 +1360,21 @@
    "fans": 2,
    "critics": 0,
    "last": "2026-07",
-   "en": "Get the tres leches cakes at this plaza stand, locals swear by them.",
-   "es": "Consigue los pasteles de tres leches en este puesto de plaza, son increíbles.",
+   "en": "Head to Mimi's cake stand in the plaza and get the tres leches, it's the one to find.",
+   "es": "Ve al puesto de pasteles de Mimi en la plaza y pide el tres leches, no te lo pierdas.",
    "orders": [
     {
      "item": "tres leches",
-     "people": 2
-    },
-    {
-     "item": "cakes",
-     "people": 2
-    }
-   ],
-   "street": true,
-   "when": "",
-   "price": "$",
-   "quote": "Mimi's cakes are so damn good.",
-   "vibe": "plaza stand, local favorite, fresh sweets",
-   "links": {},
-   "google": null
-  },
-  {
-   "name": "Burrito Revolution",
-   "town": "Sayulita",
-   "category": "food",
-   "people": 2,
-   "creators": 0,
-   "fans": 2,
-   "critics": 0,
-   "last": "2026-02",
-   "en": "Try Burrito Revolución food truck for amazing vegetarian burritos with awesome sauces.",
-   "es": "Prueba el food truck Burrito Revolución por sus increíbles burritos vegetarianos.",
-   "orders": [
-    {
-     "item": "vegetarian burritos",
      "people": 1
     }
    ],
    "street": true,
    "when": "",
    "price": "",
-   "quote": "The owner was cool, sat down with my wife and myself and chatted for awhile and then he brought a bottle of tequila to the table and he kept pouring four or five shots for him and I on the house.",
-   "vibe": "food truck, friendly owner, fresh vegetarian",
-   "links": {
-    "maps": "https://maps.google.com/?cid=18300533860686588499&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-   },
-   "google": {
-    "rating": 4.4,
-    "reviews": 312
-   }
+   "quote": "Definitely find Mimi’s tres leches.",
+   "vibe": "Plaza cake stand, famous tres leches",
+   "links": {},
+   "google": null
   },
   {
    "name": "Don Crispin",
@@ -1441,7 +1404,7 @@
    },
    "google": {
     "rating": 4.3,
-    "reviews": 2830
+    "reviews": 2848
    }
   }
  ],
@@ -1455,8 +1418,8 @@
    "fans": 0,
    "critics": 4,
    "last": "2026-10",
-   "en": "",
-   "es": "",
+   "en": "Longtime visitors remember this beach and its boardwalk area with real affection.",
+   "es": "Visitantes de muchos años recuerdan con verdadero cariño esta playa y la zona de su andador.",
    "orders": null,
    "street": null,
    "when": null,
@@ -1470,60 +1433,60 @@
  "skip": [],
  "tips": [
   {
-   "en": "Bring pesos; cards can cost a few percent more, and some shops and bars are cash only.",
-   "es": "Lleva pesos; pagar con tarjeta puede costar unos puntos más y algunas tiendas y bares solo aceptan efectivo.",
+   "en": "Walk around Sayulita; most visitors staying in town don't need a car.",
+   "es": "Camina por Sayulita; si te quedas en el pueblo, casi no necesitas coche.",
    "category": "tip",
-   "people": 6,
-   "quote": "If you can bring pesos it’s better to save on the atm fees."
-  },
-  {
-   "en": "Sayulita is very walkable, and many visitors say you don't need a car in town.",
-   "es": "Sayulita es muy caminable, y muchos visitantes dicen que no necesitas carro en el pueblo.",
-   "category": "tip",
-   "people": 6,
+   "people": 5,
    "quote": "Absolutely don't get a car. Maybe golf cart but everything is pretty walkable"
   },
   {
-   "en": "Uber works well, and scheduling your trips in the app works quite well too.",
-   "es": "Uber funciona bien, y programar tus viajes en la app también funciona bastante bien.",
-   "category": "tip",
-   "people": 5,
-   "quote": "Never had an issue like that with Uber."
-  },
-  {
-   "en": "A golf cart is a popular choice in town, especially with mobility issues.",
-   "es": "Un carrito de golf es una opción popular en el pueblo, sobre todo si tienes problemas de movilidad.",
+   "en": "Bring pesos; cash is king, and some shops and bars only take cash.",
+   "es": "Trae pesos; el efectivo manda, y algunas tiendas y bares solo aceptan efectivo.",
    "category": "tip",
    "people": 4,
-   "quote": "No to a car, yes to a golf cart!"
+   "quote": "They always do. Bring pesos"
   },
   {
-   "en": "Ask your hotel or rental host to recommend a driver or arrange your airport transfer.",
-   "es": "Pide a tu hotel o anfitrión que te recomiende un chofer o arregle tu traslado al aeropuerto.",
+   "en": "Take the Compostela bus for an easy, inexpensive ride to Sayulita or San Pancho.",
+   "es": "Toma el autobús Compostela para llegar fácil y barato a Sayulita o San Pancho.",
    "category": "tip",
    "people": 4,
-   "quote": "My hotel recommended a driver to pick me up and he was so nice I used him on the way back to the airport!"
-  },
-  {
-   "en": "Beginner surfers: the main beach is a good option, and local instructors can take you to other spots.",
-   "es": "Para surfistas principiantes: la playa principal es una buena opción y los instructores locales pueden llevarte a otros spots.",
-   "category": "tip",
-   "people": 4,
-   "quote": "For beginner surfers, the main beach is a good option, and there are local instructors who can take you to other spots"
-  },
-  {
-   "en": "Take the Compostela bus and ask the helper which bus goes to Sayulita or San Pancho.",
-   "es": "Toma el camión de Compostela y pregunta al ayudante cuál va a Sayulita o a San Pancho.",
-   "category": "tip",
-   "people": 3,
    "quote": "Take the Compostela bus. It's super easy and cheap."
   },
   {
-   "en": "San Pancho is a quieter, more chill base that some visitors call a sweet spot.",
-   "es": "San Pancho es una base más tranquila y relajada que algunos visitantes consideran el punto ideal.",
+   "en": "Shop small markets and tiendas for tortillas, fruit, eggs and produce.",
+   "es": "Compra tortillas, fruta, huevo y verduras en tienditas y mercaditos.",
    "category": "tip",
    "people": 3,
-   "quote": "San Pancho is a perfect middle ground."
+   "quote": "Kilo of tortillas at a tienda: 30mxn, fresh eggs: super cheap, produce: super cheap."
+  },
+  {
+   "en": "To explore beyond town, consider renting a car.",
+   "es": "Para explorar fuera del pueblo, considera rentar un coche.",
+   "category": "tip",
+   "people": 3,
+   "quote": "I'd recommend renting a car if you want to explore beyond Sayulita."
+  },
+  {
+   "en": "Ask your hotel or host to recommend a trusted driver or shuttle.",
+   "es": "Pide a tu hotel o anfitrión que te recomiende un chofer de confianza o transporte.",
+   "category": "tip",
+   "people": 3,
+   "quote": "My hotel recommended a driver to pick me up and he was so nice I used him on the way back to the airport!"
+  },
+  {
+   "en": "Commenters have seen airport rides to Sayulita quoted around 800 to 1,200 pesos; confirm current fares.",
+   "es": "Han visto viajes del aeropuerto a Sayulita por unos 800 a 1,200 pesos; confirma la tarifa actual.",
+   "category": "tip",
+   "people": 3,
+   "quote": "I took a taxi from Sayulita to the PV airport for $1000 pesos"
+  },
+  {
+   "en": "For hot, humid days, bring sunscreen and a hat, and enjoy the shade.",
+   "es": "Para los días calurosos y húmedos, trae bloqueador y sombrero, y disfruta la sombra.",
+   "category": "tip",
+   "people": 3,
+   "quote": "it was unbearably hot in the daytime. The rain happens in the evening or overnight generally."
   }
  ]
 }
