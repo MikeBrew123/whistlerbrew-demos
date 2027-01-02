@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T07:04-07:00",
+ "updated": "2027-01-02T07:02-07:00",
  "season": {
   "label": "2026-27 season",
   "status": "Season on 🔥",
@@ -15,7 +15,7 @@
    "venue": "Estadio Manuel Rodríguez Sánchez, Sayulita",
    "round": "Preseason",
    "result": "W 6-5",
-   "note": "Date inferred from a Nov 2 post that says yesterday.",
+   "note": "Carried over from an earlier saved check; date inferred from a Nov 2 post that says yesterday.",
    "url": "https://www.instagram.com/sayulitaisthebest/p/DfQAUWEm9rs/"
   },
   {
@@ -81,7 +81,7 @@
    "venue": "Estadio Manuel Rodríguez Sánchez, Sayulita",
    "round": "Regular season",
    "result": null,
-   "note": "Opponent is from the schedule; a Dec 7 post says the Jaibos lost in extra innings and split the series 1-1, with no score given: https://www.instagram.com/sayulitaisthebest/p/DgqDhuYGBbL/",
+   "note": "Opponent is from the schedule; a Dec 7 post says the Jaibos lost in extra innings and split the series 1-1, with no score given: https://www.instagram.com/sayulitaisthebest/p/DgqDhuYGBbL/ (both carried over from an earlier saved check).",
    "url": "https://sayulitaguide.com/en/listing/jaibos-home-game-2026-12-06"
   },
   {
@@ -92,7 +92,7 @@
    "venue": "Estadio Manuel Rodríguez Sánchez, Sayulita",
    "round": "Regular season",
    "result": null,
-   "note": "Scheduled game, carried over from an earlier saved check of this listing; no published score found.",
+   "note": "Scheduled game; no published score found.",
    "url": "https://sayulitaguide.com/en/listing/jaibos-home-game-2026-12-13"
   },
   {
@@ -142,6 +142,27 @@
  ],
  "roster": [
   {
+   "name": "Sergio Donnet Zamudio",
+   "pos": "P",
+   "from": "",
+   "number": "",
+   "url": "https://www.instagram.com/jaibosdesayulita/p/DhrJVv6Mhw9/"
+  },
+  {
+   "name": "Uziel Flores",
+   "pos": "P",
+   "from": "",
+   "number": "",
+   "url": "https://www.instagram.com/jaibosdesayulita/p/DhcCSftOVfc/"
+  },
+  {
+   "name": "Emilio Ramos",
+   "pos": "P",
+   "from": "",
+   "number": "",
+   "url": "https://www.instagram.com/sayulitaisthebest/p/DhgS7uXHUZE/"
+  },
+  {
    "name": "S. Zamudio",
    "pos": "C",
    "from": "",
@@ -175,27 +196,6 @@
    "from": "",
    "number": "",
    "url": "https://www.instagram.com/sayulitaisthebest/p/DgqDhuYGBbL/"
-  },
-  {
-   "name": "Uziel Flores",
-   "pos": "P",
-   "from": "",
-   "number": "",
-   "url": "https://www.instagram.com/jaibosdesayulita/p/DhcCSftOVfc/"
-  },
-  {
-   "name": "Donnet Zamudio",
-   "pos": "P",
-   "from": "",
-   "number": "",
-   "url": "https://www.instagram.com/sayulitaisthebest/p/DhgS7uXHUZE/"
-  },
-  {
-   "name": "Emilio Ramos",
-   "pos": "P",
-   "from": "",
-   "number": "",
-   "url": "https://www.instagram.com/sayulitaisthebest/p/DhgS7uXHUZE/"
   }
  ],
  "standouts": [
@@ -251,6 +251,24 @@
  ],
  "stats": [
   {
+   "name": "Sergio Donnet Zamudio",
+   "pos": "P",
+   "line": "Series 7: 1 W, 7 IP, 4 H, 0 R, 0 BB, 9 K (one series, not a season total)",
+   "url": "https://www.instagram.com/jaibosdesayulita/p/DhrJVv6Mhw9/"
+  },
+  {
+   "name": "Emilio Ramos",
+   "pos": "P",
+   "line": "1 save in the Compostela series, apparently on Dec 27 (single game; name taken from a tagged handle)",
+   "url": "https://www.instagram.com/sayulitaisthebest/p/DhgS7uXHUZE/"
+  },
+  {
+   "name": "Uziel Flores",
+   "pos": "P",
+   "line": "Winning pitcher on Dec 26 at Compostela (single game)",
+   "url": "https://www.instagram.com/jaibosdesayulita/p/DhcCSftOVfc/"
+  },
+  {
    "name": "Andy Vásquez",
    "pos": "SS",
    "line": "1 HR on Dec 26 at Compostela (single game, not a season total)",
@@ -285,24 +303,6 @@
    "pos": "",
    "line": "1 HR in the Dec 6 extra-inning loss (single game, not a season total)",
    "url": "https://www.instagram.com/sayulitaisthebest/p/DgqDhuYGBbL/"
-  },
-  {
-   "name": "Donnet Zamudio",
-   "pos": "P",
-   "line": "7 shutout innings in the Compostela series, apparently on Dec 27 (single game; name taken from a tagged handle)",
-   "url": "https://www.instagram.com/sayulitaisthebest/p/DhgS7uXHUZE/"
-  },
-  {
-   "name": "Emilio Ramos",
-   "pos": "P",
-   "line": "1 save in the Compostela series, apparently on Dec 27 (single game; name taken from a tagged handle)",
-   "url": "https://www.instagram.com/sayulitaisthebest/p/DhgS7uXHUZE/"
-  },
-  {
-   "name": "Uziel Flores",
-   "pos": "P",
-   "line": "Winning pitcher on Dec 26 at Compostela (single game)",
-   "url": "https://www.instagram.com/jaibosdesayulita/p/DhcCSftOVfc/"
   }
  ],
  "facts": [
@@ -367,6 +367,12 @@
  "season_from": "2026-09-01",
  "news": [
   {
+   "date": "2027-01-01",
+   "team": "Jaibos de Sayulita",
+   "headline": "Jaibos pitcher Sergio Donnet Zamudio was named the league's Pitcher of the Week for Series 7 after seven scoreless innings with nine strikeouts.",
+   "url": "https://www.instagram.com/jaibosdesayulita/p/DhrJVv6Mhw9/"
+  },
+  {
    "date": "2026-12-31",
    "team": "Jaibos de Sayulita",
    "headline": "The Jaibos host Rosamorada on Sunday, January 3 at 1:00 p.m. as they fight for a playoff spot in the final stretch of the regular season.",
@@ -407,12 +413,6 @@
    "team": "Jaibos de Sayulita",
    "headline": "The Jaibos released their 2026-27 schedule, with home games starting at 1:00 p.m.",
    "url": "https://www.instagram.com/p/DfiLGavRRre/"
-  },
-  {
-   "date": "2026-10-22",
-   "team": "Jaibos de Sayulita",
-   "headline": "Jaibos player Aram Samuel Castellón was named to Mexico's Under-18 team for the Pan American Championship in Santo Domingo, Oct 22 to 29.",
-   "url": "https://consentidocomun.mx/jairo-de-sayulita-representara-a-mexico-en-el-panamericano-de-beisbol-sub-18r/"
   }
  ],
  "opponents": {
